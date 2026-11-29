@@ -1,5 +1,15 @@
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const mobileLayout = window.matchMedia("(max-width: 760px)");
+const backToTop = document.querySelector(".back-to-top");
+
+function syncBackToTop() {
+  backToTop.hidden = window.scrollY < window.innerHeight;
+}
+
+window.addEventListener("scroll", syncBackToTop, { passive: true });
+window.addEventListener("resize", syncBackToTop);
+window.addEventListener("pageshow", syncBackToTop);
+syncBackToTop();
 
 for (const list of document.querySelectorAll("[data-mobile-limit]")) {
   const extraItems = [...list.children].slice(Number(list.dataset.mobileLimit));
