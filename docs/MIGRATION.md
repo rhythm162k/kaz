@@ -11,6 +11,7 @@ Git ignores the reference directory. Use it to verify copy, menu destinations, i
 | Area | Evidence and migration decision |
 | --- | --- |
 | Public navigation and page families | The original site has service, technology, industry, solution, company, contact, work, and blog routes. Keep links to the live pages until there is a replacement route. |
+| Company | The local frontend includes `/company/`, `/company/about-us/`, `/company/why-us/`, `/company/awards/`, `/company/career/`, and `/company/people-culture/`. The saved Careers capture showed no listings. The redesign links to the live Careers page for current openings. Configure the Wix paths without trailing slashes to resolve at cutover, and replace the live Careers link when openings are available locally. |
 | Portfolio and FAQs | The captures show Wix CMS data for portfolio pages and Wix FAQ requests. Static replacements are the initial plan. Verify the content and retain the public links when replacing each route. |
 | Blog | The current demo list is at `blog/` and its detail links use `?post=<slug>`. The original uses `/blog-kaz-software` and `/blog/<slug>`. Preserve those original addresses or map them before production cutover. |
 | Lead handling | The captures show general inquiries, the MIS demo form, and webinar registration. They cover page loads, leaving recipients, submission handling, and notifications unverified. Confirm those details with Kaz before replacing the live forms. |

@@ -17,7 +17,8 @@ kaz/
 | Area | Where to start | Responsibility |
 | --- | --- | --- |
 | Homepage | [HTML entry](../apps/web/index.html), [React entry](../apps/web/src/main.tsx), [page sections](../apps/web/src/HomePage.tsx) | Local homepage content, navigation, and links to routes still on the live site. |
-| Homepage behavior | [Interaction code](../apps/web/src/homepage-interactions.ts) | Initializes the drawer, disclosures, media, and scroll effects after the homepage mounts. |
+| Shared layout | [Site layout](../apps/web/src/SiteLayout.tsx), [interaction code](../apps/web/src/homepage-interactions.ts) | Provides the header, footer, drawer, and estimate form. Initializes navigation, disclosures, media, and scroll effects after each page mounts. |
+| Company | [HTML entries](../apps/web/company/), [React entry](../apps/web/src/company.tsx), [content](../apps/web/src/company-content.ts) | Six static pages that share a route list, layout, and section components. Careers links to the live site for current openings. |
 | Demo blog | [HTML entry](../apps/web/blog/index.html), [React entry](../apps/web/src/blog.tsx), [demo posts](../apps/web/src/demo-posts.ts) | Read-only articles on a separate Vite entry. The list and article views use the same adapter in demo and API modes. |
 | Browser data access | [API adapter](../apps/web/src/api.ts), [estimate form](../apps/web/src/EstimateForm.tsx) | Selects demo or HTTP behavior. The estimate form owns pending and feedback states. |
 | Express | [App factory](../apps/api/src/app.ts), [server entry](../apps/api/src/server.ts) | The app factory registers the health route. The server entry binds the listener, so tests can start their own server. |
