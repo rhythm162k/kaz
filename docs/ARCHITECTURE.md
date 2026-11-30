@@ -1,0 +1,44 @@
+# Architecture
+
+Kaz is a static-first public site with one API. An npm-workspaces monorepo keeps frontend and API changes in one pull request and gives both workspaces one lockfile. Each workspace builds its own artifact.
+
+```text
+kaz/
+├── apps/web/            React and TypeScript frontend, built by Vite
+├── apps/api/            Node.js and Express API, built by TypeScript
+├── docs/                Architecture, design, API, and migration guides
+├── .github/workflows/   GitHub Actions checks
+├── site-reference/      Local Wix crawl, ignored by Git
+└── package-lock.json   Shared dependency lockfile
+```
+
+## What runs today
+
+| Area | Where to start | Responsibility |
+| --- | --- | --- |
+| Homepage | [HTML entry](../apps/web/index.html), [React entry](../apps/web/src/main.tsx), [page sections](../apps/web/src/HomePage.tsx) | Local homepage content, navigation, and links to routes still on the live site. |
+| Homepage behavior | [Interaction code](../apps/web/src/homepage-interactions.ts) | Initializes the drawer, disclosures, media, and scroll effects after the homepage mounts. |
+| Demo blog | [HTML entry](../apps/web/blog/index.html), [React entry](../apps/web/src/blog.tsx), [demo posts](../apps/web/src/demo-posts.ts) | Read-only articles on a separate Vite entry. The list and article views use the same adapter in demo and API modes. |
+| Browser data access | [API adapter](../apps/web/src/api.ts), [estimate form](../apps/web/src/EstimateForm.tsx) | Selects demo or HTTP behavior. The estimate form owns pending and feedback states. |
+| Express | [App factory](../apps/api/src/app.ts), [server entry](../apps/api/src/server.ts) | The app factory registers the health route. The server entry binds the listener, so tests can start their own server. |
+| CI | [Workflow](../.github/workflows/ci.yml) | Runs the root install, tests, and builds on pushes and pull requests using Node 24. |
+
+The web build goes to `apps/web/dist/` and uses relative asset URLs for static hosting on a repository subpath. The API compiles to `apps/api/dist/`. In development, Vite proxies `/api` to Express on port `3002`.
+
+## Planned system
+
+```mermaid
+flowchart LR
+    Browser["Visitor's browser"] --> Web["Static React site"]
+    Web -->|"/api"| API["Express"]
+    API -->|Published articles| DB["Postgres"]
+    API -->|Contact inquiries| Mail["Email delivery"]
+```
+
+- Keep marketing pages, case studies, and FAQs as static content initially. Add a CMS if Kaz needs to edit them independently of a deployment.
+- Start with public read endpoints for published articles. Store blog content in Postgres when production publishing is implemented. Decide how Kaz will publish articles before building any authoring or authentication UI.
+- Have Express validate, rate-limit, and route public form submissions to the agreed destination. Keep delivery credentials and message processing on the server. Decide whether to retain inquiries before adding database storage for them.
+- Keep blog and contact responsibilities in the same Express app. Revisit a shared contracts workspace if both apps need the same runtime schemas or types.
+- The planned production default is one domain with `/api` routed to Express. Containerize the API and run Postgres separately. AWS is a likely target, and service choices and deployment automation are still open.
+
+See [API contracts](API.md) for the frontend's expected request and response shapes and the [migration guide](MIGRATION.md) for public routes and launch checks.

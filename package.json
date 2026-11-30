@@ -1,0 +1,16 @@
+{
+  "name": "kaz-redesign",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "workspaces": ["apps/web", "apps/api"],
+  "scripts": {
+    "dev": "npm run dev --workspace @kaz/web --",
+    "dev:api": "npm run dev --workspace @kaz/api",
+    "preview": "npm run preview --workspace @kaz/web --",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces"
+  }
+}

@@ -1,0 +1,24 @@
+# Wix migration and launch checks
+
+## Source material
+
+The local reference is `site-reference/report.json` and `site-reference/wix-captures/<capture-id>/`. The report is the URL inventory. A saved capture may contain a `page.json` with the requested URL and final URL, compressed rendered HTML, screenshots, and page-load network logs. The report inventories 776 URLs, and this workspace contains 134 saved page folders. Use the report for discovery and the saved folders for page-level evidence.
+
+Git ignores the reference directory. Use it to verify copy, menu destinations, images, metadata, redirects, and observed network requests. Keep it out of application imports, CI dependencies, and deployment artifacts.
+
+## What needs to carry over
+
+| Area | Evidence and migration decision |
+| --- | --- |
+| Public navigation and page families | The original site has service, technology, industry, solution, company, contact, work, and blog routes. Keep links to the live pages until there is a replacement route. |
+| Portfolio and FAQs | The captures show Wix CMS data for portfolio pages and Wix FAQ requests. Static replacements are the initial plan. Verify the content and retain the public links when replacing each route. |
+| Blog | The current demo list is at `blog/` and its detail links use `?post=<slug>`. The original uses `/blog-kaz-software` and `/blog/<slug>`. Preserve those original addresses or map them before production cutover. |
+| Lead handling | The captures show general inquiries, the MIS demo form, and webinar registration. They cover page loads, leaving recipients, submission handling, and notifications unverified. Confirm those details with Kaz before replacing the live forms. |
+| External integrations | Review Wix-managed analytics and telemetry, plus Google Maps, Calendly, and WhatsApp, independently of the Express API. Confirm which ones Kaz wants in production. |
+
+## Route and release verification
+
+- Record original URLs and observed final destinations before changing navigation. Examples from the capture include `/ourwork` → `/our-work`, `/home` → `/contact`, and `/our-work/hatil` → `/portfolio/hatil`.
+- Check public URLs, canonical tags, titles, descriptions, sitemap entries, and inbound links against the replacement routes. Test representative legacy redirects with the chosen production server or host.
+- Verify the mobile menu, internal links, and both homepage estimate entry points. Exercise real delivery only with an agreed test destination once the backend is connected.
+- Run the commands in the [README](../README.md) and inspect the built site under the intended hosting path. Check that referenced media loads and that the output excludes the Wix crawl.
