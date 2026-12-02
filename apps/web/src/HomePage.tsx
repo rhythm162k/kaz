@@ -56,54 +56,54 @@ function Clients() {
 function SelectedWork() {
   return (
     <section id="work" className="wrap section" aria-labelledby="work-title">
-      <div className="section-heading"><h2 id="work-title">What companies have built with their teams</h2><a className="inline-link" href="https://www.kaz.com.bd/our-work">Our Work <span className="link-arrow" aria-hidden="true">↗</span></a></div>
+      <div className="section-heading"><h2 id="work-title">What companies have built with their teams</h2><a className="inline-link" href="./our-work/">Our Work <span className="link-arrow" aria-hidden="true">↗</span></a></div>
       <div className="work-list" id="project-list" data-mobile-limit="2" data-more-label="See more projects"><article className="work-card">
-      <a className="work-image" data-reveal="slide" href="https://www.kaz.com.bd/our-work/p1ston" aria-label="A supply chain visibility platform"><img src={asset('original/work-01.webp')} alt="" decoding="async" loading="lazy" /></a>
+      <a className="work-image" data-reveal="slide" href="./portfolio/p1ston/" aria-label="A supply chain visibility platform"><img src={asset('original/work-01.webp')} alt="" decoding="async" loading="lazy" /></a>
       <div className="work-copy">
         <p className="kicker">• Supply Chain</p>
         <h3>A supply chain visibility platform</h3>
         <p>Learn how Kaz helped a New York startup build a SaaS platform that automates workflows and gives manufacturers real-time insights.</p>
-        <a className="inline-link" href="https://www.kaz.com.bd/our-work/p1ston" aria-label="Read more about A supply chain visibility platform">Read more <span className="link-arrow" aria-hidden="true">↗</span></a>
+        <a className="inline-link" href="./portfolio/p1ston/" aria-label="Read more about A supply chain visibility platform">Read more <span className="link-arrow" aria-hidden="true">↗</span></a>
       </div>
     </article><article className="work-card">
-      <a className="work-image" data-reveal="slide" href="https://www.kaz.com.bd/our-work/kreebo" aria-label="AI Storytelling for Kids"><img src={asset('original/work-02.webp')} alt="" decoding="async" loading="lazy" /></a>
+      <a className="work-image" data-reveal="slide" href="./portfolio/kreebo/" aria-label="AI Storytelling for Kids"><img src={asset('original/work-02.webp')} alt="" decoding="async" loading="lazy" /></a>
       <div className="work-copy">
         <p className="kicker">• Edtech / AI</p>
         <h3>AI Storytelling for Kids</h3>
         <p>Kaz built a safe, ad-free storytelling app that helps children turn their ideas into illustrated books through guided AI conversations.</p>
-        <a className="inline-link" href="https://www.kaz.com.bd/our-work/kreebo" aria-label="Read more about AI Storytelling for Kids">Read more <span className="link-arrow" aria-hidden="true">↗</span></a>
+        <a className="inline-link" href="./portfolio/kreebo/" aria-label="Read more about AI Storytelling for Kids">Read more <span className="link-arrow" aria-hidden="true">↗</span></a>
       </div>
     </article><article className="work-card">
-      <a className="work-image" data-reveal="slide" href="https://www.kaz.com.bd/portfolio/care-bangladesh" aria-label="Centralized humanitarian MIS"><img src={asset('original/work-03.webp')} alt="" decoding="async" loading="lazy" /></a>
+      <a className="work-image" data-reveal="slide" href="./portfolio/care-bangladesh/" aria-label="Centralized humanitarian MIS"><img src={asset('original/work-03.webp')} alt="" decoding="async" loading="lazy" /></a>
       <div className="work-copy">
         <p className="kicker">• HumanitarianTech</p>
         <h3>Centralized humanitarian MIS</h3>
         <p>Kaz built a unified platform tracking 100,000+ beneficiaries and projects, improving response speed and cutting execution delays by 60%.</p>
-        <a className="inline-link" href="https://www.kaz.com.bd/portfolio/care-bangladesh" aria-label="Read more about Centralized humanitarian MIS">Read more <span className="link-arrow" aria-hidden="true">↗</span></a>
+        <a className="inline-link" href="./portfolio/care-bangladesh/" aria-label="Read more about Centralized humanitarian MIS">Read more <span className="link-arrow" aria-hidden="true">↗</span></a>
       </div>
     </article><article className="work-card">
-      <a className="work-image" data-reveal="slide" href="https://www.kaz.com.bd/portfolio/hatil" aria-label="Omnichannel furniture commerce system"><img src={asset('original/work-04.webp')} alt="" decoding="async" loading="lazy" /></a>
+      <a className="work-image" data-reveal="slide" href="./portfolio/hatil/" aria-label="Omnichannel furniture commerce system"><img src={asset('original/work-04.webp')} alt="" decoding="async" loading="lazy" /></a>
       <div className="work-copy">
         <p className="kicker">• RetailTech</p>
         <h3>Omnichannel furniture commerce system</h3>
         <p>Learn how Kaz built a web and mobile eCommerce platform with 360° product views, room planners, and real-time tracking for 100K+ shoppers.</p>
-        <a className="inline-link" href="https://www.kaz.com.bd/portfolio/hatil" aria-label="Read more about Omnichannel furniture commerce system">Read more <span className="link-arrow" aria-hidden="true">↗</span></a>
+        <a className="inline-link" href="./portfolio/hatil/" aria-label="Read more about Omnichannel furniture commerce system">Read more <span className="link-arrow" aria-hidden="true">↗</span></a>
       </div>
     </article><article className="work-card">
-      <a className="work-image" data-reveal="slide" href="https://www.kaz.com.bd/our-work/oxfam-bangladesh" aria-label="Climate impact mapping system"><img src={asset('original/work-05.webp')} alt="" decoding="async" loading="lazy" /></a>
+      <a className="work-image" data-reveal="slide" href="./our-work/oxfam-bangladesh/" aria-label="Climate impact mapping system"><img src={asset('original/work-05.webp')} alt="" decoding="async" loading="lazy" /></a>
       <div className="work-copy">
         <p className="kicker">• GeoDataTech</p>
         <h3>Climate impact mapping system</h3>
         <p>Kaz built a spatial platform that visualizes 50,000+ climate data points to document loss, damage, and drive policy advocacy.</p>
-        <a className="inline-link" href="https://www.kaz.com.bd/our-work/oxfam-bangladesh" aria-label="Read more about Climate impact mapping system">Read more <span className="link-arrow" aria-hidden="true">↗</span></a>
+        <a className="inline-link" href="./our-work/oxfam-bangladesh/" aria-label="Read more about Climate impact mapping system">Read more <span className="link-arrow" aria-hidden="true">↗</span></a>
       </div>
     </article><article className="work-card">
-      <a className="work-image" data-reveal="slide" href="https://www.kaz.com.bd/portfolio/virus-shield-bioscience" aria-label="An AI-enabled learning management platform"><img src={asset('original/work-06.webp')} alt="" decoding="async" loading="lazy" /></a>
+      <a className="work-image" data-reveal="slide" href="./our-work/dtclms/" aria-label="An AI-enabled learning management platform"><img src={asset('original/work-06.webp')} alt="" decoding="async" loading="lazy" /></a>
       <div className="work-copy">
         <p className="kicker">• Agritech</p>
         <h3>An AI-enabled learning management platform</h3>
         <p>Learn how Kaz built DTCLMS, a role-based LMS that delivers SCORM and xAPI courses, tracks compliance training, issues verifiable certificates, and supports learners with an AI tutor.</p>
-        <a className="inline-link" href="https://www.kaz.com.bd/portfolio/virus-shield-bioscience" aria-label="Read more about An AI-enabled learning management platform">Read more <span className="link-arrow" aria-hidden="true">↗</span></a>
+        <a className="inline-link" href="./our-work/dtclms/" aria-label="Read more about An AI-enabled learning management platform">Read more <span className="link-arrow" aria-hidden="true">↗</span></a>
       </div>
     </article></div>
     </section>

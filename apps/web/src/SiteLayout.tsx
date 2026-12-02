@@ -72,7 +72,7 @@ function SiteHeader({ siteRoot }: { siteRoot: string }) {
 </ul></div>
     </div>
   </details>
-        <a href="https://www.kaz.com.bd/our-work">Our Work</a>
+        <a href={siteRoot + 'our-work/'}>Our Work</a>
         <a href={`${siteRoot}blog/`}>Blog</a>
         <details name="homepage-menu" className="menu">
     <summary>Company</summary>
@@ -117,7 +117,7 @@ function SiteFooter({ siteRoot }: { siteRoot: string }) {
   <li><a href={`${siteRoot}company/about-us/`}>About</a></li>
   <li><a href="https://www.kaz.com.bd/services">Services</a></li>
   <li><a href="https://www.kaz.com.bd/industries">Industries</a></li>
-  <li><a href="https://www.kaz.com.bd/our-work">Our Work</a></li>
+  <li><a href={siteRoot + 'our-work/'}>Our Work</a></li>
   <li><a href={`${siteRoot}company/`}>Company</a></li>
   <li><a href="https://www.kaz.com.bd/technologies">Technologies</a></li>
   <li><a href="https://www.kaz.com.bd/services/software-quality-assurance">Software Quality Assurance</a></li>
