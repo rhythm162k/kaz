@@ -56,7 +56,10 @@ function Clients() {
 function SelectedWork() {
   return (
     <section id="work" className="wrap section" aria-labelledby="work-title">
-      <div className="section-heading"><h2 id="work-title">What companies have built with their teams</h2><a className="inline-link" href="./our-work/">Our Work <span className="link-arrow" aria-hidden="true">↗</span></a></div>
+      <div className="section-heading work-section-heading">
+        <h2 id="work-title">What companies have built with their teams</h2>
+        <a className="button" href="./our-work/">Our Work <span className="link-arrow" aria-hidden="true">↗</span></a>
+      </div>
       <div className="work-list" id="project-list" data-mobile-limit="2" data-more-label="See more projects"><article className="work-card">
       <a className="work-image" data-reveal="slide" href="./portfolio/p1ston/" aria-label="A supply chain visibility platform"><img src={asset('original/work-01.webp')} alt="" decoding="async" loading="lazy" /></a>
       <div className="work-copy">

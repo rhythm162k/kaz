@@ -1,5 +1,6 @@
 .work-page { padding-bottom: var(--editorial-spacing); }
 .work-page .section { padding-block: var(--editorial-spacing); }
+.case-study { --case-copy-width: 90%; }
 .portfolio-breadcrumb ol {
   display: flex;
   flex-wrap: wrap;
@@ -130,7 +131,7 @@
 .case-caption,
 .case-intro > :is(h2, p),
 .case-narrative-copy,
-.case-outcome ul { width: var(--section-copy-width); max-width: none; }
+.case-outcome ul { width: var(--case-copy-width); max-width: none; }
 .case-hero-photo { margin: 9px 0 0; overflow: hidden; border-radius: 8px; background: var(--surface); }
 .case-hero-photo img { width: 100%; aspect-ratio: 2.05; object-fit: cover; }
 .case-study .section { border-top: 1px solid var(--line); }
@@ -154,6 +155,7 @@
 .case-gallery:not(:has(> :nth-child(2))) { grid-template-columns: minmax(0, 1fr); }
 .case-gallery figure { overflow: hidden; border-radius: 8px; }
 .case-gallery img { width: 100%; aspect-ratio: 1.55; object-fit: cover; }
+.case-with-photo .case-gallery img { aspect-ratio: auto; max-height: 510px; object-fit: contain; }
 .case-logos {
   grid-column: 1 / -1;
   display: flex;
@@ -165,24 +167,66 @@
   list-style: none;
 }
 .case-logos img { width: auto; max-width: min(135px, 40vw); height: auto; max-height: 48px; }
-.challenge-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
-.challenge-grid article { min-width: 0; padding-block: 15px; border-top: 1px solid var(--line); }
-.challenge-grid img { aspect-ratio: 1.6; border-radius: 5px; object-fit: cover; }
+.challenge-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 2vw, 24px); }
+.challenge-grid article {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.challenge-grid img { aspect-ratio: 9 / 10; object-fit: cover; }
+.challenge-card-copy { padding: clamp(14px, 1.8vw, 23px); }
+.challenge-grid img + .challenge-card-copy { border-top: 1px solid var(--line); }
 .challenge-grid h3 { font-size: clamp(1.2rem, 1.8vw, 1.55rem); letter-spacing: -.025em; }
-.challenge-grid img + h3 { margin-top: 14px; }
 .challenge-grid p { margin-top: 8px; }
+.case-testimonial {
+  width: var(--case-copy-width);
+  margin-inline: auto;
+}
+.case-testimonial h2 { margin-bottom: 18px; }
+.case-testimonial .voice blockquote { font-size: var(--editorial-copy); }
 .case-outcome ul { display: grid; gap: 14px; margin: 0 auto; padding-left: 1.25em; color: var(--gray); }
 .case-action { margin-block: clamp(20px, 3vw, 36px); }
 .case-quote { margin: 0 0 24px; }
 .case-quote:has(> img) { min-height: 285px; align-items: center; background: var(--black); }
 .case-quote > img { opacity: .25; }
 .related-work .portfolio-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.related-work .portfolio-card {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: end;
+  min-height: clamp(290px, 30vw, 405px);
+  padding: clamp(18px, 3vw, 36px);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.related-work .portfolio-cover {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  aspect-ratio: auto;
+  border-radius: 0;
+}
+.related-work .portfolio-cover::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #0001 10%, #000c 48%, #000 100%);
+}
+.related-work .portfolio-card-copy { position: relative; padding-top: 0; }
+.related-work .portfolio-card-copy .kicker { color: var(--orange-light); }
+.related-work .portfolio-card-copy p:not(.kicker) { color: #eee; }
 .case-return { margin-top: 24px; }
 
 @media (max-width: 980px) {
   .portfolio-grid, .challenge-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 760px) {
+  .case-study { --case-copy-width: 100%; }
   .case-study .case-with-photo { grid-template-columns: minmax(0, 1fr); }
   .case-header h1 { font-size: clamp(2.5rem, 9vw, 4.25rem); }
   .portfolio-banner h1, .portfolio-index-title h1 { font-size: clamp(2.5rem, 10vw, 4.25rem); }
@@ -191,4 +235,5 @@
 }
 @media (max-width: 560px) {
   .portfolio-grid, .related-work .portfolio-grid, .challenge-grid, .case-gallery { grid-template-columns: minmax(0, 1fr); }
+  .challenge-grid img { aspect-ratio: 4 / 3; }
 }

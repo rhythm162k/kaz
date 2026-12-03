@@ -14,6 +14,7 @@ type Block =
   | { kind: 'challenge'; title: string; copy: string; items: { title: string; copy: string; image?: WorkImage }[] }
   | { kind: 'outcome'; title: string; copy: string; items: string[] }
   | { kind: 'quote'; text: string; images: WorkImage[] }
+  | { kind: 'testimonial'; title: string; quote: string; name: string; credit: string; image: WorkImage }
   | { kind: 'action'; title: string; link: Link }
   | { kind: 'related'; paths: string[] };
 type Project = { title: string; lead?: string; summary?: string; download?: Link; hero: WorkImage; blocks: Block[] };
@@ -201,12 +202,18 @@ function CaseBlock({ block, id }: { block: Block; id: string }) {
     case 'challenge':
       return (
         <section className="section case-challenge">
-          <div className="case-intro"><h2>{block.title}</h2><p>{block.copy}</p></div>
+          <div className="case-intro">
+            <h2>{block.title}</h2>
+            {block.copy.split('\n\n').map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+          </div>
           <div className="challenge-grid" id={id} data-mobile-limit={block.items.length > 2 ? 2 : undefined} data-more-label="See more challenges">
             {block.items.map((item) => (
               <article key={item.title} data-reveal="rise">
                 {item.image && <WorkPhoto image={item.image} />}
-                <h3>{item.title}</h3><p>{item.copy}</p>
+                <div className="challenge-card-copy">
+                  <h3>{item.title}</h3>
+                  <p>{item.copy}</p>
+                </div>
               </article>
             ))}
           </div>
@@ -225,6 +232,19 @@ function CaseBlock({ block, id }: { block: Block; id: string }) {
           {block.images[0] && <WorkPhoto image={block.images[0]} />}
           <blockquote><p>{block.text}</p></blockquote>
         </figure>
+      );
+    case 'testimonial':
+      return (
+        <section className="section case-testimonial" aria-labelledby={id}>
+          <h2 id={id}>{block.title}</h2>
+          <figure className="voice">
+            <blockquote><p>{block.quote}</p></blockquote>
+            <figcaption>
+              <WorkPhoto image={block.image} />
+              <div><strong>{block.name}</strong><p>{block.credit}</p></div>
+            </figcaption>
+          </figure>
+        </section>
       );
     case 'action':
       return (
