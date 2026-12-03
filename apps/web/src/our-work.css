@@ -1,4 +1,5 @@
-.work-page { padding-bottom: clamp(54px, 7vw, 96px); }
+.work-page { padding-bottom: var(--editorial-spacing); }
+.work-page .section { padding-block: var(--editorial-spacing); }
 .portfolio-breadcrumb ol {
   display: flex;
   flex-wrap: wrap;
@@ -31,7 +32,13 @@
 .portfolio-index-title { padding-block: 14px 40px; text-align: center; }
 .portfolio-index-title h1 { margin-inline: auto; }
 .portfolio-intro { display: grid; justify-items: center; gap: 20px; text-align: center; }
-.portfolio-intro p { max-width: 64ch; }
+.portfolio-intro p { width: var(--section-copy-width); font-size: var(--editorial-copy); }
+.portfolio-intro h2, .portfolio-list h2, .case-study h2 {
+  max-width: 32ch;
+  font-size: var(--editorial-heading);
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
 .portfolio-industries {
   display: flex;
   max-width: 940px;
@@ -57,7 +64,7 @@
 .portfolio-list { border-top: 1px solid var(--line); }
 .portfolio-list h2 { margin: 0 auto clamp(24px, 4vw, 52px); text-align: center; text-wrap: balance; }
 .portfolio-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3vw, 44px) clamp(14px, 2.4vw, 32px); }
-.portfolio-card { min-width: 0; }
+.portfolio-card { min-width: 0; padding-top: 14px; border-top: 1px solid var(--line); }
 .portfolio-cover {
   display: block;
   width: 100%;
@@ -68,58 +75,73 @@
 }
 .portfolio-cover img { height: 100%; width: 100%; object-fit: cover; }
 .portfolio-card-copy { display: grid; gap: 9px; padding-top: 15px; }
-.portfolio-card-copy h3 { font-size: clamp(1.35rem, 2.25vw, 2rem); }
+.portfolio-card-copy h3 { font-size: clamp(1.2rem, 1.8vw, 1.55rem); letter-spacing: -.025em; }
 .portfolio-card-copy h3 a { color: var(--white); }
 .portfolio-card-copy h3 a:is(:hover, :focus-visible), .portfolio-card-copy .link-arrow { color: var(--orange-light); }
 .portfolio-card-copy .link-arrow { font-size: .68em; vertical-align: .15em; }
-.portfolio-card-copy p:not(.kicker) { font-size: .94rem; }
+
 .portfolio-quote {
   position: relative;
   isolation: isolate;
   display: grid;
-  justify-items: center;
-  gap: 16px;
-  margin: 0 0 clamp(38px, 6vw, 78px);
-  padding: clamp(32px, 6vw, 78px) clamp(18px, 5vw, 64px);
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 8px;
+  gap: 18px;
+  margin: 0 0 var(--editorial-spacing);
+  padding: clamp(24px, 5vw, 68px);
+  border-block: 1px solid var(--line);
   background: var(--surface);
-  text-align: center;
 }
-.portfolio-quote blockquote { max-width: 43ch; margin: 0; }
-.portfolio-quote blockquote p { color: var(--white); font-size: clamp(1.3rem, 2.65vw, 2.4rem); line-height: 1.32; letter-spacing: -.025em; }
-.portfolio-quote figcaption { margin-top: 12px; }
+.portfolio-quote::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: clamp(38px, 7vw, 96px);
+  height: 2px;
+  background: var(--orange-light);
+}
+.portfolio-quote > :is(figure, blockquote, .portfolio-quote-controls) {
+  width: var(--section-copy-width);
+  margin-inline: auto;
+}
+.portfolio-quote blockquote { margin-block: 0; margin-inline: 0; }
+.portfolio-quote > blockquote { margin-inline: auto; }
+.portfolio-quote blockquote p {
+  color: var(--white);
+  font-size: clamp(1.45rem, 2.9vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -.035em;
+}
+.portfolio-quote figcaption { margin-top: 16px; }
 .portfolio-quote figcaption strong { color: var(--orange-light); }
-.portfolio-quote-controls { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 18px; }
+.portfolio-quote-controls { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 .portfolio-quote-controls button { color: var(--gray); }
 .portfolio-quote-controls button[aria-pressed="true"] { color: var(--orange-light); }
 
 .case-header { display: grid; gap: 16px; padding-block: clamp(16px, 3.5vw, 44px) clamp(32px, 5vw, 68px); }
 .case-header h1 {
-  max-width: 19ch;
-  font-size: clamp(2.9rem, 7.4vw, 6.75rem);
+  max-width: 22ch;
+  font-size: clamp(2.65rem, 5.8vw, 5.8rem);
+  line-height: 1.02;
   overflow-wrap: anywhere;
-  text-wrap: balance;
+  text-wrap: pretty;
 }
-.case-study { --case-copy-width: 75%; }
 .case-header .lead,
 .case-caption,
 .case-intro > :is(h2, p),
 .case-narrative-copy,
-.case-outcome ul,
-.case-quote blockquote { width: var(--case-copy-width); max-width: none; }
+.case-outcome ul { width: var(--section-copy-width); max-width: none; }
 .case-hero-photo { margin: 9px 0 0; overflow: hidden; border-radius: 8px; background: var(--surface); }
 .case-hero-photo img { width: 100%; aspect-ratio: 2.05; object-fit: cover; }
 .case-study .section { border-top: 1px solid var(--line); }
-.case-study h2 { font-size: clamp(2rem, 4.35vw, 4rem); text-wrap: balance; }
-.case-intro { display: grid; justify-items: center; gap: 16px; margin-bottom: clamp(22px, 4vw, 44px); text-align: center; }
+.case-intro { display: grid; justify-items: center; gap: 16px; margin-bottom: clamp(22px, 4vw, 44px); }
 .case-metrics { --columns: 3; justify-content: center; }
 .case-metrics .metric-value { font-size: clamp(1.65rem, 3.75vw, 3.55rem); }
 .case-narrative { display: grid; gap: clamp(24px, 4vw, 52px); }
 .case-narrative-copy { margin-inline: auto; }
 .case-prose h2 { max-width: none; }
-.case-prose { display: grid; gap: 16px; }
+.case-prose { display: grid; gap: 14px; }
+.case-prose, .case-caption, .case-intro p, .case-outcome ul { font-size: var(--editorial-copy); }
 .case-prose h2:not(:first-child) { margin-top: 22px; }
 .case-prose p { white-space: pre-line; }
 .case-prose ul { display: grid; gap: 7px; margin: 0; padding-left: 1.2em; color: var(--gray); }
@@ -144,24 +166,13 @@
 }
 .case-logos img { width: auto; max-width: min(135px, 40vw); height: auto; max-height: 48px; }
 .challenge-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
-.challenge-grid article { overflow: hidden; padding: 0 16px 20px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
-.challenge-grid img { width: calc(100% + 32px); max-width: none; aspect-ratio: 1.55; margin: 0 -16px 18px; object-fit: cover; }
-.challenge-grid h3 { margin-top: 16px; font-size: clamp(1.2rem, 1.9vw, 1.65rem); }
-.challenge-grid p { margin-top: 8px; font-size: .9rem; }
+.challenge-grid article { min-width: 0; padding-block: 15px; border-top: 1px solid var(--line); }
+.challenge-grid img { aspect-ratio: 1.6; border-radius: 5px; object-fit: cover; }
+.challenge-grid h3 { font-size: clamp(1.2rem, 1.8vw, 1.55rem); letter-spacing: -.025em; }
+.challenge-grid img + h3 { margin-top: 14px; }
+.challenge-grid p { margin-top: 8px; }
 .case-outcome ul { display: grid; gap: 14px; margin: 0 auto; padding-left: 1.25em; color: var(--gray); }
-.case-action {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px 24px;
-  padding: clamp(18px, 3vw, 36px);
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--surface);
-}
-.case-action p { color: var(--white); font-weight: 750; }
-.case-action a { flex-shrink: 0; }
-.case-action + .section, .case-study > .section + .case-action { margin-top: 20px; }
+.case-action { margin-block: clamp(20px, 3vw, 36px); }
 .case-quote { margin: 0 0 24px; }
 .case-quote:has(> img) { min-height: 285px; align-items: center; background: var(--black); }
 .case-quote > img { opacity: .25; }
@@ -172,13 +183,11 @@
   .portfolio-grid, .challenge-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 760px) {
-  .case-study { --case-copy-width: 100%; }
   .case-study .case-with-photo { grid-template-columns: minmax(0, 1fr); }
-  .case-header h1 { font-size: clamp(2.6rem, 9vw, 4.5rem); }
+  .case-header h1 { font-size: clamp(2.5rem, 9vw, 4.25rem); }
+  .portfolio-banner h1, .portfolio-index-title h1 { font-size: clamp(2.5rem, 10vw, 4.25rem); }
   .case-hero-photo img { aspect-ratio: 1.55; }
   .case-metrics { --columns: 2; }
-  .case-action { flex-wrap: wrap; }
-  .case-action a { flex-shrink: 1; }
 }
 @media (max-width: 560px) {
   .portfolio-grid, .related-work .portfolio-grid, .challenge-grid, .case-gallery { grid-template-columns: minmax(0, 1fr); }

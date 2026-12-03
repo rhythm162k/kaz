@@ -12,7 +12,7 @@ function Image({ image, priority = false }: { image: CompanyImage; priority?: bo
 
 function Action({ link, primary = false }: { link: CompanyLink; primary?: boolean }) {
   return (
-    <a className={primary ? 'button' : 'inline-link'} href={link.href}>
+    <a className={primary ? 'button' : 'inline-link'} href={link.href === 'https://www.kaz.com.bd/contact' ? siteRoot + 'contact/' : link.href}>
       {link.label} <span className="link-arrow" aria-hidden="true">↗</span>
     </a>
   );
@@ -91,8 +91,8 @@ function Block({ block, id }: { block: CompanyBlock; id: string }) {
                 {item.link && <Action link={item.link} />}
               </article>
             )) : block.items.map((item) => (
-              <figure className="company-card company-quote" key={item.name} data-reveal="rise">
-                <blockquote><p>“{item.quote}”</p></blockquote>
+              <figure className="voice" key={item.name} data-reveal="rise">
+                <blockquote><p>{item.quote}</p></blockquote>
                 <figcaption><strong>{item.name}</strong><p>{item.role}</p></figcaption>
               </figure>
             ))}
@@ -121,7 +121,7 @@ function Block({ block, id }: { block: CompanyBlock; id: string }) {
       return <Testimonials />;
     case 'cta':
       return (
-        <section className="company-callout" aria-labelledby={id}>
+        <section className="action-panel" aria-labelledby={id}>
           <h2 id={id}>{block.title}</h2>
           <Action link={block.link} primary />
         </section>

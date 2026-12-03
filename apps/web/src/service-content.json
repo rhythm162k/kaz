@@ -1,0 +1,5046 @@
+{
+  "/services": {
+    "title": "Services",
+    "pageTitle": "Custom Software Development in Bangladesh | Kaz Software",
+    "description": "Kaz Software builds custom software, cloud, AI and QA solutions in Dhaka, Bangladesh, with IT consulting and global delivery since 2004.",
+    "hero": {
+      "src": "services/services-hero.webp",
+      "alt": "",
+      "form": "photo"
+    },
+    "sections": [
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Engineering Services"
+          },
+          {
+            "kind": "text",
+            "text": "Crafting Digital Masterpieces, One Line of Code at a Time"
+          },
+          {
+            "kind": "text",
+            "text": "We transform your ideas into exceptional digital experiences. Our team of creative geniuses and tech wizards work tirelessly to deliver custom software solutions that not only meet but exceed your expectations. Whether it’s a sleek web application or a robust enterprise system, we’ve got you covered. Let’s build something amazing together!"
+          }
+        ],
+        "images": [
+          {
+            "src": "services/services-1-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": [
+          {
+            "label": "Software Engineering",
+            "href": "https://www.kaz.com.bd/services/software-engineering-web"
+          },
+          {
+            "label": "Software Resource Rental",
+            "href": "https://www.kaz.com.bd/services/performance-testing-service"
+          },
+          {
+            "label": "IT Maintainance & Support",
+            "href": "https://www.kaz.com.bd/services/it-maintenance-support"
+          },
+          {
+            "label": "Digital Design",
+            "href": "https://www.kaz.com.bd/services/digital-design-daas"
+          },
+          {
+            "label": "IT Consulting",
+            "href": "https://www.kaz.com.bd/services/it-consulting"
+          },
+          {
+            "label": "Staff Augmentation",
+            "href": "https://www.kaz.com.bd/services/staff-augmentation"
+          },
+          {
+            "label": "Digital Marketing",
+            "href": "https://www.kaz.com.bd/services/digital-marketing"
+          }
+        ],
+        "layout": "split"
+      },
+      {
+        "kind": "action",
+        "title": "Ready to turn ideas into reality?",
+        "link": {
+          "label": "Get Started Now!",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [],
+        "images": [],
+        "links": [],
+        "testimonial": {
+          "title": "Customer Voice",
+          "quote": "I've partnered with Kaz for over 10 years. They are my go-to for good reasons; quality code, great service, cost-effective, easy to work with.",
+          "name": "PJ Bellomo",
+          "credit": "Co-Founder & CEO, Piston, Inc.",
+          "image": {
+            "src": "services/services-3-2.webp",
+            "alt": "pj-bellomo",
+            "form": "logo"
+          }
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Advanced Technologies"
+          },
+          {
+            "kind": "text",
+            "text": "Cutting-Edge Tech, Timeless Quality"
+          },
+          {
+            "kind": "text",
+            "text": "Dive into the future with Kaz Software’s top-notch technology stack. We stay ahead of the curve, embracing the latest advancements to ensure your project is built on a foundation of innovation and reliability. From AI and machine learning to cloud computing and beyond, we harness the power of technology to drive your business forward. Join us on this tech-savvy journey!"
+          }
+        ],
+        "images": [
+          {
+            "src": "services/services-3-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": [
+          {
+            "label": ".NET Development",
+            "href": "https://www.kaz.com.bd/technologies/dot-net-development"
+          },
+          {
+            "label": "AWS Development",
+            "href": "https://www.kaz.com.bd/technologies/aws-development"
+          },
+          {
+            "label": "Java Development",
+            "href": "https://www.kaz.com.bd/technologies/java-development"
+          },
+          {
+            "label": "Azure Development",
+            "href": "https://www.kaz.com.bd/technologies/azure-development"
+          },
+          {
+            "label": "PHP Development",
+            "href": "https://www.kaz.com.bd/technologies/php-development"
+          },
+          {
+            "label": "iOS Development",
+            "href": "https://www.kaz.com.bd/technologies/ios-development"
+          },
+          {
+            "label": "Node.js Development",
+            "href": "https://www.kaz.com.bd/technologies/node-js-development"
+          },
+          {
+            "label": "Android Development",
+            "href": "https://www.kaz.com.bd/technologies/android-development"
+          },
+          {
+            "label": "Flutter Development",
+            "href": "https://www.kaz.com.bd/technologies/flutter-development"
+          },
+          {
+            "label": "AI Development",
+            "href": "https://www.kaz.com.bd/technologies/ai-development"
+          },
+          {
+            "label": "Frontend Development",
+            "href": "https://www.kaz.com.bd/technologies/frontend-development"
+          },
+          {
+            "label": "VR Development",
+            "href": "https://www.kaz.com.bd/technologies/vr-development"
+          },
+          {
+            "label": "SQL Server Development",
+            "href": "https://www.kaz.com.bd/technologies/sql-server-development"
+          },
+          {
+            "label": "eCommerce",
+            "href": "https://www.kaz.com.bd/technologies/ecommerce"
+          },
+          {
+            "label": "MySQL Development",
+            "href": "https://www.kaz.com.bd/technologies/my-sql-development"
+          },
+          {
+            "label": "Python",
+            "href": "https://www.kaz.com.bd/technologies/python"
+          }
+        ],
+        "layout": "split"
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Quality management"
+          },
+          {
+            "kind": "text",
+            "text": "Kaz Software is a quality-driven software development company, committed to setting and maintaining high standards in engineering practices. We follow proven processes and comply with established quality and information security frameworks to ensure every solution is robust, secure, and built to last."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/services-4-1.webp",
+            "alt": "Quality management",
+            "form": "strip"
+          }
+        ],
+        "links": [],
+        "layout": "paired",
+        "aside": [
+          {
+            "kind": "item",
+            "text": "Quality management and information security compliance"
+          },
+          {
+            "kind": "item",
+            "text": "Rigorous testing and validation at every development stage"
+          },
+          {
+            "kind": "item",
+            "text": "Proactive system performance monitoring and coordination"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Want tech that’s ahead of the game?",
+        "link": {
+          "label": "Explore Our Tech!",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Pricing models"
+          },
+          {
+            "kind": "heading",
+            "text": "Time & Material"
+          },
+          {
+            "kind": "text",
+            "text": "In this model, you pay for the actual hours worked on your project, along with any agreed expenses. It’s well-suited for Agile development, where scope and priorities evolve over time. The flexibility allows you to scale the team size and adjust workloads as your project grows."
+          },
+          {
+            "kind": "text",
+            "text": "A pay-as-you-go model where you’re billed for actual hours and effort, ideal for Agile projects with changing scope and shifting priorities."
+          },
+          {
+            "kind": "heading",
+            "text": "Dedicated Team"
+          },
+          {
+            "kind": "text",
+            "text": "This model gives you a hand-picked team of IT professionals working exclusively on your project. Engagement typically starts from part-time equivalents and can expand as needed. It’s the most effective choice for long-term projects, giving you the expertise you need without the overhead of managing in-house staff."
+          },
+          {
+            "kind": "text",
+            "text": "A partnership model with a fully committed team working as an extension of your staff, giving you stability, expertise, and cost efficiency for long-term projects."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/services-6-1.webp",
+            "alt": "",
+            "form": "logo"
+          },
+          {
+            "src": "services/services-6-2.webp",
+            "alt": "",
+            "form": "logo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [],
+        "images": [
+          {
+            "src": "services/services-7-1.webp",
+            "alt": "",
+            "form": "strip"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Global delivery"
+          },
+          {
+            "kind": "text",
+            "text": "Kaz Software delivers software engineering and consulting services to clients in 20+ countries across Asia, Europe, and North America. From our Dhaka headquarters, we combine local expertise with global best practices to create reliable, innovative solutions."
+          },
+          {
+            "kind": "subheading",
+            "text": "Our talent pool"
+          },
+          {
+            "kind": "heading",
+            "text": "90%"
+          },
+          {
+            "kind": "text",
+            "text": "hold BS, MSc, or MBA degrees"
+          },
+          {
+            "kind": "heading",
+            "text": "70%"
+          },
+          {
+            "kind": "text",
+            "text": "senior & mid-level specialists"
+          },
+          {
+            "kind": "heading",
+            "text": "35%"
+          },
+          {
+            "kind": "text",
+            "text": "of our team with 5+ years tenure"
+          }
+        ],
+        "images": [],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Tailored Solutions"
+          },
+          {
+            "kind": "text",
+            "text": "Tailored Solutions for Tomorrow’s Challenges"
+          },
+          {
+            "kind": "text",
+            "text": "We believe in solutions that fit like a glove. Our bespoke approach means we listen, understand, and deliver precisely what your business needs to thrive in a competitive landscape. No cookie-cutter templates here – just personalized strategies that solve your unique problems. Let’s create solutions that make a difference!"
+          }
+        ],
+        "images": [
+          {
+            "src": "services/services-9-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": [
+          {
+            "label": "Furniture eCommerce Software",
+            "href": "https://www.kaz.com.bd/solutions/furniture-ecommerce-software"
+          },
+          {
+            "label": "MIS Platforms",
+            "href": "https://www.kaz.com.bd/solutions/mis-platforms"
+          },
+          {
+            "label": "Field Sales Force Solution",
+            "href": "https://www.kaz.com.bd/solutions/field-sales-force-solution"
+          },
+          {
+            "label": "CMS",
+            "href": "https://www.kaz.com.bd/solutions/omnisight-marketing-analytics"
+          }
+        ],
+        "layout": "split"
+      }
+    ]
+  },
+  "/services/digital-design-daas": {
+    "title": "Design as a Service (DaaS)",
+    "pageTitle": "Design as a Service (DaaS) & AI Design | Kaz Software",
+    "description": "Design as a Service by Kaz Software delivers expert UI/UX, product, and brand design with fast turnaround, certified designers, and seamless collaboration.",
+    "hero": {
+      "src": "services/digital-design-daas-hero.webp",
+      "alt": "",
+      "form": "photo"
+    },
+    "sections": [
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "DaaS at a glance"
+          },
+          {
+            "kind": "text",
+            "text": "With over two decades of design experience, a team of certified professionals, and efficient delivery timelines, we provide comprehensive DaaS solutions that support creative workflows and translate ideas into well-executed outcomes."
+          },
+          {
+            "kind": "heading",
+            "text": "21+ Years of Design Expertise"
+          },
+          {
+            "kind": "text",
+            "text": "Decades of experience crafting impactful designs."
+          },
+          {
+            "kind": "heading",
+            "text": "22+ Certified Designers"
+          },
+          {
+            "kind": "text",
+            "text": "A team of 22+ certified design professionals."
+          },
+          {
+            "kind": "heading",
+            "text": "80% Designer Retention"
+          },
+          {
+            "kind": "text",
+            "text": "80 % of our senior designers stay with us for 4+ years."
+          },
+          {
+            "kind": "heading",
+            "text": "Fast Project Turnarounds"
+          },
+          {
+            "kind": "text",
+            "text": "Quick project initiation within 2-4 weeks."
+          },
+          {
+            "kind": "heading",
+            "text": "Diverse Design Tools"
+          },
+          {
+            "kind": "text",
+            "text": "Mastery in top tools like Figma, Adobe, and more."
+          },
+          {
+            "kind": "heading",
+            "text": "Comprehensive DaaS Solutions"
+          },
+          {
+            "kind": "text",
+            "text": "End-to-end design services tailored to your needs."
+          }
+        ],
+        "images": [],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Power up your workflow with DaaS"
+          },
+          {
+            "kind": "text",
+            "text": "Instant access to top design tools, expert guidance, and seamless collaboration."
+          },
+          {
+            "kind": "text",
+            "text": "Streamline your creative process with an all-in-one DaaS solution, giving you access to experienced designers and advanced tools such as Framer, ProtoPie, Rive, Principle, and Spline to turn ideas into well-crafted outcomes."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/digital-design-daas-2-1.webp",
+            "alt": "",
+            "form": "strip"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Process"
+          }
+        ],
+        "images": [
+          {
+            "src": "services/digital-design-daas-3-1.webp",
+            "alt": "",
+            "form": "strip"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "statement",
+        "images": [
+          {
+            "src": "services/digital-design-daas-4-1.webp",
+            "alt": "",
+            "form": "logo"
+          }
+        ],
+        "quote": "“Design is not just what it looks like and feels like. Design is how it works.”",
+        "context": "Apple’s design-led philosophy, championed by Steve Jobs, set the global benchmark for UX and UI excellence.",
+        "credit": "Apple"
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Crafting exceptional UI/UX across industries"
+          },
+          {
+            "kind": "text",
+            "text": "Tailored experiences, industry-specific insights, lasting impact."
+          },
+          {
+            "kind": "text",
+            "text": "Our design expertise spans a diverse range of industries, where we bring intuitive and engaging user experiences to life. Whether it’s finance, healthcare, retail, or telecom, we tailor our UI/UX solutions to meet the unique needs of each sector, ensuring every interaction is seamless and impactful."
+          },
+          {
+            "kind": "heading",
+            "text": "UI/UX Design"
+          },
+          {
+            "kind": "text",
+            "text": "Skilled designers ready to shape intuitive digital experiences. Elevate Your UI/UX"
+          },
+          {
+            "kind": "heading",
+            "text": "Product Design"
+          },
+          {
+            "kind": "text",
+            "text": "Experts who turn ideas into clear, usable product journeys. Deploy Product Visionaries"
+          },
+          {
+            "kind": "heading",
+            "text": "Brand Design"
+          },
+          {
+            "kind": "text",
+            "text": "Creative specialists who bring your brand identity to life. Unleash Brand Power"
+          },
+          {
+            "kind": "heading",
+            "text": "Interaction Design"
+          },
+          {
+            "kind": "text",
+            "text": "Design pros focused on smooth, meaningful user interactions. Activate Interaction Masters"
+          }
+        ],
+        "images": [
+          {
+            "src": "services/digital-design-daas-5-1.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/digital-design-daas-5-2.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/digital-design-daas-5-3.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/digital-design-daas-5-4.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Book a call with our experts and start turning your ideas into reality.",
+        "link": {
+          "label": "Start Now",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Why settle for less when you can design with the best?"
+          },
+          {
+            "kind": "text",
+            "text": "Direct collaboration, bespoke designs, seamless delivery."
+          },
+          {
+            "kind": "text",
+            "text": "At Kaz Software, our in-house team of design professionals brings unmatched creativity and precision to every project, delivering tailored solutions that perfectly align with your vision. Skip the agency middleman and work directly with our experts to achieve design excellence without compromise."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/digital-design-daas-7-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": [],
+        "layout": "split"
+      },
+      {
+        "kind": "action",
+        "title": "Get a free consultation to explore how we can elevate your project.",
+        "link": {
+          "label": "Meet Us",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Client spotlight: selected work",
+        "items": [
+          {
+            "title": "Paint eCommerce ecosystem",
+            "href": "/our-work/berger-paints-bangladesh",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "RetailTech / Manufacturing"
+              },
+              {
+                "kind": "heading",
+                "text": "500,000+"
+              },
+              {
+                "kind": "text",
+                "text": "direct online buyers served"
+              },
+              {
+                "kind": "text",
+                "text": "A unified digital platform powering D2C sales, dealer ordering, campaign management, and high-traffic scalability — delivering 1.2M+ annual brand impressions."
+              }
+            ],
+            "image": {
+              "src": "services/digital-design-daas-9-1.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          },
+          {
+            "title": "Trade compliance engine",
+            "href": "/our-work/hts-rcp",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "TradeTech"
+              },
+              {
+                "kind": "heading",
+                "text": "150K+"
+              },
+              {
+                "kind": "text",
+                "text": "import classifications processed"
+              },
+              {
+                "kind": "text",
+                "text": "A co-built HTS platform delivering accurate tariff search, PGA"
+              },
+              {
+                "kind": "text",
+                "text": "rule checks, and real-time regulatory updates for US"
+              },
+              {
+                "kind": "text",
+                "text": "import/export teams."
+              }
+            ],
+            "image": {
+              "src": "services/digital-design-daas-9-2.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "work",
+        "title": "Selected work",
+        "items": [
+          {
+            "title": "A supply chain visibility platform",
+            "href": "/portfolio/p1ston",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Supply Chain"
+              },
+              {
+                "kind": "text",
+                "text": "Learn how Kaz helped a New York startup build a SaaS platform that automates workflows and gives manufacturers real-time insights."
+              }
+            ],
+            "image": {
+              "src": "services/digital-design-daas-10-1.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          },
+          {
+            "title": "A gamified learning platform for kids",
+            "href": "/our-work/hakma",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Edtech"
+              },
+              {
+                "kind": "text",
+                "text": "Discover how Kaz built Hakma’s gamified app and publishing platform delivering books, videos, and games for young Muslims worldwide."
+              }
+            ],
+            "image": {
+              "src": "services/digital-design-daas-10-2.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/services/digital-marketing": {
+    "title": "Digital Marketing",
+    "pageTitle": "Digital Marketing Services & Growth Solutions | Kaz Software",
+    "description": "Data-driven digital marketing services by Kaz Software. SEO, social media, content, email automation, and analytics to boost visibility and ROI.",
+    "hero": {
+      "src": "services/digital-marketing-hero.webp",
+      "alt": "",
+      "form": "photo"
+    },
+    "sections": [
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Key marketing tools that support growth"
+          },
+          {
+            "kind": "text",
+            "text": "Crafting mobile experiences, secure and feature-rich, that elevate your business."
+          },
+          {
+            "kind": "text",
+            "text": "In today’s digital landscape, having the right marketing tools supports effective execution. From social media management to SEO optimization, these platforms help strengthen online presence and streamline day-to-day marketing activities."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/digital-marketing-1-1.webp",
+            "alt": "hubspot",
+            "form": "strip"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "statement",
+        "images": [
+          {
+            "src": "services/digital-marketing-2-1.webp",
+            "alt": "Facebook",
+            "form": "logo"
+          },
+          {
+            "src": "services/digital-marketing-2-2.webp",
+            "alt": "Instagram",
+            "form": "logo"
+          }
+        ],
+        "quote": "“More than 200 million businesses use our platforms to reach customers.”",
+        "context": "Facebook and Instagram remain the world’s most widely used channels for digital marketing and brand visibility.",
+        "credit": "Meta"
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Smart marketing. Smarter pricing."
+          },
+          {
+            "kind": "text",
+            "text": "Tailored plans, transparent costs, no surprises."
+          },
+          {
+            "kind": "text",
+            "text": "Kaz Software crafts custom and platform-based desktop applications that transform your internal workflows, streamline business operations, and enhance customer interactions, while also bringing innovative digital solutions to life."
+          },
+          {
+            "kind": "heading",
+            "text": "KEY DIGITAL SOLUTIONS"
+          },
+          {
+            "kind": "item",
+            "text": "Social media Management"
+          },
+          {
+            "kind": "item",
+            "text": "Content creation & Curation"
+          },
+          {
+            "kind": "item",
+            "text": "SEO Optimization tools"
+          },
+          {
+            "kind": "item",
+            "text": "Email marketing Automation"
+          },
+          {
+            "kind": "item",
+            "text": "Analytics & reporting Dashboards"
+          },
+          {
+            "kind": "heading",
+            "text": "PRICING"
+          },
+          {
+            "kind": "item",
+            "text": "Free basic plan with contract"
+          },
+          {
+            "kind": "item",
+            "text": "Pro plan: $180 per person per year (Founders' Choice)"
+          },
+          {
+            "kind": "item",
+            "text": "Teams plan starting from $400 per year for group of 5 (SMEs)"
+          },
+          {
+            "kind": "item",
+            "text": "30-day free trial"
+          },
+          {
+            "kind": "heading",
+            "text": "LIMITATIONS"
+          },
+          {
+            "kind": "item",
+            "text": "Limited to 3 posts per week, because we know you like to keep things exclusive."
+          },
+          {
+            "kind": "item",
+            "text": "Requires creative genius-supplies not included."
+          },
+          {
+            "kind": "item",
+            "text": "Only for those who enjoy reading fine print."
+          },
+          {
+            "kind": "item",
+            "text": "After 30 days, prepare for withdrawal symptoms."
+          },
+          {
+            "kind": "item",
+            "text": "Real-time results may lead to obsessive refreshing!"
+          }
+        ],
+        "images": [
+          {
+            "src": "services/digital-marketing-3-1.webp",
+            "alt": "digital marketing-1",
+            "form": "logo"
+          },
+          {
+            "src": "services/digital-marketing-3-2.webp",
+            "alt": "Dollar",
+            "form": "logo"
+          },
+          {
+            "src": "services/digital-marketing-3-3.webp",
+            "alt": "Limitation",
+            "form": "logo"
+          }
+        ],
+        "links": [],
+        "layout": "comparison"
+      },
+      {
+        "kind": "action",
+        "title": "Elevate your online presence with targeted digital marketing strategies.",
+        "link": {
+          "label": "Boost Visibility",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Our digital marketing services"
+          },
+          {
+            "kind": "text",
+            "text": "We deliver cutting-edge digital marketing solutions to empower your business with strategies that drive engagement, increase brand visibility, and maximize ROI."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/digital-marketing-5-1.webp",
+            "alt": "Sunflower",
+            "form": "strip"
+          }
+        ],
+        "links": [],
+        "layout": "paired",
+        "mediaColumn": "main",
+        "aside": [
+          {
+            "kind": "subheading",
+            "text": "SERVICES INCLUDE:"
+          },
+          {
+            "kind": "item",
+            "text": "Assess Your Business Goals and Market Landscape"
+          },
+          {
+            "kind": "item",
+            "text": "Define Key Performance Indicators (KPIs) and Metrics"
+          },
+          {
+            "kind": "item",
+            "text": "Develop a Comprehensive Digital Marketing Plan"
+          },
+          {
+            "kind": "item",
+            "text": "Implement and Optimize Marketing Campaigns"
+          },
+          {
+            "kind": "item",
+            "text": "Leverage Data Analytics for Insights"
+          },
+          {
+            "kind": "item",
+            "text": "Enhance Brand Presence Across Channels"
+          },
+          {
+            "kind": "item",
+            "text": "Continuous Monitoring and Strategy Adjustment"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Transform clicks into customers with our data-driven marketing solutions.",
+        "link": {
+          "label": "Drive Conversions",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Our digital marketing project roadmap strategy development"
+          }
+        ],
+        "images": [
+          {
+            "src": "services/digital-marketing-7-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Expand your audience and grow your brand through expert digital campaigns.",
+        "link": {
+          "label": "Maximize Reach",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Selected work",
+        "items": [
+          {
+            "title": "A large-scale training MIS",
+            "href": "/our-work/swiss-contact",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Training"
+              },
+              {
+                "kind": "text",
+                "text": "See how Kaz developed Swisscontact’s B-SkillFUL MIS, managing 40,000 trainees, training providers, and donor reporting."
+              }
+            ],
+            "image": {
+              "src": "services/digital-marketing-9-1.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          },
+          {
+            "title": "A first VR shooting game",
+            "href": "/portfolio/htc-vive",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "VR"
+              },
+              {
+                "kind": "text",
+                "text": "Read about Kaz’s first VR project — building a Unity-based shooter for HTC VIVE, with new lessons in immersive UX."
+              }
+            ],
+            "image": {
+              "src": "services/digital-marketing-9-2.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/services/it-consulting": {
+    "title": "IT Consulting",
+    "pageTitle": "IT Consulting Services & Technology Advisory | Kaz Software",
+    "description": "Expert IT consulting services by Kaz Software. Align technology with business goals through cloud, security, transformation, and strategic advisory.",
+    "hero": {
+      "src": "services/it-consulting-hero.webp",
+      "alt": "",
+      "form": "photo"
+    },
+    "sections": [
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Expert IT consulting, tailored for you"
+          },
+          {
+            "kind": "text",
+            "text": "Smart solutions, tailored strategies, and proven success."
+          },
+          {
+            "kind": "text",
+            "text": "We create software roadmaps that cut implementation time by 30% , ensuring smooth transitions and optimized investments.",
+            "emphasis": "cut implementation time by 30%"
+          },
+          {
+            "kind": "text",
+            "text": "Our tech advisory services helped 85% of clients select the best platform for long-term success.",
+            "emphasis": "helped 85% of clients select the best platform"
+          },
+          {
+            "kind": "text",
+            "text": "Over 90% of businesses we consult find the ideal CRM , ERP, or custom solution for their specific needs.",
+            "emphasis": "Over 90% of businesses we consult find the ideal CRM"
+          }
+        ],
+        "images": [
+          {
+            "src": "services/it-consulting-1-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": [],
+        "layout": "paired",
+        "mediaColumn": "aside",
+        "aside": [
+          {
+            "kind": "text",
+            "text": "Since 2004, we’ve helped organizations streamline operations, improve services, and launch new digital products. Our IT consulting services focus on shaping practical technology environments that align with business goals, strengthen capabilities, and support better customer experiences."
+          }
+        ]
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Strategic IT consulting"
+          },
+          {
+            "kind": "text",
+            "text": "Aligned solutions, industry-focused, future-ready"
+          }
+        ],
+        "images": [
+          {
+            "src": "services/it-consulting-2-1.webp",
+            "alt": "it consulting-1",
+            "form": "strip"
+          }
+        ],
+        "links": [],
+        "layout": "paired",
+        "mediaColumn": "aside",
+        "aside": [
+          {
+            "kind": "text",
+            "text": "Stay ahead with technology-driven strategies tailored to your business needs. Our IT consulting services help you select and implement solutions that improve operations and support growth. The focus is on practical guidance, informed decisions, and long-term value."
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Transform your business with cutting-edge IT solutions and tailored strategies.",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Transform your technology with focused IT consulting"
+          },
+          {
+            "kind": "text",
+            "text": "Cloud, Security, Transformation, Infrastructure."
+          },
+          {
+            "kind": "text",
+            "text": "Our IT consulting services help streamline operations, strengthen security, and align technology with business objectives. The focus is on building scalable, resilient systems that are prepared for change. Through clear guidance and practical execution, we support meaningful and sustainable digital transformation."
+          },
+          {
+            "kind": "heading",
+            "text": "Cloud"
+          },
+          {
+            "kind": "text",
+            "text": "We help you move to the cloud smoothly, ensuring performance and data security."
+          },
+          {
+            "kind": "heading",
+            "text": "Security"
+          },
+          {
+            "kind": "text",
+            "text": "Protect your systems with custom cybersecurity solutions against modern threats."
+          },
+          {
+            "kind": "heading",
+            "text": "Transformation"
+          },
+          {
+            "kind": "text",
+            "text": "Streamline your digital transformation, aligning tech with your goals."
+          },
+          {
+            "kind": "heading",
+            "text": "Infrastructure"
+          },
+          {
+            "kind": "text",
+            "text": "Optimize your IT setup for better performance and scalability."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/it-consulting-4-1.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/it-consulting-4-2.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/it-consulting-4-3.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/it-consulting-4-4.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "statement",
+        "images": [
+          {
+            "src": "services/it-consulting-5-1.webp",
+            "alt": "accenture",
+            "form": "logo"
+          }
+        ],
+        "quote": "“Every business is becoming a digital business.”",
+        "context": "Accenture’s global research highlights how enterprises depend on IT consulting partners to modernize systems and drive digital transformation.",
+        "credit": "Accenture"
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Quality management"
+          },
+          {
+            "kind": "text",
+            "text": "We are a quality-driven software development organization, committed to maintaining strong engineering standards. By following proven processes and established quality and information security frameworks, solutions are designed to be reliable, secure, and sustainable over time."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/services-4-1.webp",
+            "alt": "Quality management",
+            "form": "strip"
+          }
+        ],
+        "links": [],
+        "layout": "paired",
+        "aside": [
+          {
+            "kind": "item",
+            "text": "Quality management and information security compliance"
+          },
+          {
+            "kind": "item",
+            "text": "Rigorous testing and validation at every development stage"
+          },
+          {
+            "kind": "item",
+            "text": "Proactive system performance monitoring and coordination"
+          }
+        ]
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Empower your business with smart tech solutions"
+          },
+          {
+            "kind": "text",
+            "text": "Leverage AI, blockchain, and IoT, effortlessly, securely, and effectively."
+          },
+          {
+            "kind": "text",
+            "text": "We integrate emerging technologies such as AI, blockchain, and AR/VR into existing IT environments with a focus on stability and long-term value. The approach supports smooth adoption and helps organizations apply innovation where it creates practical advantage."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/it-consulting-7-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": [],
+        "layout": "split"
+      },
+      {
+        "kind": "action",
+        "title": "Discover how our expert consulting can streamline your software implementation and tech choices.",
+        "link": {
+          "label": "Explore Now",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Client spotlight: selected work",
+        "items": [
+          {
+            "title": "Emergency response system",
+            "href": "/our-work/the-british-red-cross",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "NGO / Humanitarian"
+              },
+              {
+                "kind": "heading",
+                "text": "10,000+"
+              },
+              {
+                "kind": "text",
+                "text": "daily emergency case records managed"
+              },
+              {
+                "kind": "text",
+                "text": "A national-scale humanitarian coordination platform enabling faster case intake, volunteer mobilization, and crisis reporting during peak emergency loads."
+              }
+            ],
+            "image": {
+              "src": "services/it-consulting-9-1.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          },
+          {
+            "title": "Telecom commerce suite",
+            "href": "/our-work/thompson-reuters",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Telecom Digital"
+              },
+              {
+                "kind": "heading",
+                "text": "1M+"
+              },
+              {
+                "kind": "text",
+                "text": "monthly active digital users"
+              },
+              {
+                "kind": "text",
+                "text": "A high-traffic telecom platform powering device sales,"
+              },
+              {
+                "kind": "text",
+                "text": "account services, analytics, and nationwide promotional"
+              },
+              {
+                "kind": "text",
+                "text": "scaling with zero downtime."
+              }
+            ],
+            "image": {
+              "src": "services/it-consulting-9-2.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "work",
+        "title": "Selected work",
+        "items": [
+          {
+            "title": "A location-based conversation app",
+            "href": "/our-work/yourview",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Social App"
+              },
+              {
+                "kind": "text",
+                "text": "Discover how Kaz built YourView, connecting people in real time through location-driven conversations with scalable architecture."
+              }
+            ],
+            "image": {
+              "src": "services/it-consulting-10-1.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          },
+          {
+            "title": "An AI-powered crop protection platform",
+            "href": "/portfolio/virus-shield-bioscience",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Agritech"
+              },
+              {
+                "kind": "text",
+                "text": "Learn how Kaz partnered with Virus Shield Biosciences to build PlantGuard AI, a drone-based solution that detects crop viruses early and guides targeted pesticide use."
+              }
+            ],
+            "image": {
+              "src": "services/it-consulting-10-2.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/services/it-maintenance-support": {
+    "title": "IT Maintenance & Support",
+    "pageTitle": "Software Maintenance & IT Support Services | Kaz Software",
+    "description": "Reliable IT maintenance and support services with L1–L3 coverage. Kaz Software ensures uptime, performance, security, and long-term system stability.",
+    "hero": {
+      "src": "services/it-maintenance-support-hero.webp",
+      "alt": "",
+      "form": "photo"
+    },
+    "sections": [
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Comprehensive multi-tier software support services"
+          },
+          {
+            "kind": "text",
+            "text": "To tackle your software challenges effectively, we offer three tailored support packages, each designed with varying levels of coverage across L1, L2, and L3 tiers of technical support."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/it-maintenance-support-1-1.webp",
+            "alt": "Studying image",
+            "form": "strip"
+          }
+        ],
+        "links": [],
+        "layout": "paired",
+        "mediaColumn": "main",
+        "aside": [
+          {
+            "kind": "subheading",
+            "text": "SERVICES INCLUDE:"
+          },
+          {
+            "kind": "subheading",
+            "text": "User-Level Support"
+          },
+          {
+            "kind": "text",
+            "text": "We quickly resolve user-facing issues and minor glitches before they escalate."
+          },
+          {
+            "kind": "subheading",
+            "text": "Comprehensive Troubleshooting"
+          },
+          {
+            "kind": "text",
+            "text": "We diagnose and fix system bugs, handling critical configurations and updates."
+          },
+          {
+            "kind": "subheading",
+            "text": "Advanced Diagnostics"
+          },
+          {
+            "kind": "text",
+            "text": "Our experts dive into code to resolve complex issues and optimize performance."
+          },
+          {
+            "kind": "subheading",
+            "text": "Proactive Maintenance"
+          },
+          {
+            "kind": "text",
+            "text": "We prevent disruptions with regular updates and proactive fixes."
+          },
+          {
+            "kind": "subheading",
+            "text": "Performance Enhancement"
+          },
+          {
+            "kind": "text",
+            "text": "We optimize your system and add new features for improved efficiency."
+          }
+        ]
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Our numbers at a glance"
+          },
+          {
+            "kind": "text",
+            "text": "Explore the results of our IT maintenance and support solutions that empower businesses across industries."
+          }
+        ],
+        "images": [],
+        "links": [],
+        "highlights": [
+          {
+            "value": "99.9%",
+            "label": "Uptime",
+            "detail": "Ensuring minimal downtime for your operations"
+          },
+          {
+            "value": "15-Minute",
+            "label": "Response",
+            "detail": "Swiftly addressing critical issues."
+          },
+          {
+            "value": "25+",
+            "label": "Industries",
+            "detail": "Tailored support for diverse sectors."
+          },
+          {
+            "value": "30%",
+            "label": "Cost Savings",
+            "detail": "Optimized strategies that reduce expenses."
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Our dedicated team ensures your software runs smoothly.",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "IT support and maintenance roadmap"
+          },
+          {
+            "kind": "text",
+            "text": "When managing IT infrastructure, we follow a structured, step-by-step approach to design and implement a maintenance strategy aligned with specific operational needs."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/it-maintenance-support-4-1.webp",
+            "alt": "",
+            "form": "strip"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Service delivery models"
+          },
+          {
+            "kind": "text",
+            "text": "Select the level of software support and maintenance that best aligns with your project requirements and business environment."
+          },
+          {
+            "kind": "heading",
+            "text": "Managed Support"
+          },
+          {
+            "kind": "text",
+            "text": "For a fixed fee, engage our dedicated support team to monitor the health and stability of your software ecosystem around the clock. We conduct scheduled maintenance and provide prompt fixes for any complexity."
+          },
+          {
+            "kind": "heading",
+            "text": "Pay-As-You-Go Support"
+          },
+          {
+            "kind": "text",
+            "text": "Utilize our professional technicians, engineers, or consultants to supplement your in-house maintenance team as needed. This model allows you to access services for a specified duration, paying only for the resources consumed."
+          },
+          {
+            "kind": "heading",
+            "text": "Emergency Support"
+          },
+          {
+            "kind": "text",
+            "text": "If you experience a sudden, disruptive software issue or a security breach, our support team is ready to assist. Count on swift team mobilization and extensive expertise in resolving security incidents and critical outages."
+          }
+        ],
+        "images": [],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Quality management"
+          },
+          {
+            "kind": "text",
+            "text": "Kaz Software is a quality-driven software development company, committed to setting and maintaining high standards in engineering practices. We follow proven processes and comply with established quality and information security frameworks to ensure every solution is robust, secure, and built to last."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/services-4-1.webp",
+            "alt": "Quality management",
+            "form": "strip"
+          }
+        ],
+        "links": [],
+        "layout": "paired",
+        "aside": [
+          {
+            "kind": "item",
+            "text": "Quality management and information security compliance"
+          },
+          {
+            "kind": "item",
+            "text": "Rigorous testing and validation at every development stage"
+          },
+          {
+            "kind": "item",
+            "text": "Proactive system performance monitoring and coordination"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Connect with our professionals to tackle your challenges. Need Expert Assistance for Your IT Needs?",
+        "link": {
+          "label": "Contact Us",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "End-to-end software maintenance expertise"
+          },
+          {
+            "kind": "text",
+            "text": "Tailored maintenance strategies, adaptive solutions, sustainable growth."
+          },
+          {
+            "kind": "text",
+            "text": "Choose a maintenance strategy that addresses the needs of your IT ecosystem and supports sustainable growth across digital operations. The focus is on reliability, continuity, and minimizing long-term operational risk."
+          },
+          {
+            "kind": "heading",
+            "text": "Adaptive"
+          },
+          {
+            "kind": "text",
+            "text": "We adjust applications and tools to adapt to changing environments, ensuring stability and usability."
+          },
+          {
+            "kind": "heading",
+            "text": "Perfective"
+          },
+          {
+            "kind": "text",
+            "text": "Our team enhances your solution, adding new features and resolving performance bottlenecks to extend its lifespan."
+          },
+          {
+            "kind": "heading",
+            "text": "Corrective"
+          },
+          {
+            "kind": "text",
+            "text": "We identify and fix bugs or glitches, improving software functionality and user experience, with both scheduled and emergency repairs."
+          },
+          {
+            "kind": "heading",
+            "text": "Preventive"
+          },
+          {
+            "kind": "text",
+            "text": "We future-proof your software by re-engineering it to be resilient, embedding relevant features, and removing obsolete ones."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/it-maintenance-support-8-1.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/it-maintenance-support-8-2.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/it-maintenance-support-8-3.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/it-maintenance-support-8-4.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "statement",
+        "images": [
+          {
+            "src": "services/it-maintenance-support-9-1.webp",
+            "alt": "ibm",
+            "form": "logo"
+          }
+        ],
+        "quote": "“Proactive systems reduce downtime before it impacts business.”",
+        "context": "IBM’s modern IT operations model emphasizes predictive, always-on support to keep critical infrastructure running smoothly.",
+        "credit": "IBM"
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Meet your support dream team."
+          },
+          {
+            "kind": "text",
+            "text": "Welcome to a team with deep technical expertise focused on keeping your software running effectively. We combine experience and care to support reliable operations, so you can stay focused on growing your business."
+          },
+          {
+            "kind": "heading",
+            "text": "Diverse Portfolio"
+          },
+          {
+            "kind": "text",
+            "text": "With over 21 years of experience, our dynamic team has mastered the art of maintaining software ecosystems across a variety of industries. From healthcare to entertainment, we’ve got the know-how to keep your systems thriving!"
+          },
+          {
+            "kind": "heading",
+            "text": "Continuous Operation"
+          },
+          {
+            "kind": "text",
+            "text": "By applying modern DevOps practices, our teams ensure maintenance activities—from routine updates to feature releases—are carried out smoothly, supporting stable and uninterrupted operations."
+          },
+          {
+            "kind": "heading",
+            "text": "Tailored Deliverables"
+          },
+          {
+            "kind": "text",
+            "text": "We believe in a personalized approach! That’s why we craft custom support SLAs with each client, outlining our commitments on service hours, software coverage, response times, and ticket priorities, all designed to meet your unique needs."
+          }
+        ],
+        "images": [],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Discover how our maintenance strategies drive growth. Looking to Optimize Your Software Performance?",
+        "link": {
+          "label": "Learn More",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Selected work",
+        "items": [
+          {
+            "title": "A paperless MIS for NGOs",
+            "href": "/our-work/good-neighbours",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "NGO MIS"
+              },
+              {
+                "kind": "text",
+                "text": "Find out how Kaz transformed Good Neighbors Bangladesh’s operations with a digital MIS for activity tracking, budgeting, and monitoring."
+              }
+            ],
+            "image": {
+              "src": "services/it-maintenance-support-12-1.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          },
+          {
+            "title": "A live concert engagement app",
+            "href": "/our-work/encue",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Culture Tech"
+              },
+              {
+                "kind": "text",
+                "text": "See how Kaz developed Octava’s EnCue platform, giving orchestras tools to deliver real-time insights and analytics to their audiences."
+              }
+            ],
+            "image": {
+              "src": "services/it-maintenance-support-12-2.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/services/performance-testing-service": {
+    "title": "Performance Testing Services",
+    "pageTitle": "Performance Testing Service | Kaz Software",
+    "description": "Optimize application speed and reliability with professional performance testing services. Detect issues early and deliver high-performing digital experiences.",
+    "hero": {
+      "src": "services/performance-testing-service-hero.webp",
+      "alt": "Motorbike Speedometer Display",
+      "form": "photo"
+    },
+    "sections": [
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Key facts at a glance"
+          },
+          {
+            "kind": "text",
+            "text": "With hands-on experience in distributed load testing, our team brings deep expertise across web, APIs, e-commerce, and Magento platforms, helping projects move forward with confidence and deliver performance-ready solutions."
+          },
+          {
+            "kind": "item",
+            "text": "End-to-end performance testing partner"
+          },
+          {
+            "kind": "item",
+            "text": "3,600+ concurrent users simulated per test"
+          },
+          {
+            "kind": "item",
+            "text": "Real AWS distributed setup — 1 master, 6 slave servers"
+          },
+          {
+            "kind": "item",
+            "text": "Quick test setup and first results (1–2 weeks)"
+          },
+          {
+            "kind": "item",
+            "text": "Experience in web, API, e-commerce, and Magento, see more"
+          },
+          {
+            "kind": "item",
+            "text": "82% of findings traced to infrastructure and application layer"
+          }
+        ],
+        "images": [],
+        "links": [],
+        "layout": "facts"
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Performance team, ready to test."
+          },
+          {
+            "kind": "text",
+            "text": "Skilled in JMeter, fluent in load testing, and deployed on demand."
+          },
+          {
+            "kind": "text",
+            "text": "Whether it's a one-time performance audit or an ongoing testing partnership, we assemble your ideal team, integrate seamlessly with your workflow, and hit the ground running to uncover what breaks your system under load."
+          },
+          {
+            "kind": "heading",
+            "text": "Performance Testing"
+          },
+          {
+            "kind": "text",
+            "text": "Certified JMeter engineers ready to stress-test your platform. Get Your Load Expert."
+          },
+          {
+            "kind": "heading",
+            "text": "API & Backend Testing"
+          },
+          {
+            "kind": "text",
+            "text": "Specialists in API performance and server-side bottlenecks. Deploy API Testers."
+          },
+          {
+            "kind": "heading",
+            "text": "E-Commerce Load Testing"
+          },
+          {
+            "kind": "text",
+            "text": "Experienced in Magento, high-traffic platforms, and peak load scenarios. Bring in E-Com Testers ."
+          },
+          {
+            "kind": "heading",
+            "text": "Infrastructure & Reporting"
+          },
+          {
+            "kind": "text",
+            "text": "AWS-ready engineers who test, analyse, and deliver actionable reports. Activate Infra Pros."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/performance-testing-service-2-1.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/performance-testing-service-2-2.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/performance-testing-service-2-3.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/performance-testing-service-2-4.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "More solutions designed to deliver meaningful outcomes."
+          },
+          {
+            "kind": "text",
+            "text": "Our teams combine thoughtful design with dependable engineering. From cross-platform applications using Flutter to clean frontend interfaces and reliable database solutions with SQL Server and MySQL, we support a wide range of needs. Our cloud specialists design scalable, secure AWS environments that enable teams to build and iterate with confidence."
+          }
+        ],
+        "images": [],
+        "links": [],
+        "layout": "paired",
+        "aside": [
+          {
+            "kind": "linked",
+            "text": "Craft beautiful, high-performance apps with our Flutter experts, ready to bring your vision to life across all platforms.",
+            "link": {
+              "label": "Flutter Development",
+              "href": "https://www.kaz.com.bd/technologies/flutter-development"
+            }
+          },
+          {
+            "kind": "linked",
+            "text": "Leverage the strength of MySQL with our developers who excel at building efficient and reliable databases.",
+            "link": {
+              "label": "MySQL Development",
+              "href": "https://www.kaz.com.bd/technologies/my-sql-development"
+            }
+          },
+          {
+            "kind": "linked",
+            "text": "Deliver stunning, user-centric interfaces with our seasoned frontend developers who blend creativity with code.",
+            "link": {
+              "label": "Frontend Development",
+              "href": "https://www.kaz.com.bd/technologies/frontend-development"
+            }
+          },
+          {
+            "kind": "linked",
+            "text": "Scale effortlessly with our AWS experts, mastering cloud solutions tailored to your business needs.",
+            "link": {
+              "label": "AWS Development",
+              "href": "https://www.kaz.com.bd/technologies/aws-development"
+            }
+          },
+          {
+            "kind": "linked",
+            "text": "Optimize your data management with our skilled SQL Server developers, ensuring robust and scalable database solutions.",
+            "link": {
+              "label": "SQL Server Development",
+              "href": "https://www.kaz.com.bd/technologies/sql-server-development"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Engineering Excellence"
+          },
+          {
+            "kind": "text",
+            "text": "Supportive management and a collaborative work culture."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/performance-testing-service-4-1.webp",
+            "alt": "Glassdoor",
+            "form": "logo"
+          }
+        ],
+        "links": [],
+        "layout": "split"
+      },
+      {
+        "kind": "work",
+        "title": "Client spotlight: selected work",
+        "items": [
+          {
+            "title": "Omnichannel furniture platform",
+            "href": "/portfolio/hatil",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "RetailTech / Commerce"
+              },
+              {
+                "kind": "heading",
+                "text": "100,000+"
+              },
+              {
+                "kind": "text",
+                "text": "monthly active digital shoppers"
+              },
+              {
+                "kind": "text",
+                "text": "A web + mobile ecosystem with 360° views, room planner, order automation, and real-time delivery tracking — cutting manual processes by 40%."
+              }
+            ],
+            "image": {
+              "src": "services/performance-testing-service-5-1.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          },
+          {
+            "title": "Corporate eCommerce stack",
+            "href": "/our-work/berger-paints-corporate-website",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "RetailTech / Manufacturing"
+              },
+              {
+                "kind": "heading",
+                "text": "1.2M+"
+              },
+              {
+                "kind": "text",
+                "text": "annual digital impressions"
+              },
+              {
+                "kind": "text",
+                "text": "A CMS-driven corporate and D2C platform enabling campaigns,"
+              },
+              {
+                "kind": "text",
+                "text": "secure dealer access, online sales, and enterprise-grade content governance."
+              }
+            ],
+            "image": {
+              "src": "services/performance-testing-service-5-2.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Top-tier engineers skilled in JMeter, and performance testing. Ready to elevate your project?",
+        "link": {
+          "label": "Get Talent",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Our performance testing engagement models"
+          },
+          {
+            "kind": "heading",
+            "text": "Full performance audit"
+          },
+          {
+            "kind": "text",
+            "text": "We undertake the entire process of performance testing, from test planning and environment setup to load simulation and analysis, with full responsibility for findings quality and remediation reporting."
+          },
+          {
+            "kind": "text",
+            "text": "Why opt for a full performance audit:"
+          },
+          {
+            "kind": "item",
+            "text": "End-to-end test ownership with zero internal overhead"
+          },
+          {
+            "kind": "item",
+            "text": "Faster bottleneck discovery and remediation roadmap"
+          },
+          {
+            "kind": "item",
+            "text": "An independent perspective on your platform's breaking points"
+          },
+          {
+            "kind": "item",
+            "text": "Access to distributed AWS testing infrastructure you don't need to build"
+          }
+        ],
+        "images": [
+          {
+            "src": "services/performance-testing-service-7-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "From load simulation to root cause analysis, our pros are ready for your tests.",
+        "link": {
+          "label": "Onboard Experts",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Pricing models"
+          },
+          {
+            "kind": "heading",
+            "text": "Time & Material"
+          },
+          {
+            "kind": "text",
+            "text": "In this model, you pay for the time spent on your performance testing engagement, along with any agreed expenses. It works well for iterative testing cycles, where scope and priorities shift as issues are uncovered and fixes are validated. This flexibility allows test coverage and workloads to adjust as the project evolves."
+          },
+          {
+            "kind": "text",
+            "text": "A pay-as-you-go model where you're billed for actual hours and effort, ideal for ongoing testing engagements with changing scope and evolving infrastructure."
+          },
+          {
+            "kind": "heading",
+            "text": "Dedicated Team"
+          },
+          {
+            "kind": "text",
+            "text": "This model gives you a hand-picked team of performance testing specialists working exclusively on your platform. Engagement typically starts from part-time equivalents and can expand as testing scope grows. It's the most effective choice for long-term testing programmes, giving you the expertise you need without the overhead of managing in-house QA staff."
+          },
+          {
+            "kind": "text",
+            "text": "A partnership model with a fully committed testing team working as an extension of your engineering staff, giving you stability, deep platform knowledge, and cost efficiency for long-term performance programmes."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/services-6-1.webp",
+            "alt": "",
+            "form": "logo"
+          },
+          {
+            "src": "services/services-6-2.webp",
+            "alt": "",
+            "form": "logo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Expertise in Diverse Industries"
+          },
+          {
+            "kind": "text",
+            "text": "Our team works across multiple industries, building solutions shaped around the specific challenges of each domain. From telecom and finance to healthcare and retail, the focus is on providing practical tools that support sustainable growth."
+          }
+        ],
+        "images": [],
+        "links": [
+          {
+            "label": "Healthcare",
+            "href": "https://www.kaz.com.bd/industries/healthcare"
+          }
+        ],
+        "testimonial": {
+          "title": "Customer Voice",
+          "quote": "We are highly thankful to Kaz Software for their excellent work. They were instrumental in delivering a solution that covered all our needs and beyond.",
+          "name": "Shafiqur Rahman",
+          "credit": "Director, HATIL",
+          "image": {
+            "src": "services/performance-testing-service-10-1.webp",
+            "alt": "hatil-md-shafiqur rahman",
+            "form": "logo"
+          }
+        },
+        "layout": "industry",
+        "topics": [
+          "NGO",
+          "Startups",
+          "Government",
+          "Telecom",
+          "Fintech",
+          "Enterprise",
+          "Publishing"
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Get specialists in frontend, backend, and cloud solutions. Your ideal team awaits!",
+        "link": {
+          "label": "Deploy Team",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Technologies we work with"
+          },
+          {
+            "kind": "text",
+            "text": "Driven by a mix of cutting-edge tech, endless innovation, and our in-house R&D."
+          },
+          {
+            "kind": "text",
+            "text": "We leverage a wide range of technologies to build powerful, customized solutions tailored to your needs. Our expert team uses cutting-edge tools and methodologies to stay ahead in the tech landscape, delivering exceptional results and future-ready software."
+          },
+          {
+            "kind": "heading",
+            "text": "Quality Management"
+          }
+        ],
+        "images": [
+          {
+            "src": "services/performance-testing-service-12-1.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "Java"
+          },
+          {
+            "src": "services/performance-testing-service-12-2.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "C#"
+          },
+          {
+            "src": "services/performance-testing-service-12-3.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "C++"
+          },
+          {
+            "src": "services/performance-testing-service-12-4.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "PHP"
+          },
+          {
+            "src": "services/performance-testing-service-12-5.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "Python"
+          },
+          {
+            "src": "services/performance-testing-service-12-6.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "JavaScript"
+          },
+          {
+            "src": "services/performance-testing-service-12-7.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "TypeScript"
+          },
+          {
+            "src": "services/performance-testing-service-12-8.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "Ruby"
+          },
+          {
+            "src": "services/performance-testing-service-12-9.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "Kotlin"
+          },
+          {
+            "src": "services/performance-testing-service-12-10.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "Golang"
+          },
+          {
+            "src": "services/performance-testing-service-12-11.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "Rust"
+          },
+          {
+            "src": "services/performance-testing-service-12-12.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "Swift"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "work",
+        "title": "Selected work",
+        "items": [
+          {
+            "title": "A digital treaty database",
+            "href": "/our-work/qfc",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Finance"
+              },
+              {
+                "kind": "text",
+                "text": "Discover how Kaz built and maintains a responsive platform for QFC to digitize, search, and update international tax treaties."
+              }
+            ],
+            "image": {
+              "src": "services/performance-testing-service-13-1.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          },
+          {
+            "title": "A gamified presentation platform",
+            "href": "/our-work/interacti",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Events"
+              },
+              {
+                "kind": "text",
+                "text": "Learn how Kaz built iNTERACTi’s real-time system with quizzes, polls, and leaderboards to engage audiences at events and classrooms."
+              }
+            ],
+            "image": {
+              "src": "services/performance-testing-service-13-2.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/services/software-engineering-desktop": {
+    "title": "Software Engineering",
+    "pageTitle": "Custom Desktop App Development Company | Kaz Software",
+    "description": "Custom desktop application development focused on performance, security, and long-term reliability. Kaz Software builds scalable desktop solutions for business.",
+    "hero": {
+      "src": "services/software-engineering-desktop-hero.webp",
+      "alt": "",
+      "form": "photo"
+    },
+    "sections": [
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Desktop apps for your business evolution"
+          },
+          {
+            "kind": "text",
+            "text": "Kaz Software crafts custom and platform-based desktop applications that transform your internal workflows, streamline business operations, and enhance customer interactions, while also bringing innovative digital solutions to life."
+          },
+          {
+            "kind": "heading",
+            "text": "Design and Develop"
+          },
+          {
+            "kind": "text",
+            "text": "We start by understanding your needs and designing custom desktop applications that meet your requirements. Our development process ensures a product that aligns with your business goals and enhances user experience."
+          },
+          {
+            "kind": "heading",
+            "text": "Test and Refine"
+          },
+          {
+            "kind": "text",
+            "text": "Rigorous testing and refinement ensure that our desktop applications perform flawlessly. We identify and address any issues, optimizing functionality and user experience before launch."
+          },
+          {
+            "kind": "heading",
+            "text": "Deploy and Support"
+          },
+          {
+            "kind": "text",
+            "text": "Once deployed, we provide ongoing support and maintenance to ensure your desktop applications continue to operate efficiently. Our team is here to assist with updates, troubleshooting, and enhancements."
+          }
+        ],
+        "images": [],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Fortifying your desktop app with top-notch security"
+          },
+          {
+            "kind": "text",
+            "text": "We embed cybersecurity throughout our desktop app development, using threat modeling, input validation, and security headers. Our approach includes data encryption and SAST/DAST testing, with continuous exploration of new security measures to stay ahead of threats."
+          },
+          {
+            "kind": "item",
+            "text": "Embedded Cybersecurity"
+          },
+          {
+            "kind": "item",
+            "text": "Threat Modeling"
+          },
+          {
+            "kind": "item",
+            "text": "Input Validation"
+          },
+          {
+            "kind": "item",
+            "text": "Security Headers"
+          },
+          {
+            "kind": "item",
+            "text": "Data Encryption"
+          },
+          {
+            "kind": "item",
+            "text": "SAST & DAST"
+          },
+          {
+            "kind": "item",
+            "text": "Continuous Exploration"
+          }
+        ],
+        "images": [
+          {
+            "src": "services/software-engineering-desktop-2-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": [],
+        "layout": "split"
+      },
+      {
+        "kind": "action",
+        "title": "Unlock new possibilities with our tailored desktop solutions.",
+        "link": {
+          "label": "Find Out More",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Desktop apps for your target users"
+          },
+          {
+            "kind": "text",
+            "text": "Crafting desktop experiences that engage, empower, and elevate your users."
+          },
+          {
+            "kind": "text",
+            "text": "At Kaz Software, we excel in developing both enterprise and consumer-facing desktop applications. For every unique user group, we tailor feature sets and user experiences that perfectly align with their needs and preferences."
+          },
+          {
+            "kind": "heading",
+            "text": "For business users"
+          },
+          {
+            "kind": "text",
+            "text": "Digital workplace"
+          },
+          {
+            "kind": "text",
+            "text": "HR management"
+          },
+          {
+            "kind": "text",
+            "text": "Business process management"
+          },
+          {
+            "kind": "text",
+            "text": "Digital content"
+          },
+          {
+            "kind": "text",
+            "text": "CRM"
+          },
+          {
+            "kind": "text",
+            "text": "-"
+          },
+          {
+            "kind": "text",
+            "text": "Colaboration"
+          },
+          {
+            "kind": "text",
+            "text": "Enterprise resource planning"
+          },
+          {
+            "kind": "text",
+            "text": "TypeScript"
+          },
+          {
+            "kind": "text",
+            "text": "Business intelligence"
+          },
+          {
+            "kind": "heading",
+            "text": "For consumers"
+          },
+          {
+            "kind": "text",
+            "text": "Customer portals"
+          },
+          {
+            "kind": "text",
+            "text": "Employee portals"
+          },
+          {
+            "kind": "text",
+            "text": "Ecommerce portals"
+          },
+          {
+            "kind": "text",
+            "text": "Healthcare portals"
+          },
+          {
+            "kind": "text",
+            "text": "eLearning portals"
+          },
+          {
+            "kind": "text",
+            "text": "Project management"
+          },
+          {
+            "kind": "text",
+            "text": "B2B portals"
+          },
+          {
+            "kind": "text",
+            "text": "Finance managers"
+          }
+        ],
+        "images": [],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Transform your desktop workflow with our expert solutions.",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [],
+        "images": [
+          {
+            "src": "services/software-engineering-desktop-6-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Full-cycle desktop application development roadmap"
+          },
+          {
+            "kind": "text",
+            "text": "Building stable, high-performance desktop software for long-term use."
+          },
+          {
+            "kind": "text",
+            "text": "We transform ideas into reliable desktop applications designed for performance, security, and usability. From early planning and design to development, testing, and long-term support, we manage every stage of the process. Our experience helps ensure desktop solutions that remain dependable as business needs evolve."
+          },
+          {
+            "kind": "heading",
+            "text": "01"
+          },
+          {
+            "kind": "heading",
+            "text": "Healthcare"
+          },
+          {
+            "kind": "text",
+            "text": "Our desktop applications for healthcare streamline patient management, improve clinical workflows, and ensure compliance with regulations. We offer solutions that enhance both provider and patient experiences."
+          },
+          {
+            "kind": "item",
+            "text": "Efficient patient data management"
+          },
+          {
+            "kind": "item",
+            "text": "Secure communication channels"
+          },
+          {
+            "kind": "heading",
+            "text": "05"
+          },
+          {
+            "kind": "heading",
+            "text": "Logistics"
+          },
+          {
+            "kind": "text",
+            "text": "Our desktop solutions for logistics optimize route planning, track shipments, and manage fleet operations. We deliver tools that improve operational efficiency and reduce costs."
+          },
+          {
+            "kind": "heading",
+            "text": "02"
+          },
+          {
+            "kind": "heading",
+            "text": "Finance"
+          },
+          {
+            "kind": "text",
+            "text": "In finance, our desktop solutions optimize transaction processing, enhance data security, and ensure compliance with financial regulations. We provide tools that support robust financial management and analytics."
+          },
+          {
+            "kind": "item",
+            "text": "RegFollower >"
+          },
+          {
+            "kind": "item",
+            "text": "Streamlined transaction processing"
+          },
+          {
+            "kind": "item",
+            "text": "Advanced data security features"
+          },
+          {
+            "kind": "item",
+            "text": "Compliance with financial regulations"
+          },
+          {
+            "kind": "heading",
+            "text": "06"
+          },
+          {
+            "kind": "heading",
+            "text": "Retail"
+          },
+          {
+            "kind": "text",
+            "text": "For retail, our desktop apps streamline point-of-sale systems, manage inventory, and offer real-time sales analytics. We create solutions that boost efficiency and enhance the shopping experience."
+          },
+          {
+            "kind": "heading",
+            "text": "03"
+          },
+          {
+            "kind": "heading",
+            "text": "Furniture eCommerce"
+          },
+          {
+            "kind": "text",
+            "text": "Our desktop applications for furniture eCommerce help you manage inventory, track orders, and enhance the online shopping experience. We design solutions that drive sales and improve customer satisfaction."
+          },
+          {
+            "kind": "heading",
+            "text": "04"
+          },
+          {
+            "kind": "heading",
+            "text": "Telecom"
+          },
+          {
+            "kind": "text",
+            "text": "In telecom, our desktop applications enhance customer service management, streamline billing processes, and support network monitoring. We provide solutions that improve service delivery and operational efficiency."
+          },
+          {
+            "kind": "item",
+            "text": "Customer service management"
+          },
+          {
+            "kind": "item",
+            "text": "Network performance monitoring"
+          }
+        ],
+        "images": [],
+        "links": [],
+        "layout": "roadmap",
+        "testimonial": {
+          "title": "Customer Voice",
+          "quote": "Kaz Software's dedication and expertise have made our project successful. I see immense potential in our future collaboration in achieving all our IT goals.",
+          "name": "Shafiqur Rahman",
+          "credit": "Director, HATIL",
+          "image": {
+            "src": "services/performance-testing-service-10-1.webp",
+            "alt": "hatil-safiqur rahman",
+            "form": "logo"
+          }
+        }
+      },
+      {
+        "kind": "action",
+        "title": "Upgrade your desktop experience with innovative, custom-built apps.",
+        "link": {
+          "label": "Explore How",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Cost-effective desktop application development"
+          },
+          {
+            "kind": "text",
+            "text": "Building a desktop application doesn’t have to be costly. We focus on practical ways to manage budgets while delivering dependable, high-quality solutions. By reusing proven components, streamlining development, and offering flexible engagement models, we help maximize value. The approach prioritizes efficiency and cost control without compromising quality."
+          },
+          {
+            "kind": "heading",
+            "text": "Strategic Planning"
+          },
+          {
+            "kind": "text",
+            "text": "We begin by conducting a thorough analysis of your project needs to create a clear and actionable plan. By defining scope, requirements, and milestones early on, we minimize the risk of scope creep and unforeseen costs, ensuring a more predictable budget."
+          },
+          {
+            "kind": "heading",
+            "text": "Efficient Development"
+          },
+          {
+            "kind": "text",
+            "text": "Our development process emphasizes efficiency through the use of agile methodologies and reusable code. By streamlining workflows and leveraging existing components, we reduce development time and costs while maintaining high standards of quality."
+          },
+          {
+            "kind": "heading",
+            "text": "Continuous Optimization"
+          },
+          {
+            "kind": "text",
+            "text": "We continuously monitor and optimize the application throughout the development lifecycle. Regular feedback and iterative improvements help us identify and address potential issues early, avoiding costly revisions and ensuring the final product meets your needs effectively."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/software-engineering-desktop-9-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": [],
+        "layout": "split"
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Our Impact in Numbers Proven Success Across Industries"
+          },
+          {
+            "kind": "heading",
+            "text": "20+"
+          },
+          {
+            "kind": "text",
+            "text": "Years in Operation"
+          },
+          {
+            "kind": "text",
+            "text": "Securing revenue with every launches"
+          },
+          {
+            "kind": "heading",
+            "text": "35"
+          },
+          {
+            "kind": "text",
+            "text": "Countries on our Map"
+          },
+          {
+            "kind": "text",
+            "text": "Expanding global reach"
+          },
+          {
+            "kind": "heading",
+            "text": "$100M"
+          },
+          {
+            "kind": "text",
+            "text": "Savings for Clients"
+          },
+          {
+            "kind": "text",
+            "text": "Delivering fuel for growth"
+          },
+          {
+            "kind": "heading",
+            "text": "250+"
+          },
+          {
+            "kind": "text",
+            "text": "Software Launched"
+          },
+          {
+            "kind": "heading",
+            "text": "200+"
+          },
+          {
+            "kind": "text",
+            "text": "Companies"
+          },
+          {
+            "kind": "text",
+            "text": "Fortune 500"
+          },
+          {
+            "kind": "text",
+            "text": "to Startups"
+          }
+        ],
+        "images": [],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Success Stats That Speak Volumes"
+          },
+          {
+            "kind": "text",
+            "text": "Real Results, Real Impact, The Kaz Numbers."
+          },
+          {
+            "kind": "text",
+            "text": "Explore our success stories across diverse industries. See how we've tackled challenges and delivered outstanding solutions. Each case study showcases our commitment to excellence."
+          },
+          {
+            "kind": "heading",
+            "text": "Retail"
+          },
+          {
+            "kind": "text",
+            "text": "Boosted sales by 30% and enhanced customer satisfaction."
+          },
+          {
+            "kind": "heading",
+            "text": "Education"
+          },
+          {
+            "kind": "text",
+            "text": "Education innovations have increased student engagement by 40% with interactive apps."
+          },
+          {
+            "kind": "heading",
+            "text": "Manufacturing"
+          },
+          {
+            "kind": "text",
+            "text": "Improved production efficiency by 25% with our solutions."
+          },
+          {
+            "kind": "heading",
+            "text": "Logistics"
+          },
+          {
+            "kind": "text",
+            "text": "Streamlined tracking and cut delivery times by 20%."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/software-engineering-desktop-11-1.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/software-engineering-desktop-11-2.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/software-engineering-desktop-11-3.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/software-engineering-desktop-11-4.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Our desktop app development framework"
+          },
+          {
+            "kind": "text",
+            "text": "Crafting desktop apps with flair, precision, and a touch of magic"
+          },
+          {
+            "kind": "text",
+            "text": "We help turn initial ideas into well-crafted desktop applications, guiding the process from early planning through testing and release. The focus is on building software that is both reliable and easy to use, with a clear, collaborative development process throughout."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/software-engineering-desktop-12-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": []
+      }
+    ],
+    "variant": "Desktop"
+  },
+  "/services/software-engineering-mobile": {
+    "title": "Software Engineering",
+    "pageTitle": "Custom Mobile App Development Company | Kaz Software",
+    "description": "Custom mobile app development for iOS and Android. Kaz Software builds secure, scalable, high-performance mobile applications from idea to launch.",
+    "hero": {
+      "src": "services/software-engineering-desktop-hero.webp",
+      "alt": "",
+      "form": "photo"
+    },
+    "sections": [
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Mobile Application Development"
+          },
+          {
+            "kind": "text",
+            "text": "Experience the future of mobile solutions with Kaz Software's premier mobile application development services. Our team of experts harnesses the power of the latest technologies to build robust, scalable, and high-performance mobile applications tailored to your unique needs. Elevate your business, engage your users, and stay ahead of the competition. Ready to revolutionize your digital presence?"
+          },
+          {
+            "kind": "heading",
+            "text": "Custom Mobile Application Development"
+          },
+          {
+            "kind": "text",
+            "text": "Kaz Software crafts bespoke mobile apps from the ground up, making sure they slide right into your existing systems without a hitch."
+          },
+          {
+            "kind": "heading",
+            "text": "Platform-Based Mobile Product Customization"
+          },
+          {
+            "kind": "text",
+            "text": "With our tech know-how and ready-made tools, we whip up cost-effective mobile apps that blend out-of-the-box functionality with custom flair."
+          },
+          {
+            "kind": "heading",
+            "text": "Legacy Mobile Application Redesign"
+          },
+          {
+            "kind": "text",
+            "text": "We breathe fresh life into your old mobile apps—redesigning interfaces, revamping code, and migrating them to modern platforms for a smooth, long-lasting performance."
+          }
+        ],
+        "images": [],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [],
+        "images": [
+          {
+            "src": "services/software-engineering-desktop-6-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Full-cycle mobile application development roadmap"
+          },
+          {
+            "kind": "text",
+            "text": "Crafting mobile experiences, secure and feature-rich, that elevate your business."
+          },
+          {
+            "kind": "text",
+            "text": "At Kaz Software, we build mobile applications with a clear focus on usability, reliability, and your business goals. From early idea shaping to UX/UI design, development, testing, and ongoing support, our team stays involved throughout the entire process. With more than 20 years of mobile development experience, we understand how to create apps that run smoothly and adapt well to your needs."
+          },
+          {
+            "kind": "heading",
+            "text": "01"
+          },
+          {
+            "kind": "heading",
+            "text": "Development"
+          },
+          {
+            "kind": "text",
+            "text": "Kaz Software develops web, mobile, and cloud applications of varying complexity to help companies across industries streamline internal operations, enhance business transactions, and digitize customer-oriented services."
+          },
+          {
+            "kind": "heading",
+            "text": "05"
+          },
+          {
+            "kind": "heading",
+            "text": "Security"
+          },
+          {
+            "kind": "text",
+            "text": "As experts in security development and consulting, we advise on making your applications impregnable to well-known and emerging security threats. We implement robust protection mechanisms, including firewalls, data encryption, identity and access management, multifactor and biometric authentication, security scanning tools, and more."
+          },
+          {
+            "kind": "heading",
+            "text": "02"
+          },
+          {
+            "kind": "heading",
+            "text": "Integration"
+          },
+          {
+            "kind": "text",
+            "text": "We integrate your web, mobile, or cloud application with other software from your enterprise ecosystem or third-party tools, ensuring secure connections and seamless data exchange."
+          },
+          {
+            "kind": "heading",
+            "text": "06"
+          },
+          {
+            "kind": "heading",
+            "text": "Modernization"
+          },
+          {
+            "kind": "text",
+            "text": "Within our application services, we improve outdated or ineffective parts of legacy solutions, helping enterprises mitigate poor performance, usability issues, and high total cost of ownership (TCO)."
+          },
+          {
+            "kind": "heading",
+            "text": "03"
+          },
+          {
+            "kind": "heading",
+            "text": "Migration"
+          },
+          {
+            "kind": "text",
+            "text": "Kaz Software can move your application to a cloud or on-premise environment of your choice, taking steps to prevent downtime, data loss, and other common migration risks. With our experienced cloud developers, we can shift your application to any of the top cloud platforms, such as Microsoft Azure, AWS, and Google Cloud."
+          },
+          {
+            "kind": "heading",
+            "text": "04"
+          },
+          {
+            "kind": "heading",
+            "text": "Testing"
+          },
+          {
+            "kind": "text",
+            "text": "We perform comprehensive testing and offer standalone QA services for your application, uncovering bugs, defects, weaknesses, and vulnerabilities that undermine its operation and user experience."
+          },
+          {
+            "kind": "item",
+            "text": "Functional testing"
+          },
+          {
+            "kind": "item",
+            "text": "Performance testing"
+          },
+          {
+            "kind": "item",
+            "text": "Compatibility testing"
+          },
+          {
+            "kind": "item",
+            "text": "Usability testing"
+          },
+          {
+            "kind": "item",
+            "text": "Testing automation, and more"
+          }
+        ],
+        "images": [],
+        "links": [],
+        "layout": "roadmap"
+      },
+      {
+        "kind": "statement",
+        "images": [
+          {
+            "src": "services/software-engineering-mobile-4-1.webp",
+            "alt": "Star kaz2.0 1",
+            "form": "logo"
+          },
+          {
+            "src": "services/performance-testing-service-4-1.webp",
+            "alt": "Glassdoor",
+            "form": "logo"
+          }
+        ],
+        "quote": "“Delivered our project faster than expected without compromising quality.”"
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Comprehensive Scope of Our Mobile Application Development"
+          },
+          {
+            "kind": "text",
+            "text": "At Kaz Software, we cover every aspect of web application development with precision and creativity. Here's a snapshot of what our comprehensive services include."
+          },
+          {
+            "kind": "heading",
+            "text": "Mobile App Development Costs"
+          },
+          {
+            "kind": "text",
+            "text": "Functionality and Features The app's logic, feature set, and complexity heavily influence the final cost. Keep in mind that highly custom or innovative features may be more complex and expensive to develop."
+          },
+          {
+            "kind": "heading",
+            "text": "App Design"
+          },
+          {
+            "kind": "text",
+            "text": "Creating an app with outstanding usability demands thorough UX research and prototyping. Investing in rich visual design, custom animations, and branding elements will require more resources than using ready-made UI templates."
+          },
+          {
+            "kind": "heading",
+            "text": "Platform"
+          },
+          {
+            "kind": "text",
+            "text": "Native apps for both Android and iOS require separate teams and higher costs, while cross-platform or hybrid apps can be more cost-effective."
+          },
+          {
+            "kind": "heading",
+            "text": "Team"
+          },
+          {
+            "kind": "text",
+            "text": "The cost is also influenced by the size, expertise, and location of the development team. A typical team includes a project manager, developers, QA engineers, and UI/UX designers."
+          },
+          {
+            "kind": "heading",
+            "text": "APIs"
+          },
+          {
+            "kind": "text",
+            "text": "Integrating third-party solutions like payment gateways, social media, or mapping services requires backend APIs or licensed integrations, which can add to the overall cost."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/software-engineering-mobile-5-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Ready to turn ideas into reality?",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Our Impact in Numbers – Proven Success Across Industries"
+          },
+          {
+            "kind": "heading",
+            "text": "20+"
+          },
+          {
+            "kind": "text",
+            "text": "Years in Operation"
+          },
+          {
+            "kind": "text",
+            "text": "Building enduring partnerships"
+          },
+          {
+            "kind": "heading",
+            "text": "35"
+          },
+          {
+            "kind": "text",
+            "text": "Countries on our Map"
+          },
+          {
+            "kind": "text",
+            "text": "Expanding global reach"
+          },
+          {
+            "kind": "heading",
+            "text": "$100M"
+          },
+          {
+            "kind": "text",
+            "text": "Savings for Clients"
+          },
+          {
+            "kind": "text",
+            "text": "Delivering fuel for growth"
+          },
+          {
+            "kind": "heading",
+            "text": "250+"
+          },
+          {
+            "kind": "text",
+            "text": "Software Launched"
+          },
+          {
+            "kind": "text",
+            "text": "Securing revenue with every launches"
+          },
+          {
+            "kind": "heading",
+            "text": "200+"
+          },
+          {
+            "kind": "text",
+            "text": "Companies"
+          },
+          {
+            "kind": "text",
+            "text": "Fortune 500"
+          },
+          {
+            "kind": "text",
+            "text": "to Startups"
+          }
+        ],
+        "images": [],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Success Numbers That Speak Volumes"
+          },
+          {
+            "kind": "text",
+            "text": "Real Results, Real Impact, The Kaz Cases."
+          },
+          {
+            "kind": "text",
+            "text": "Explore our success stories across diverse industries. See how we've tackled challenges and delivered outstanding solutions. Each numbers showcases our commitment to excellence."
+          },
+          {
+            "kind": "heading",
+            "text": "Retail"
+          },
+          {
+            "kind": "text",
+            "text": "Boosted sales by 30% and enhanced customer satisfaction."
+          },
+          {
+            "kind": "heading",
+            "text": "Education"
+          },
+          {
+            "kind": "text",
+            "text": "Education innovations have increased student engagement by 40% with interactive apps."
+          },
+          {
+            "kind": "heading",
+            "text": "Manufacturing"
+          },
+          {
+            "kind": "text",
+            "text": "Improved production efficiency by 25% with our solutions."
+          },
+          {
+            "kind": "heading",
+            "text": "Logistics"
+          },
+          {
+            "kind": "text",
+            "text": "Streamlined tracking and cut delivery times by 20%."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/software-engineering-mobile-8-1.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/software-engineering-mobile-8-2.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/software-engineering-mobile-8-3.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/software-engineering-mobile-8-4.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Ready to elevate your app game?",
+        "link": {
+          "label": "Launch with us",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "work",
+        "title": "Blog Highlights",
+        "items": [
+          {
+            "title": "A paperless MIS for NGOs",
+            "href": "/our-work/good-neighbours",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "NGO MIS"
+              },
+              {
+                "kind": "text",
+                "text": "Find out how Kaz transformed Good Neighbors Bangladesh’s operations with a digital MIS for activity tracking, budgeting, and monitoring."
+              }
+            ],
+            "image": {
+              "src": "services/it-maintenance-support-12-1.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          },
+          {
+            "title": "A live concert engagement app",
+            "href": "/our-work/encue",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Culture Tech"
+              },
+              {
+                "kind": "text",
+                "text": "See how Kaz developed Octava’s EnCue platform, giving orchestras tools to deliver real-time insights and analytics to their audiences."
+              }
+            ],
+            "image": {
+              "src": "services/software-engineering-mobile-10-2.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          },
+          {
+            "title": "A digital treaty database",
+            "href": "/our-work/qfc",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Finance"
+              },
+              {
+                "kind": "text",
+                "text": "Discover how Kaz built and maintains a responsive platform for QFC to digitize, search, and update international tax treaties."
+              }
+            ],
+            "image": {
+              "src": "services/software-engineering-mobile-10-3.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          },
+          {
+            "title": "A gamified presentation platform",
+            "href": "/our-work/interacti",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Events"
+              },
+              {
+                "kind": "text",
+                "text": "Learn how Kaz built iNTERACTi’s real-time system with quizzes, polls, and leaderboards to engage audiences at events and classrooms."
+              }
+            ],
+            "image": {
+              "src": "services/software-engineering-mobile-10-4.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Bringing your app ideas to life with speed, creativity, and precision."
+          },
+          {
+            "kind": "text",
+            "text": "Apps Made Fun, Fast, and Flawless!"
+          },
+          {
+            "kind": "heading",
+            "text": "Fixed Price"
+          },
+          {
+            "kind": "text",
+            "text": "We provide fixed-price engagement for application projects with well-defined scopes and predictable requirements."
+          },
+          {
+            "kind": "heading",
+            "text": "Time & Materials"
+          },
+          {
+            "kind": "text",
+            "text": "In this model, we charge for the time and resources dedicated to your project, giving you flexibility and transparency."
+          },
+          {
+            "kind": "heading",
+            "text": "Dedicated Team"
+          },
+          {
+            "kind": "text",
+            "text": "We set up a dedicated development hub, complete with our in-house engineers, tools, and resources, tailored to your project needs."
+          },
+          {
+            "kind": "heading",
+            "text": "Team Augmentation"
+          },
+          {
+            "kind": "text",
+            "text": "Our skilled specialists can seamlessly integrate with your existing team to boost your in-house capabilities and drive project success."
+          }
+        ],
+        "images": [],
+        "links": [],
+        "testimonial": {
+          "title": "Customer Voice",
+          "quote": "Kaz Software's dedication and expertise have made our project successful. I see immense potential in our future collaboration in achieving all our IT goals.",
+          "name": "Shafiqur Rahman",
+          "credit": "Director, HATIL",
+          "image": {
+            "src": "services/software-engineering-mobile-11-1.webp",
+            "alt": "Hatil - safiqur rahman",
+            "form": "logo"
+          }
+        },
+        "benefits": [
+          "Unmatched Expertise: With over 20+ years in the industry, our seasoned developers bring unparalleled knowledge and skill to every project.",
+          "Client-Centric Approach: Our methodology ensures that we understand and prioritize your unique business needs.",
+          "Innovative Solutions: We leverage cutting-edge technologies to develop innovative and scalable web applications.",
+          "Comprehensive Services: From conceptualization to deployment and beyond, we offer end-to-end web application development services.",
+          "Dedicated Support: Our team provides continuous support and maintenance to ensure your application remains at peak performance."
+        ]
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Our mobile app essentials"
+          },
+          {
+            "kind": "text",
+            "text": "We craft mobile apps with a laser focus on quality, performance, and security—every time"
+          }
+        ],
+        "images": [
+          {
+            "src": "services/software-engineering-mobile-12-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Looking for an experienced mobile application services company?",
+        "link": {
+          "label": "Turn to Kaz Software",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Powering your mobile vision with cutting-edge tech"
+          },
+          {
+            "kind": "text",
+            "text": "Bringing mobile ideas to life with next-gen tech."
+          },
+          {
+            "kind": "text",
+            "text": "Our mobile application development approach focuses on thoughtful use of modern technologies to build reliable, well-designed apps. Across iOS and Android, we combine practical engineering with considered design to address specific requirements. Our team works with current tools and frameworks to ensure long-term maintainability. From native to hybrid and cross-platform, we support the full journey from concept to launch."
+          },
+          {
+            "kind": "heading",
+            "text": "Quality Management"
+          }
+        ],
+        "images": [
+          {
+            "src": "services/performance-testing-service-12-9.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "Kotlin"
+          },
+          {
+            "src": "services/performance-testing-service-12-1.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "Java"
+          },
+          {
+            "src": "services/software-engineering-mobile-14-3.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "CSS"
+          },
+          {
+            "src": "services/performance-testing-service-12-12.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "Swift"
+          },
+          {
+            "src": "services/performance-testing-service-12-2.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "C#"
+          },
+          {
+            "src": "services/software-engineering-mobile-14-6.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "Objective C"
+          },
+          {
+            "src": "services/software-engineering-mobile-14-7.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "Dart"
+          },
+          {
+            "src": "services/performance-testing-service-12-6.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "JavaScript"
+          },
+          {
+            "src": "services/performance-testing-service-12-7.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "TypeScript"
+          },
+          {
+            "src": "services/software-engineering-mobile-14-10.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "HTML"
+          }
+        ],
+        "links": []
+      }
+    ],
+    "variant": "Mobile"
+  },
+  "/services/software-engineering-web": {
+    "title": "Software Engineering",
+    "pageTitle": "Web Application Development Services | Kaz Software",
+    "description": "Scalable, secure web application development built with thoughtful engineering. From ideation to launch, Kaz Software delivers high-performance web solutions.",
+    "hero": {
+      "src": "services/software-engineering-desktop-hero.webp",
+      "alt": "",
+      "form": "photo"
+    },
+    "sections": [
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Web Application Development"
+          },
+          {
+            "kind": "text",
+            "text": "We build modern web applications using proven technologies and thoughtful engineering. Our focus is on scalability, performance, and solutions shaped around real requirements. The result is software that supports growth, engages users, and stands the test of time. Let’s create something purposeful and well-built."
+          },
+          {
+            "kind": "heading",
+            "text": "Conceptualization & Ideation"
+          },
+          {
+            "kind": "text",
+            "text": "We design and build custom web applications from the ground up, with careful attention to integrating smoothly into existing systems and environments."
+          },
+          {
+            "kind": "heading",
+            "text": "Platform-Based Product Customization"
+          },
+          {
+            "kind": "text",
+            "text": "Utilizing our deep knowledge of tech platforms and ready-made software components, we deliver cost-effective web applications with a perfect blend of out-of-the-box and custom features."
+          },
+          {
+            "kind": "heading",
+            "text": "Legacy Application Redesign"
+          },
+          {
+            "kind": "text",
+            "text": "We turn legacy systems into modern, powerful experiences through smart UI redesigns, code refactoring, smooth platform migrations, and architecture built to last."
+          }
+        ],
+        "images": [],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [],
+        "images": [
+          {
+            "src": "services/software-engineering-desktop-6-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Our Approach to Exceptional Web Application Development"
+          },
+          {
+            "kind": "text",
+            "text": "Crafting Digital Masterpieces, One Line of Code at a Time"
+          },
+          {
+            "kind": "text",
+            "text": "We build fast, scalable, high-impact web apps that match your vision and move your business forward. Want to outpace the competition and wow your users? Let’s make it happen—together."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/software-engineering-web-3-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Full-cycle web application development roadmap"
+          },
+          {
+            "kind": "text",
+            "text": "Crafting secure, scalable web applications that support real business needs."
+          },
+          {
+            "kind": "text",
+            "text": "We turn ideas into reliable web applications built for performance and long-term use. From early planning and design to development, testing, and ongoing support, we guide you through every stage of the process. With years of hands-on experience, we build secure, robust web solutions that grow alongside your business."
+          },
+          {
+            "kind": "heading",
+            "text": "01"
+          },
+          {
+            "kind": "heading",
+            "text": "Ideation"
+          },
+          {
+            "kind": "text",
+            "text": "We gather requirements, explore possibilities, and refine ideas through collaborative discussions. Each concept is shaped with business goals, users, and technical feasibility in mind, resulting in a clear and actionable direction."
+          },
+          {
+            "kind": "heading",
+            "text": "05"
+          },
+          {
+            "kind": "heading",
+            "text": "Data/Content"
+          },
+          {
+            "kind": "text",
+            "text": "We structure data and content to support application logic and user needs. Proper data handling and content alignment ensure a strong, reliable foundation for the system."
+          },
+          {
+            "kind": "heading",
+            "text": "02"
+          },
+          {
+            "kind": "heading",
+            "text": "Design & Planning"
+          },
+          {
+            "kind": "text",
+            "text": "We create structured wireframes and interface designs that map functionality and user flow. Every interaction is planned carefully, bridging ideas and execution with clear visual and technical guidance."
+          },
+          {
+            "kind": "heading",
+            "text": "06"
+          },
+          {
+            "kind": "heading",
+            "text": "Quality Assurance"
+          },
+          {
+            "kind": "text",
+            "text": "We test functionality, performance, and security across environments. Issues are identified and resolved early to ensure a stable, dependable web application."
+          },
+          {
+            "kind": "heading",
+            "text": "03"
+          },
+          {
+            "kind": "heading",
+            "text": "Prototype"
+          },
+          {
+            "kind": "text",
+            "text": "We build interactive prototypes to validate workflows and usability early. Iterative reviews help refine the experience and reduce risk before full-scale development begins."
+          },
+          {
+            "kind": "heading",
+            "text": "07"
+          },
+          {
+            "kind": "heading",
+            "text": "Delivery"
+          },
+          {
+            "kind": "text",
+            "text": "We prepare the application for deployment with final checks and documentation. Handover is handled smoothly, ensuring readiness for launch and continued success."
+          },
+          {
+            "kind": "heading",
+            "text": "04"
+          },
+          {
+            "kind": "heading",
+            "text": "Development"
+          },
+          {
+            "kind": "text",
+            "text": "Our team develops web applications with a focus on performance, scalability, and clean architecture. We follow best practices and iterative workflows to ensure steady, goal-aligned progress."
+          }
+        ],
+        "images": [],
+        "links": [],
+        "layout": "roadmap"
+      },
+      {
+        "kind": "statement",
+        "images": [
+          {
+            "src": "services/software-engineering-mobile-4-1.webp",
+            "alt": "Star kaz2.0 1",
+            "form": "logo"
+          },
+          {
+            "src": "services/performance-testing-service-4-1.webp",
+            "alt": "Glassdoor",
+            "form": "logo"
+          }
+        ],
+        "quote": "“Exceptional software quality and attention to detail.”"
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Comprehensive Scope of Our Web Application Development"
+          },
+          {
+            "kind": "text",
+            "text": "We cover every stage of web application development with a balanced mix of precision and creativity. Below is an overview of what our services include."
+          },
+          {
+            "kind": "heading",
+            "text": "Conceptualization & Ideation"
+          },
+          {
+            "kind": "text",
+            "text": "We collaborate with you to brainstorm and refine innovative ideas. Detailed project scopes and timelines are crafted to align with your vision."
+          },
+          {
+            "kind": "heading",
+            "text": "Integration & Automation"
+          },
+          {
+            "kind": "text",
+            "text": "Seamless integration with third-party services and APIs enhances functionality. Automation of repetitive tasks increases efficiency and reduces operational costs."
+          },
+          {
+            "kind": "heading",
+            "text": "Architecture & Design"
+          },
+          {
+            "kind": "text",
+            "text": "Our team creates scalable and robust architectures that form the backbone of your application. Engaging and responsive designs ensure a seamless user experience across devices."
+          },
+          {
+            "kind": "heading",
+            "text": "Testing & Optimization"
+          },
+          {
+            "kind": "text",
+            "text": "Comprehensive testing ensures bug-free, optimized performance. Continuous performance monitoring and tuning maintain peak efficiency."
+          },
+          {
+            "kind": "heading",
+            "text": "Development & Customization"
+          },
+          {
+            "kind": "text",
+            "text": "Our expert developers build custom features tailored to your specific business needs. We employ cutting-edge technologies to ensure high performance and security."
+          },
+          {
+            "kind": "heading",
+            "text": "Launch & Beyond"
+          },
+          {
+            "kind": "text",
+            "text": "We handle strategic deployment for a successful launch. Ongoing support and iterative enhancements keep your application ahead of the curve."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/software-engineering-web-6-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Ready to turn ideas into reality?",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Our Impact in Numbers Proven Success Across Industries"
+          },
+          {
+            "kind": "heading",
+            "text": "20+"
+          },
+          {
+            "kind": "text",
+            "text": "Years in Operation"
+          },
+          {
+            "kind": "text",
+            "text": "Building enduring partnerships"
+          },
+          {
+            "kind": "heading",
+            "text": "35"
+          },
+          {
+            "kind": "text",
+            "text": "Countries on our Map"
+          },
+          {
+            "kind": "text",
+            "text": "Expanding global reach"
+          },
+          {
+            "kind": "heading",
+            "text": "$100M"
+          },
+          {
+            "kind": "text",
+            "text": "Savings for Clients"
+          },
+          {
+            "kind": "text",
+            "text": "Delivering fuel for growth"
+          },
+          {
+            "kind": "heading",
+            "text": "250+"
+          },
+          {
+            "kind": "text",
+            "text": "Software Launched"
+          },
+          {
+            "kind": "text",
+            "text": "Securing revenue with every launches"
+          },
+          {
+            "kind": "heading",
+            "text": "200+"
+          },
+          {
+            "kind": "text",
+            "text": "Companies"
+          },
+          {
+            "kind": "text",
+            "text": "Fortune 500"
+          },
+          {
+            "kind": "text",
+            "text": "to Startups"
+          }
+        ],
+        "images": [],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Success Stats That Speak Volumes"
+          },
+          {
+            "kind": "text",
+            "text": "Real Results, Real Impact, The Kazian Cases."
+          },
+          {
+            "kind": "text",
+            "text": "Explore our success numbers across diverse industries. See how we've tackled challenges and delivered outstanding solutions. Each case study showcases our commitment to excellence."
+          },
+          {
+            "kind": "heading",
+            "text": "eCommerce"
+          },
+          {
+            "kind": "text",
+            "text": "Increased online sales by 40% with a tailored e-commerce platform."
+          },
+          {
+            "kind": "heading",
+            "text": "Custom Software"
+          },
+          {
+            "kind": "text",
+            "text": "Optimized workflows, reducing processing time by 50%."
+          },
+          {
+            "kind": "heading",
+            "text": "Mobile Solutions"
+          },
+          {
+            "kind": "text",
+            "text": "Enhanced app usability, leading to a 30% rise in user retention."
+          },
+          {
+            "kind": "heading",
+            "text": "Digital Design (DaaS)"
+          },
+          {
+            "kind": "text",
+            "text": "Achieved 3x ROI with targeted digital marketing campaigns."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/software-engineering-web-9-1.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/software-engineering-web-9-2.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/software-engineering-web-9-3.webp",
+            "alt": "",
+            "form": "photo"
+          },
+          {
+            "src": "services/software-engineering-web-9-4.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Reliable Solutions with Thoughtful Engineering"
+          },
+          {
+            "kind": "text",
+            "text": "From complex business systems to scalable, everyday applications, our engineering practice focuses on clarity, performance, and long-term stability. We design software with careful attention to security, maintainability, and your specific needs, ensuring smooth integration and room for future evolution."
+          },
+          {
+            "kind": "heading",
+            "text": "Flexible deployment options"
+          },
+          {
+            "kind": "text",
+            "text": "We build software that runs dependably across different operating systems and environments, giving teams a consistent experience wherever they work."
+          },
+          {
+            "kind": "heading",
+            "text": "Designed to scale"
+          },
+          {
+            "kind": "text",
+            "text": "Our solutions grow naturally with your business, staying stable and efficient even as user needs and workloads increase."
+          },
+          {
+            "kind": "heading",
+            "text": "Streamlined development flow"
+          },
+          {
+            "kind": "text",
+            "text": "Our streamlined engineering workflows and toolkits help shorten development cycles while maintaining clean, reliable output."
+          },
+          {
+            "kind": "heading",
+            "text": "Versatile engineering toolkit"
+          },
+          {
+            "kind": "text",
+            "text": "We draw from a wide range of engineering tools, frameworks, and practices to support functionality and ensure a smooth build process."
+          },
+          {
+            "kind": "heading",
+            "text": "Security-first approach"
+          },
+          {
+            "kind": "text",
+            "text": "Security principles are applied from the ground up, helping protect your systems and data throughout the entire lifecycle."
+          }
+        ],
+        "images": [],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Ready to turn ideas into reality?",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Why Choose Kaz Software for Your Web Application Development Needs?"
+          },
+          {
+            "kind": "text",
+            "text": "Unmatched Expertise and Dedication"
+          },
+          {
+            "kind": "heading",
+            "text": "Quality Management"
+          },
+          {
+            "kind": "text",
+            "text": "We follow a structured quality management approach that maintains high standards across our services and software delivery."
+          },
+          {
+            "kind": "heading",
+            "text": "Security Management"
+          },
+          {
+            "kind": "text",
+            "text": "Our security practices protect the confidentiality and integrity of information throughout the entire Software Development Life Cycle (SDLC)."
+          },
+          {
+            "kind": "heading",
+            "text": "Commitment to Customer Success"
+          },
+          {
+            "kind": "text",
+            "text": "Our dedicated Customer Success program involves a team of executives and senior managers who act as advisors and supervisors to enhance your project's success."
+          },
+          {
+            "kind": "text",
+            "text": "Our company-wide R&D program, overseen by the CTO office and multiple Centers of Excellence, ensures we stay at the forefront of technology by testing and integrating new innovations."
+          }
+        ],
+        "images": [],
+        "links": [],
+        "testimonial": {
+          "title": "Customer Voice",
+          "quote": "I've partnered with Kaz for over 10 years. They are my go-to for good reasons; quality code, great service, cost-effective, easy to work with.",
+          "name": "PJ Bellomo",
+          "credit": "Co-Founder & CEO, Piston, Inc.",
+          "image": {
+            "src": "services/services-3-2.webp",
+            "alt": "pj-bellomo",
+            "form": "logo"
+          }
+        },
+        "benefits": [
+          "Proven Track Record: With over 20+ years in the industry, we have a history of delivering successful projects across diverse industries.",
+          "Client-Centric Approach: Our methodology ensures that we understand and prioritize your unique business needs.",
+          "Innovative Solutions: We leverage cutting-edge technologies to develop innovative and scalable web applications.",
+          "Comprehensive Services: From conceptualization to deployment and beyond, we offer end-to-end web application development services.",
+          "Dedicated Support: Our team provides continuous support and maintenance to ensure your application remains at peak performance."
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Schedule a free consultation with our software development experts.",
+        "link": {
+          "label": "Book now",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "From Code to Launch Kaz Software’s Complete Delivery Framework"
+          },
+          {
+            "kind": "text",
+            "text": "Crafting Solutions with Care – We Build, You Excel!"
+          },
+          {
+            "kind": "text",
+            "text": "Kaz Software drives the entire development process, from initial concept to final deployment. Whether starting from scratch or stepping in at any stage of your software's lifecycle, we ensure seamless execution. We also provide ongoing post-launch support, offering long-term maintenance and updates to keep your solutions running smoothly."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/software-engineering-web-14-1.webp",
+            "alt": "software engineering-1",
+            "form": "strip"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Ready to turn ideas into reality?",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Technologies we work with"
+          },
+          {
+            "kind": "text",
+            "text": "Driven by a mix of cutting-edge tech, endless innovation, and our in-house R&D."
+          },
+          {
+            "kind": "text",
+            "text": "We leverage a wide range of technologies to build powerful, customized solutions tailored to your needs. Our expert team uses cutting-edge tools and methodologies to stay ahead in the tech landscape, delivering exceptional results and future-ready software."
+          },
+          {
+            "kind": "heading",
+            "text": "Quality Management"
+          }
+        ],
+        "images": [
+          {
+            "src": "services/performance-testing-service-12-1.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "Java"
+          },
+          {
+            "src": "services/performance-testing-service-12-2.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "C#"
+          },
+          {
+            "src": "services/performance-testing-service-12-3.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "C++"
+          },
+          {
+            "src": "services/performance-testing-service-12-4.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "PHP"
+          },
+          {
+            "src": "services/performance-testing-service-12-5.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "Python"
+          },
+          {
+            "src": "services/performance-testing-service-12-6.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "JavaScript"
+          },
+          {
+            "src": "services/performance-testing-service-12-7.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "TypeScript"
+          },
+          {
+            "src": "services/performance-testing-service-12-8.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "Ruby"
+          },
+          {
+            "src": "services/performance-testing-service-12-9.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "Kotlin"
+          },
+          {
+            "src": "services/performance-testing-service-12-10.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "Golang"
+          },
+          {
+            "src": "services/performance-testing-service-12-11.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "Rust"
+          },
+          {
+            "src": "services/performance-testing-service-12-12.webp",
+            "alt": "",
+            "form": "logo",
+            "caption": "Swift"
+          }
+        ],
+        "links": []
+      }
+    ],
+    "variant": "Web"
+  },
+  "/services/software-quality-assurance": {
+    "title": "Software Quality Assurance",
+    "pageTitle": "Software Testing & Quality Assurance Services | Kaz Software",
+    "description": "End-to-end software quality assurance and testing services. Kaz Software ensures secure, reliable, and high-performing software through rigorous QA.",
+    "hero": {
+      "src": "services/software-quality-assurance-hero.webp",
+      "alt": "",
+      "form": "photo"
+    },
+    "sections": [
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Software quality assurance"
+          },
+          {
+            "kind": "text",
+            "text": "Rigorous testing, flawless results, guaranteed quality—every time."
+          },
+          {
+            "kind": "text",
+            "text": "Our QA team performs thorough testing throughout each stage of development to ensure the software meets quality standards and aligns with both functional and non-functional requirements. The focus is on delivering a reliable, well-tested product that’s ready for real-world use."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/software-quality-assurance-1-1.webp",
+            "alt": "Analysis",
+            "form": "strip"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Ensure flawless performance with our QA expertise.",
+        "link": {
+          "label": "Test Perfect",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Proactive risk management"
+          },
+          {
+            "kind": "text",
+            "text": "Identifying risks, assessing impacts, and mitigating threats—ensuring"
+          },
+          {
+            "kind": "text",
+            "text": "your project's success"
+          },
+          {
+            "kind": "text",
+            "text": "We employ a structured risk management framework to identify, assess, and mitigate potential risks throughout the development lifecycle. This proactive approach helps maintain software quality, protect delivery timelines, and reduce uncertainty, ensuring projects progress with stability and control ."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/software-quality-assurance-3-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Quality management"
+          },
+          {
+            "kind": "text",
+            "text": "Kaz Software is a quality-driven software development company, committed to setting and maintaining high standards in engineering practices. We follow proven processes and comply with established quality and information security frameworks to ensure every solution is robust, secure, and built to last."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/services-4-1.webp",
+            "alt": "Quality management",
+            "form": "strip"
+          }
+        ],
+        "links": [],
+        "layout": "paired",
+        "aside": [
+          {
+            "kind": "item",
+            "text": "Quality management and information security compliance"
+          },
+          {
+            "kind": "item",
+            "text": "Rigorous testing and validation at every development stage"
+          },
+          {
+            "kind": "item",
+            "text": "Proactive system performance monitoring and coordination"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Boost your software's reliability with precision QA.",
+        "link": {
+          "label": "Assure Quality",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [],
+        "images": [
+          {
+            "src": "services/software-quality-assurance-6-1.webp",
+            "alt": "",
+            "form": "strip"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "work",
+        "title": "Selected work",
+        "items": [
+          {
+            "title": "A stock market-inspired task manager",
+            "href": "/our-work/confidoo",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Enterprise"
+              },
+              {
+                "kind": "text",
+                "text": "Learn how Kaz built Confidoo, a platform that integrates with MS Teams to gamify project tasks and boost organizational responsiveness."
+              }
+            ],
+            "image": {
+              "src": "services/software-quality-assurance-7-1.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          },
+          {
+            "title": "A curated social discovery app",
+            "href": "/our-work/joylist",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Social App"
+              },
+              {
+                "kind": "text",
+                "text": "See how Kaz partnered with JoyList to launch a platform where friends share trusted recommendations, blending social connections with curated experiences."
+              }
+            ],
+            "image": {
+              "src": "services/software-quality-assurance-7-2.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Guarantee your software’s success with our thorough QA.",
+        "link": {
+          "label": "QA Ready",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Seamless testing management"
+          },
+          {
+            "kind": "text",
+            "text": "Entrust your quality assessment to us, and we’ll execute your custom testing strategy with precision, keeping you informed on progress and results every step of the way."
+          },
+          {
+            "kind": "heading",
+            "text": "Discovery"
+          },
+          {
+            "kind": "text",
+            "text": "Business objectives"
+          },
+          {
+            "kind": "text",
+            "text": "Project goals, specifics, and risks"
+          },
+          {
+            "kind": "text",
+            "text": "Current QA-related issues"
+          },
+          {
+            "kind": "heading",
+            "text": "Strategy"
+          },
+          {
+            "kind": "text",
+            "text": "Methods and tools"
+          },
+          {
+            "kind": "text",
+            "text": "Deliverables"
+          },
+          {
+            "kind": "text",
+            "text": "Roadmap and timeline"
+          },
+          {
+            "kind": "text",
+            "text": "Role distribution"
+          },
+          {
+            "kind": "heading",
+            "text": "Transition"
+          },
+          {
+            "kind": "text",
+            "text": "Environment setup"
+          },
+          {
+            "kind": "text",
+            "text": "Test cases"
+          },
+          {
+            "kind": "text",
+            "text": "Knowledge transfer"
+          },
+          {
+            "kind": "heading",
+            "text": "Delivery"
+          },
+          {
+            "kind": "text",
+            "text": "Test execution"
+          },
+          {
+            "kind": "text",
+            "text": "Monitoring"
+          },
+          {
+            "kind": "text",
+            "text": "Issue management"
+          },
+          {
+            "kind": "text",
+            "text": "Performance optimization"
+          },
+          {
+            "kind": "heading",
+            "text": "Reporting and Exit"
+          },
+          {
+            "kind": "text",
+            "text": "Testing reports"
+          },
+          {
+            "kind": "text",
+            "text": "Results evaluation"
+          },
+          {
+            "kind": "text",
+            "text": "Assessment"
+          },
+          {
+            "kind": "text",
+            "text": "Testing team exit"
+          }
+        ],
+        "images": [],
+        "links": [],
+        "layout": "process"
+      }
+    ]
+  },
+  "/services/staff-augmentation": {
+    "title": "Staff Augmentation",
+    "pageTitle": "Dedicated IT Team & Staff Augmentation Services | Kaz Software",
+    "description": "Extend your IT team with experienced developers from Kaz Software. Flexible staffing, expert talent, and smooth integration for short- or long-term projects.",
+    "hero": {
+      "src": "services/staff-augmentation-hero.webp",
+      "alt": "",
+      "form": "photo"
+    },
+    "sections": [
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Unmatched Experience in IT Solutions and Innovation"
+          },
+          {
+            "kind": "item",
+            "text": "20+ years in custom software development and engineering"
+          },
+          {
+            "kind": "item",
+            "text": "100+ experienced developers across diverse technologies"
+          },
+          {
+            "kind": "item",
+            "text": "200+ successful software deliveries worldwide"
+          },
+          {
+            "kind": "item",
+            "text": "10+ industry leaders trust our IT solutions, including Microsoft, AWS, and Google Cloud"
+          },
+          {
+            "kind": "item",
+            "text": "Dedicated Centers of Excellence in FinTech, Healthcare, Retail, and Manufacturing"
+          },
+          {
+            "kind": "item",
+            "text": "Continuous innovation through company-wide R&D initiatives"
+          }
+        ],
+        "images": [],
+        "links": [],
+        "layout": "facts"
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Empowering your dedicated development team for success"
+          },
+          {
+            "kind": "text",
+            "text": "We build skilled teams with the right expertise, infrastructure, and processes to support productivity and clear communication, aligned with project goals. Collaboration is structured, transparent, and responsive. This ensures teams integrate smoothly and deliver consistently over time."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/staff-augmentation-2-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Unlock the full potential of your project. Need additional resources?",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Seamless Collaboration Across Distributed Teams"
+          },
+          {
+            "kind": "text",
+            "text": "We've perfected collaboration and project management in distributed teams, mastering industry best practices to overcome geographic, language, and cultural barriers. Our expertise ensures smooth integration into global, multi-vendor environments for efficient teamwork."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/staff-augmentation-4-1.webp",
+            "alt": "staff augmentation-1",
+            "form": "strip"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "OUR STAFF AUGMENTATION SERVICES"
+          },
+          {
+            "kind": "text",
+            "text": "At Kaz Software, we help teams scale with the right talent at the right time. Here’s a snapshot of how our staff augmentation services support your delivery goals."
+          },
+          {
+            "kind": "heading",
+            "text": "Consulting"
+          },
+          {
+            "kind": "text",
+            "text": "We work with you to understand skill gaps, team structure, and project needs, helping you define roles, timelines, and engagement models that align with your business objectives and delivery plans."
+          },
+          {
+            "kind": "heading",
+            "text": "Delivery & Collaboration Support"
+          },
+          {
+            "kind": "text",
+            "text": "We ensure our augmented team members follow your processes, quality standards, and delivery expectations while maintaining clear communication and accountability."
+          },
+          {
+            "kind": "heading",
+            "text": "Talent Matching"
+          },
+          {
+            "kind": "text",
+            "text": "Our team sources and assigns engineers based on technical fit, experience, and team compatibility, ensuring a smooth extension of your in-house team with minimal ramp-up time."
+          },
+          {
+            "kind": "heading",
+            "text": "Long-Term Engagement Options"
+          },
+          {
+            "kind": "text",
+            "text": "Whether for short-term needs or extended collaboration, we offer flexible engagement models that adapt as your projects, priorities, and timelines evolve."
+          },
+          {
+            "kind": "heading",
+            "text": "Flexible Team Extension"
+          },
+          {
+            "kind": "text",
+            "text": "Scale your team up or down as needed with dedicated professionals who integrate seamlessly into your workflows, tools, and communication processes."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/staff-augmentation-5-1.webp",
+            "alt": "",
+            "form": "photo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Transform your development team for success. Looking for skilled experts?",
+        "link": {
+          "label": "Explore Options",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Engineering Excellence"
+          },
+          {
+            "kind": "text",
+            "text": "One of the best software companies to work for in Bangladesh."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/performance-testing-service-4-1.webp",
+            "alt": "Glassdoor",
+            "form": "logo"
+          }
+        ],
+        "links": [],
+        "layout": "split"
+      },
+      {
+        "kind": "statement",
+        "images": [
+          {
+            "src": "services/staff-augmentation-8-1.webp",
+            "alt": "microsoft",
+            "form": "logo"
+          }
+        ],
+        "quote": "“We rely on thousands of external specialists to accelerate product development.”",
+        "context": "Microsoft uses large-scale external engineering talent to extend internal teams and ship products faster across multiple divisions.",
+        "credit": "Microsoft"
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Tailored tech solutions for every industry"
+          },
+          {
+            "kind": "text",
+            "text": "Proven expertise, industry knowledge, tailored results."
+          },
+          {
+            "kind": "text",
+            "text": "Across industries, we build custom solutions tailored to the needs of healthcare, telecom, finance, automotive, and retail. The focus is on smooth integration and operational efficiency. From concept through execution, technology is applied to support meaningful outcomes."
+          },
+          {
+            "kind": "heading",
+            "text": "Programming languages"
+          },
+          {
+            "kind": "item",
+            "text": "Java"
+          },
+          {
+            "kind": "item",
+            "text": ".NET"
+          },
+          {
+            "kind": "item",
+            "text": "C++"
+          },
+          {
+            "kind": "item",
+            "text": "Python"
+          },
+          {
+            "kind": "item",
+            "text": "C#"
+          },
+          {
+            "kind": "item",
+            "text": "PHP"
+          },
+          {
+            "kind": "heading",
+            "text": "Platforms"
+          },
+          {
+            "kind": "item",
+            "text": "Office 365"
+          },
+          {
+            "kind": "item",
+            "text": "SPA Commerce"
+          },
+          {
+            "kind": "item",
+            "text": "SharePoint"
+          },
+          {
+            "kind": "item",
+            "text": "Salesforce"
+          },
+          {
+            "kind": "item",
+            "text": "Atlassian"
+          },
+          {
+            "kind": "heading",
+            "text": "Technologies"
+          },
+          {
+            "kind": "item",
+            "text": "Clo"
+          },
+          {
+            "kind": "item",
+            "text": "Machine Learning"
+          },
+          {
+            "kind": "item",
+            "text": "Internet of Things"
+          },
+          {
+            "kind": "item",
+            "text": "Augmented & Virtual Reality"
+          },
+          {
+            "kind": "item",
+            "text": "Cybersecurity"
+          },
+          {
+            "kind": "item",
+            "text": "Blockchain"
+          },
+          {
+            "kind": "heading",
+            "text": "Domains"
+          },
+          {
+            "kind": "item",
+            "text": "Healthcare"
+          },
+          {
+            "kind": "item",
+            "text": "Telecom"
+          },
+          {
+            "kind": "item",
+            "text": "Financ"
+          },
+          {
+            "kind": "item",
+            "text": "Automotive"
+          },
+          {
+            "kind": "item",
+            "text": "Retail"
+          }
+        ],
+        "images": [],
+        "links": [],
+        "layout": "comparison"
+      },
+      {
+        "kind": "action",
+        "title": "Enhance your team's capabilities and efficiency. Want to scale up?",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "content",
+        "rows": [
+          {
+            "kind": "heading",
+            "text": "Pricing models"
+          },
+          {
+            "kind": "heading",
+            "text": "Time & Material"
+          },
+          {
+            "kind": "text",
+            "text": "In this model, you pay for the actual hours worked on your project, along with any agreed expenses. It’s well-suited for Agile development, where scope and priorities evolve over time. The flexibility allows you to scale the team size and adjust workloads as your project grows."
+          },
+          {
+            "kind": "text",
+            "text": "A pay-as-you-go model where you’re billed for actual hours and effort, ideal for Agile projects with changing scope and shifting priorities."
+          },
+          {
+            "kind": "heading",
+            "text": "Dedicated Team"
+          },
+          {
+            "kind": "text",
+            "text": "This model provides a dedicated team of IT professionals working exclusively on your project. Engagement can begin with part-time capacity and scale as requirements evolve. It’s well suited for long-term initiatives, offering consistent expertise without the overhead of managing an in-house team."
+          },
+          {
+            "kind": "text",
+            "text": "A partnership model with a fully committed team working as an extension of your staff, giving you stability, expertise, and cost efficiency for long-term projects."
+          }
+        ],
+        "images": [
+          {
+            "src": "services/services-6-1.webp",
+            "alt": "",
+            "form": "logo"
+          },
+          {
+            "src": "services/services-6-2.webp",
+            "alt": "",
+            "form": "logo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "work",
+        "title": "Client spotlight: selected work",
+        "items": [
+          {
+            "title": "Digital platform for P1ston",
+            "href": "/portfolio/p1ston",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Digital Platform"
+              },
+              {
+                "kind": "heading",
+                "text": "3mn"
+              },
+              {
+                "kind": "text",
+                "text": "transactions processed"
+              },
+              {
+                "kind": "text",
+                "text": "We partnered with P1ston to build a highly scalable digital platform aimed at reinventing an inefficient sector. Using .NET Core, Node.js, and React on AWS with serverless and microservices architecture, our team ensured rapid deployment and adaptability. This solution allowed P1ston to process millions of transactions seamlessly, driving significant operational improvements."
+              }
+            ],
+            "image": {
+              "src": "services/staff-augmentation-12-1.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          },
+          {
+            "title": "Treaty database platform for QFC",
+            "href": "/our-work/qfc",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Website + Database"
+              },
+              {
+                "kind": "heading",
+                "text": "1500+"
+              },
+              {
+                "kind": "text",
+                "text": "documents digitized"
+              },
+              {
+                "kind": "text",
+                "text": "We collaborated with QFC to develop a comprehensive web application for their treaty database. Using Angular.js, we created a responsive front end, paired with a robust back-end for publishing. Our team digitized over 1,500 treaty documents and ensured continuous updates and content management, helping QFC provide seamless access to critical tax treaties and documents."
+              }
+            ],
+            "image": {
+              "src": "services/staff-augmentation-12-2.webp",
+              "alt": "",
+              "form": "photo"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

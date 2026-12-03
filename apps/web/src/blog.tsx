@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { SiteLayout } from './SiteLayout';
 import { mountPage } from './mount-page';
 import { siteApi, type BlogPost, type BlogSummary } from './api';
+import './blog.css';
 
 const slug = new URLSearchParams(window.location.search).get('post');
 
@@ -30,7 +31,7 @@ function Blog() {
 
   return (
     <div className="wrap section blog-content">
-      {slug && <a className="inline-link blog-back" href="./">All articles</a>}
+      {slug && <a className="inline-link" href="./"><span aria-hidden="true">←</span> All articles</a>}
       <h1>{article?.title ?? 'Engineering Insights'}</h1>
       {state.kind === 'loading' && <p role="status">Loading…</p>}
       {state.kind === 'error' && <p role="alert">The blog could not be loaded. Please try again.</p>}
@@ -46,7 +47,7 @@ function Blog() {
           <ul className="blog-list">
             {state.posts.map((post) => (
               <li key={post.slug}>
-                <h2><a href={`?post=${encodeURIComponent(post.slug)}`}>{post.title}</a></h2>
+                <h2><a href={`?post=${encodeURIComponent(post.slug)}`}>{post.title} <span className="link-arrow" aria-hidden="true">↗</span></a></h2>
                 <p>{post.summary}</p>
               </li>
             ))}

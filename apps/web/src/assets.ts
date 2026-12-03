@@ -1,5 +1,5 @@
 const assets = import.meta.glob<string>(
-  ['../homepage/assets/**/*.{webp,png,mp4}', '!../homepage/assets/work/**'],
+  ['../homepage/assets/**/*.{webp,png,mp4}', '!../homepage/assets/work/**', '!../homepage/assets/services/**'],
   { eager: true, query: '?url', import: 'default' },
 );
 

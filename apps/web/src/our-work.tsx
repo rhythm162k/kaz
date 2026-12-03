@@ -31,7 +31,7 @@ const project = projects[aliases[route] ?? route];
 function href(path: string) {
   const originalPath = path.startsWith('https://www.kaz.com.bd/') ? new URL(path).pathname : path;
   const local = aliases[originalPath] ?? originalPath;
-  if (local === '/our-work' || local === '/portfolio' || Object.hasOwn(projects, local)) {
+  if (local === '/contact' || local === '/our-work' || local === '/portfolio' || Object.hasOwn(projects, local)) {
     return siteRoot + local.slice(1) + '/';
   }
   return path;
@@ -228,7 +228,7 @@ function CaseBlock({ block, id }: { block: Block; id: string }) {
       );
     case 'action':
       return (
-        <div className="case-action">
+        <div className="case-action action-panel">
           <p>{block.title}</p>
           <a className="inline-link" href={href(block.link.href)}>{block.link.label} <Arrow /></a>
         </div>

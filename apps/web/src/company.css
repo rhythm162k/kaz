@@ -9,7 +9,7 @@
 
 .company-breadcrumb ol {
   align-items: center;
-  gap: 10px;
+  gap: 6px 10px;
   padding-top: clamp(20px, 3vw, 38px);
   color: var(--gray);
   font-size: .83rem;
@@ -55,17 +55,29 @@
 .company-hero .lead { max-width: 46ch; color: #e6e6e6; }
 
 .company-sections { display: grid; border-top: 1px solid var(--line); }
-.company-sections > * { padding-block: clamp(36px, 6vw, 84px); }
+.company-sections > :not(.action-panel, [data-layout="split"]) { padding-block: var(--editorial-spacing); }
+.company-sections > [data-layout="split"] { padding-block: clamp(36px, 6vw, 84px); }
 .company-sections > * + * { border-top: 1px solid var(--line); }
+.company-sections > .action-panel { margin-bottom: clamp(20px, 3vw, 36px); }
 .company-sections > .voices { width: 100%; margin: 0; }
 .company-copy {
-  width: 75%;
+  width: var(--section-copy-width);
   margin-inline: auto;
   text-align: center;
 }
 
 .company-section-heading { margin-bottom: clamp(22px, 3vw, 40px); }
-.company-page h2 { font-size: clamp(2rem, 4vw, 4rem); overflow-wrap: anywhere; }
+.company-copy:not([data-layout="split"] > .company-copy) {
+  font-size: var(--editorial-copy);
+}
+.company-copy h2, .company-sections > .voices h2 {
+  max-width: 32ch;
+  font-size: var(--editorial-heading);
+  letter-spacing: -.045em;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.company-feature[data-layout="split"] h2 { max-width: 19ch; font-size: clamp(2rem, 4vw, 4rem); letter-spacing: -.06em; text-wrap: wrap; }
 .company-copy h2, .company-sections > .voices h2 { margin-inline: auto; }
 .company-sections > .voices h2 { text-align: center; }
 .company-sections > .voices .show-more { display: flex; margin-inline: auto; }
@@ -157,7 +169,7 @@
 .company-card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
-  gap: 14px;
+  gap: clamp(14px, 2vw, 24px);
 }
 
 body[data-company-page="people-culture"] .company-card-grid {
@@ -165,6 +177,7 @@ body[data-company-page="people-culture"] .company-card-grid {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  gap: 14px;
 }
 
 body[data-company-page="people-culture"] .company-card { flex: 0 0 100%; }
@@ -193,28 +206,14 @@ body[data-company-page="people-culture"] .company-card { flex: 0 0 100%; }
   border-radius: 8px;
   background: var(--surface);
 }
+.company-card h3 { font-size: clamp(1.25rem, 2vw, 1.65rem); letter-spacing: -.025em; }
 
 .company-card .inline-link { margin-top: auto; }
 .company-card-icon { width: 48px; }
 .company-card-icon img { aspect-ratio: 1; object-fit: contain; }
 .company-card-media { overflow: hidden; width: 100%; border-radius: 5px; background: var(--black); }
 .company-card-media img { aspect-ratio: 16 / 9; object-fit: contain; }
-.company-quote blockquote { flex: 1; margin: 0; }
-.company-quote blockquote p { color: var(--white); }
-.company-quote figcaption p { font-size: .88rem; }
 .company-metric-title { margin-bottom: 20px; }
-.company-callout {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px 36px;
-  padding-inline: clamp(20px, 4vw, 54px);
-  border-radius: 8px;
-  background: var(--surface);
-}
-
-.company-callout + * { margin-top: 28px; }
 
 .company-metrics { --columns: 3; justify-content: center; }
 .company-metrics:has(> :nth-child(6)) { --columns: 6; }
@@ -226,7 +225,6 @@ body[data-company-page="people-culture"] .company-card { flex: 0 0 100%; }
 
 @media (max-width: 760px) {
   .company-hero h1 { font-size: clamp(2.8rem, 11vw, 4.5rem); }
-  .company-copy { width: 100%; }
   .company-feature[data-layout="split"],
   .company-feature:is([data-layout="award"], [data-layout="recognition"]),
   .company-feature:is([data-layout="award"], [data-layout="recognition"])[data-media-first="true"] {

@@ -1,9 +1,10 @@
+import { services } from './service-routes';
 import type { ReactNode } from 'react';
 import { asset } from './assets';
 import { EstimateForm } from './EstimateForm';
 import { companyRoutes } from './company-routes';
 
-function SiteHeader({ siteRoot }: { siteRoot: string }) {
+function SiteHeader({ siteRoot, isContactPage }: { siteRoot: string; isContactPage: boolean }) {
   return (
     <header className="site-header">
     <div className="wrap header-inner">
@@ -14,16 +15,9 @@ function SiteHeader({ siteRoot }: { siteRoot: string }) {
     <summary>Services</summary>
     <div className="menu-panel">
       <img src={asset('original/menu-01.webp')} alt="" decoding="async" loading="lazy" />
-      <div className="menu-group"><strong><a href="https://www.kaz.com.bd/services">Services</a></strong><ul>
-  <li><a href="https://www.kaz.com.bd/services/software-engineering-web">Software Engineering</a></li>
-  <li><a href="https://www.kaz.com.bd/services/performance-testing-service">Software Resource Rental</a></li>
-  <li><a href="https://www.kaz.com.bd/services/software-quality-assurance">Software Quality Assurance</a></li>
-  <li><a href="https://www.kaz.com.bd/services/digital-design-daas">Digital Design (DaaS)</a></li>
-  <li><a href="https://www.kaz.com.bd/services/digital-marketing">Digital Marketing</a></li>
-  <li><a href="https://www.kaz.com.bd/services/it-consulting">IT Consulting</a></li>
-  <li><a href="https://www.kaz.com.bd/services/it-maintenance-support">IT Maintainance &amp; Support</a></li>
-  <li><a href="https://www.kaz.com.bd/services/staff-augmentation">Staff Augmentation</a></li>
-</ul></div> <div className="menu-group"><strong><a href="https://www.kaz.com.bd/technologies">Technologies</a></strong><ul>
+      <div className="menu-group"><strong><a href={siteRoot + 'services/'}>Services</a></strong><ul>
+        {services.map(({ path, label }) => <li key={path}><a href={siteRoot + `services/${path}/`}>{label}</a></li>)}
+      </ul></div> <div className="menu-group"><strong><a href="https://www.kaz.com.bd/technologies">Technologies</a></strong><ul>
   <li><a href="https://www.kaz.com.bd/technologies/ai-development">AI Development</a></li>
   <li><a href="https://www.kaz.com.bd/technologies/dot-net-development">.NET Development</a></li>
   <li><a href="https://www.kaz.com.bd/technologies/java-development">Java Development</a></li>
@@ -85,25 +79,31 @@ function SiteHeader({ siteRoot }: { siteRoot: string }) {
   </details>
       </nav>
       </div>
-      <a className="button header-contact" href="https://www.kaz.com.bd/contact" aria-label="Contact Us"><span className="contact-label">Contact Us</span><span className="contact-icon" aria-hidden="true">☎︎</span></a>
+      <a className="button header-contact" href={siteRoot + 'contact/'} aria-current={isContactPage ? 'page' : undefined} aria-label="Contact Us"><span className="contact-label">Contact Us</span><span className="contact-icon" aria-hidden="true">☎︎</span></a>
       <button type="button" className="nav-toggle" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false" hidden><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
     </div>
   </header>
   );
 }
 
-function SiteFooter({ siteRoot }: { siteRoot: string }) {
+export function SocialLinks() {
+  return (
+    <div className="socials"><a href="https://www.facebook.com/kazsoftware"><img src={asset('original/footer-01.webp')} alt="Facebook" decoding="async" loading="lazy" /></a><a href="https://www.linkedin.com/company/kaz-software-limited/"><img src={asset('original/footer-02.webp')} alt="LinkedIn" decoding="async" loading="lazy" /></a><a href="https://x.com/kazsoftware"><img src={asset('original/footer-03.webp')} alt="X" decoding="async" loading="lazy" /></a><a href="https://www.youtube.com/@KazSoftwareBangladesh"><img src={asset('original/footer-04.webp')} alt="Youtube" decoding="async" loading="lazy" /></a></div>
+  );
+}
+
+function SiteFooter({ siteRoot, isContactPage }: { siteRoot: string; isContactPage: boolean }) {
   return (
     <footer>
-    <section id="contact" className="wrap contact section split" aria-labelledby="contact-title">
+    {!isContactPage && <section id="contact" className="wrap contact section split" aria-labelledby="contact-title">
       <div><h2 id="contact-title">Get a free estimate</h2><p className="lead">Drop us a message about your software needs</p></div>
       <EstimateForm idPrefix="footer" />
-    </section>
+    </section>}
     <div className="footer-surface">
       <div className="wrap">
         <div className="footer-grid">
           <div><img className="footer-mark" src={asset('kaz-wordmark.png')} width="716" height="206" alt="Kaz Software" /><p>Kaz Software — a leading software development company delivering custom applications, AI, product engineering, and digital solutions worldwide. Read our guide to the <a className="copy-link" href="https://www.kaz.com.bd/blog/best-software-companies-in-bangladesh">top software companies in Bangladesh</a></p>
-            <div className="socials"><a href="https://www.facebook.com/kazsoftware"><img src={asset('original/footer-01.webp')} alt="Facebook" decoding="async" loading="lazy" /></a><a href="https://www.linkedin.com/company/kaz-software-limited/"><img src={asset('original/footer-02.webp')} alt="LinkedIn" decoding="async" loading="lazy" /></a><a href="https://x.com/kazsoftware"><img src={asset('original/footer-03.webp')} alt="X" decoding="async" loading="lazy" /></a><a href="https://www.youtube.com/@KazSoftwareBangladesh"><img src={asset('original/footer-04.webp')} alt="Youtube" decoding="async" loading="lazy" /></a></div>
+            <SocialLinks />
           </div>
           <div className="office"><h3>Bangladesh</h3><p>35/5 Shantinagar, Dhaka 1217</p><a href="tel:+8801795339300">+880 1795 339 300</a><a href="mailto:info@kaz.com.bd">info@kaz.com.bd</a></div>
           <div className="office"><h3>Switzerland</h3><p>Greyerzstrasse 20CH-3013 Bern</p><a href="tel:+41763217963">+41 (0) 76 321 79 63</a><a href="mailto:info.ch@kaz.com.bd">info.ch@kaz.com.bd</a></div>
@@ -115,14 +115,14 @@ function SiteFooter({ siteRoot }: { siteRoot: string }) {
         </div>
         <nav aria-label="Footer navigation"><ul className="footer-links">
   <li><a href={`${siteRoot}company/about-us/`}>About</a></li>
-  <li><a href="https://www.kaz.com.bd/services">Services</a></li>
+  <li><a href={siteRoot + 'services/'}>Services</a></li>
   <li><a href="https://www.kaz.com.bd/industries">Industries</a></li>
   <li><a href={siteRoot + 'our-work/'}>Our Work</a></li>
   <li><a href={`${siteRoot}company/`}>Company</a></li>
   <li><a href="https://www.kaz.com.bd/technologies">Technologies</a></li>
-  <li><a href="https://www.kaz.com.bd/services/software-quality-assurance">Software Quality Assurance</a></li>
-  <li><a href="https://www.kaz.com.bd/services/digital-design-daas">Digital Design (DaaS)</a></li>
-  <li><a href="https://www.kaz.com.bd/services/staff-augmentation">Staff Augmentation</a></li>
+  <li><a href={siteRoot + 'services/software-quality-assurance/'}>Software Quality Assurance</a></li>
+  <li><a href={siteRoot + 'services/digital-design-daas/'}>Digital Design (DaaS)</a></li>
+  <li><a href={siteRoot + 'services/staff-augmentation/'}>Staff Augmentation</a></li>
   <li><a href="https://www.kaz.com.bd/solutions">Solutions</a></li>
 </ul></nav>
         <p className="copyright">© 2026 Kaz Software. All rights reserved.</p>
@@ -132,24 +132,24 @@ function SiteFooter({ siteRoot }: { siteRoot: string }) {
   );
 }
 
-export function SiteLayout({ children, siteRoot = './' }: { children: ReactNode; siteRoot?: string }) {
+export function SiteLayout({ children, siteRoot = './', isContactPage = false }: { children: ReactNode; siteRoot?: string; isContactPage?: boolean }) {
   return (
     <>
 
   <a className="skip-link" href="#main">Skip to content</a>
-  <SiteHeader siteRoot={siteRoot} />
+  <SiteHeader siteRoot={siteRoot} isContactPage={isContactPage} />
 
   <dialog className="mobile-menu" id="mobile-menu" aria-label="Site menu">
     <div className="drawer-panel">
       <img className="drawer-logo" src={asset('kaz-wordmark.png')} width="716" height="206" alt="Kaz Software" />
-      <a className="button drawer-contact" href="https://www.kaz.com.bd/contact">Contact Us</a>
+      <a className="button drawer-contact" href={siteRoot + 'contact/'} aria-current={isContactPage ? 'page' : undefined}>Contact Us</a>
     </div>
   </dialog>
 
   <main id="main" tabIndex={-1}>{children}</main>
 
 
-  <SiteFooter siteRoot={siteRoot} />
+  <SiteFooter siteRoot={siteRoot} isContactPage={isContactPage} />
 
   <a className="button back-to-top" href="#top" aria-label="Back to top" hidden>
     <span aria-hidden="true">↑</span>

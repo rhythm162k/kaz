@@ -1,7 +1,7 @@
 import { useState, type SubmitEvent } from 'react';
 import { siteApi } from './api';
 
-export function EstimateForm({ idPrefix }: { idPrefix: string }) {
+export function EstimateForm({ idPrefix, submitLabel = 'Submit' }: { idPrefix: string; submitLabel?: string }) {
   const [pending, setPending] = useState(false);
   const [status, setStatus] = useState('');
 
@@ -39,7 +39,7 @@ export function EstimateForm({ idPrefix }: { idPrefix: string }) {
       <label htmlFor={`${idPrefix}-message`}>Message</label>
       <textarea id={`${idPrefix}-message`} name="message" rows={4} />
       <button className="button" type="submit" disabled={pending}>
-        {pending ? 'Sending…' : 'Submit'} <span className="link-arrow" aria-hidden="true">↗</span>
+        {pending ? 'Sending…' : submitLabel} <span className="link-arrow" aria-hidden="true">↗</span>
       </button>
       <p className="form-status" role="status">{status}</p>
     </form>

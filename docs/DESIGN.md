@@ -11,11 +11,13 @@ The redesign keeps Kaz's dark palette, wordmark, original copy, and project imag
 | Accent | Kaz orange `#e07816` for filled actions and lighter orange `#f4a037` for secondary actions, focus rings, and standalone metrics. |
 | Primary actions | Use a filled accent background with black text for actions such as **Get a FREE estimate** and **Book now**. |
 | Secondary actions | **Start Now**, **Read more**, and **See more** use borderless accent text. Links brighten on hover and focus. A diagonal arrow can move slightly up and right when motion is enabled. |
-| Cards | Use real headings, paragraphs, and links. Testimonial quotes and attributions are HTML, with separate portraits and video links. |
+| Cards | Use a top divider for editorial listings. Use charcoal panels with a neutral border for calls to action. Set testimonial quotes in a charcoal panel with a raised attribution card, using separate portraits and video links where available. |
 
 ## Responsive layout and interactions
 
 - Use the shared `.wrap` and `.section` classes as the baseline for width and spacing. Keep desktop rows left-aligned and center incomplete rows at mobile widths.
+- Use `--section-copy-width` for standalone section headings, passages, and quotes. It gives the copy 75% of the section’s inner width on desktop and 100% at 760px and below. Center the copy block within its section. In a split layout, let copy use its column’s available width.
+- Use the Services type and spacing scale for standalone editorial sections. Left-align long case-study and blog content inside its copy block. Keep the centered Company layouts where they are part of the page composition. On Services pages, left-align reading text inside its copy block. Use clear subheadings for feature groups, pair photos with the copy they illustrate, and give process steps and testimonials their own layouts. Review dense sections in the browser at 100% zoom.
 - At `760px` and below, the header uses a side drawer and a yellow phone icon with a `44px` tap area. The icon opens the Contact Us page. The same menu toggle rotates between two bars and an X.
 - Keep long mobile sections scannable with the existing **Read more** and **See more** controls. Services show one introductory paragraph and two cards initially. The rest is available through disclosures. Preserve the full content on desktop.
 - Keep keyboard focus visible, return focus after closing the drawer, and give icon-only actions accessible names. Check that the floating back-to-top button remains reachable without obscuring important content.

@@ -116,7 +116,7 @@ function Approach() {
       <div className="wrap">
         <div className="section-heading split">
           <h2 id="approach-title">Your idea is ready. Let’s build it.</h2>
-          <div className="rich-text"><p>You’ve got a software idea you want to bring to life but getting it built can feel harder than it should. Finding great developers is tough, building the right team takes time, and managing delivery without blowing your budget can quickly turn into a constant headache.</p><p>That’s where we come in. We guide you through the entire process with a ready <a href="https://www.kaz.com.bd/company/why-us">pool of experienced software talent</a>, covering <a href="https://www.kaz.com.bd/services">everything from design and coding to testing and deployment</a>. We help you move forward with clarity, confidence, and control.</p></div>
+          <div className="rich-text"><p>You’ve got a software idea you want to bring to life but getting it built can feel harder than it should. Finding great developers is tough, building the right team takes time, and managing delivery without blowing your budget can quickly turn into a constant headache.</p><p>That’s where we come in. We guide you through the entire process with a ready <a href="./company/why-us/">pool of experienced software talent</a>, covering <a href="./services/">everything from design and coding to testing and deployment</a>. We help you move forward with clarity, confidence, and control.</p></div>
         </div>
         <ol className="step-grid" role="list">
           <li><span className="kicker">Step 1:</span><h3>Explore your idea</h3><p>Join an exploration call and tell us about your business. We’ll talk through your goals, timeline, budget, and the skills you need, so we understand what success looks like for you.</p></li><li><span className="kicker">Step 2:</span><h3>Shape the team</h3><p>Within days, we’ll finalize the project approach, agree on the engagement model, and assemble the right team to match your requirements.</p></li><li><span className="kicker">Step 3:</span><h3>Build and deliver</h3><p>Once milestones are set, we get to work right away. We track progress, share regular updates, and adapt as your needs evolve so your project keeps moving forward smoothly.</p></li>
@@ -148,19 +148,19 @@ function Services() {
         </div>
       <div className="tile-grid" id="service-list" data-mobile-limit="2" data-more-label="See more services" data-reveal="rise"><article className="tile">
       <div className="tile-image"><img src={asset('original/services-02.webp')} alt="" decoding="async" loading="lazy" /></div>
-      <h3><a href="https://www.kaz.com.bd/services/software-engineering-web">Software Engineering</a></h3>
+      <h3><a href="./services/software-engineering-web/">Software Engineering</a></h3>
       <p>Transforming ideas into robust software solutions that drive innovation and efficiency.</p>
     </article><article className="tile">
       <div className="tile-image"><img src={asset('original/services-03.webp')} alt="" decoding="async" loading="lazy" /></div>
-      <h3><a href="https://www.kaz.com.bd/services/digital-design-daas">Digital Design</a></h3>
+      <h3><a href="./services/digital-design-daas/">Digital Design</a></h3>
       <p>Creating visually stunning and user-friendly designs that make your brand stand out.</p>
     </article><article className="tile">
       <div className="tile-image"><img src={asset('original/services-04.webp')} alt="" decoding="async" loading="lazy" /></div>
-      <h3><a href="https://www.kaz.com.bd/services/staff-augmentation">Staff Augmentation</a></h3>
+      <h3><a href="./services/staff-augmentation/">Staff Augmentation</a></h3>
       <p>Top-tier software talent without the hassle of hiring. Dial up your team or down instantly.</p>
     </article><article className="tile">
       <div className="tile-image"><img src={asset('original/services-05.webp')} alt="" decoding="async" loading="lazy" /></div>
-      <h3><a href="https://www.kaz.com.bd/services/digital-marketing">Digital Marketing</a></h3>
+      <h3><a href="./services/digital-marketing/">Digital Marketing</a></h3>
       <p>Boosting your online presence and driving engagement with cutting-edge marketing strategies.</p>
     </article><article className="tile">
       <div className="tile-image"><img src={asset('original/services-06.webp')} alt="" decoding="async" loading="lazy" /></div>
@@ -168,7 +168,7 @@ function Services() {
       <p>Ship your MVP fast without overspending—get the most out of every startup dollar.</p>
     </article><article className="tile">
       <div className="tile-image"><img src={asset('original/services-07.webp')} alt="" decoding="async" loading="lazy" /></div>
-      <h3><a href="https://www.kaz.com.bd/services/software-quality-assurance">Software Quality Assurance</a></h3>
+      <h3><a href="./services/software-quality-assurance/">Software Quality Assurance</a></h3>
       <p>Ensuring your software is bug-free and performs flawlessly, every single time.</p>
     </article></div>
       </div>
@@ -230,8 +230,9 @@ function Experience() {
 
 function Consultation() {
   return (
-    <section className="consultation" aria-label="Consultation">
-      <div className="wrap"><h2>Schedule a free consultation with our software development experts.</h2><a className="button" href="https://www.kaz.com.bd/contact">Book now →</a></div>
+    <section className="wrap action-panel" aria-labelledby="consultation-title">
+      <h2 id="consultation-title">Schedule a free consultation with our software development experts.</h2>
+      <a className="button" href="./contact/">Book now <span className="link-arrow" aria-hidden="true">↗</span></a>
     </section>
   );
 }
