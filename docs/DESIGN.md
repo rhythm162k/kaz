@@ -13,11 +13,16 @@ The redesign keeps Kaz's dark palette, wordmark, original copy, and project imag
 | Secondary actions | **Start Now**, **Read more**, and **See more** use borderless accent text. Links brighten on hover and focus. A diagonal arrow can move slightly up and right when motion is enabled. |
 | Cards | Use a top divider for editorial listings. Use charcoal panels with a neutral border for calls to action. Set testimonial quotes in a charcoal panel with a raised attribution card, using separate portraits and video links where available. |
 
+Use solid surfaces and neutral card borders. For text over photos or video, use a uniform dark overlay to maintain contrast.
+
 ## Responsive layout and interactions
 
 - Use the shared `.wrap` and `.section` classes as the baseline for width and spacing. Keep desktop rows left-aligned and center incomplete rows at mobile widths.
 - Use `--section-copy-width` for standalone section headings, passages, and quotes. It gives the copy 75% of the section’s inner width on desktop and 100% at 760px and below. Center the copy block within its section. In a split layout, let copy use its column’s available width.
 - Case-study leads, captions, narratives, and outcomes use 90% of the section width on desktop. On phones, use the full section width.
+- Render industry market snapshots and process steps as responsive text. Keep capability photos with their captions and use background photos on related-work cards.
+- For dense industry sections, pair the heading and introduction on desktop and give related details short, highlighted labels. Use the short animated underline on editorial subtitles, with a static line when reduced motion is enabled.
+- On Solutions pages, give product screenshots and diagrams their own space at their original aspect ratio. Use neutral rules to group capability descriptions, and keep figures and testimonial attributions close to their supporting copy.
 - Keep each case-study challenge image in the same card as its heading and description. Check the original page for those pairings and for photos that illustrate a whole section.
 - Use the Services type and spacing scale for standalone editorial sections. Left-align long case-study and blog content inside its copy block. Keep the centered Company layouts where they are part of the page composition. On Services pages, left-align reading text inside its copy block. Use clear subheadings for feature groups, pair photos with the copy they illustrate, and give process steps and testimonials their own layouts. Review dense sections in the browser at 100% zoom.
 - At `760px` and below, the header uses a side drawer and a yellow phone icon with a `44px` tap area. The icon opens the Contact Us page. The same menu toggle rotates between two bars and an X.

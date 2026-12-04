@@ -4,6 +4,8 @@ import { mountPage } from './mount-page';
 import { engineeringPages, services } from './service-routes';
 import source from './service-content.json';
 import './services.css';
+import { localIndustryHref } from './industry-routes';
+import { localSolutionHref } from './solution-routes';
 
 type Link = { label: string; href: string };
 type Picture = { src: string; alt: string; form: 'logo' | 'strip' | 'photo'; caption?: string };
@@ -44,7 +46,7 @@ function localHref(href: string) {
   if (path === '' || path === '/contact' || path in pages || /^\/(?:our-work|portfolio|company)(?:\/|$)/.test(path)) {
     return siteRoot + (path ? path.slice(1) + '/' : '') + url.search + url.hash;
   }
-  return url.href;
+  return localIndustryHref(url.href, siteRoot) ?? localSolutionHref(url.href, siteRoot) ?? url.href;
 }
 
 function Photo({ image, priority = false }: { image: Picture; priority?: boolean }) {
@@ -133,7 +135,7 @@ function Gallery({ images }: { images: Picture[] }) {
     <div className="service-media">
       {visuals.length > 0 && (
         <div className="service-gallery" data-multiple={visuals.length > 1 || undefined}>
-          {visuals.map((image) => <figure key={image.src} data-reveal="wipe"><Photo image={image} /></figure>)}
+          {visuals.map((image) => <figure key={image.src} data-form={image.form} data-reveal="wipe"><Photo image={image} /></figure>)}
         </div>
       )}
       {logos.length > 0 && (
@@ -170,19 +172,24 @@ function ServiceContent({ block, id }: { block: Content; id: string }) {
   const links = engineeringOverview
     ? services.map((service) => ({ label: service.label, href: `/services/${service.path}` }))
     : block.links;
+  const linkColumns = block.layout === 'split' && links.length >= 4;
+  const linkList = links.length > 0 && (
+    <ul className={linkColumns ? 'service-links service-link-list' : 'service-links'} id={`${id}-links`}
+      data-mobile-limit={links.length > 6 ? 6 : undefined} data-more-label="See more links">
+      {links.map((link, index) => <li key={index}><ServiceLink link={link} /></li>)}
+    </ul>
+  );
 
   return (
-    <section className="section service-section" data-layout={block.layout} data-showcase={attachImages && cardImages.some(({ form }) => form === 'photo') || undefined}>
+    <section className="section service-section" data-layout={block.layout} data-link-columns={linkColumns || undefined}
+      data-showcase={attachImages && cardImages.some(({ form }) => form === 'photo') || undefined}>
       <div className="service-copy">
         <Copy rows={tiles ? intro : block.rows} id={id} />
         {block.topics && <ul className="service-topics">{block.topics.map((topic) => <li key={topic}>{topic}</li>)}</ul>}
-        {links.length > 0 && (
-          <ul className="service-links" id={`${id}-links`} data-mobile-limit={links.length > 6 ? 6 : undefined}>
-            {links.map((link, index) => <li key={index}><ServiceLink link={link} /></li>)}
-          </ul>
-        )}
+        {!linkColumns && linkList}
         {block.mediaColumn === 'main' && <Gallery images={media} />}
       </div>
+      {linkColumns && <div>{linkList}</div>}
       {block.aside && (
         <div className="service-aside">
           <Copy rows={block.aside} id={`${id}-aside`} card />

@@ -1,0 +1,5106 @@
+{
+  "/lms-development-company": {
+    "title": "LMS Development Company in Bangladesh",
+    "pageTitle": "LMS Development Company in Bangladesh | Kaz Software",
+    "description": "Kaz Software builds custom LMS platforms in Bangladesh: SCORM and xAPI courses, compliance tracking, certificates and AI tutors. Book a demo.",
+    "hero": {
+      "src": "solutions/lms-development-company-hero.webp",
+      "alt": "",
+      "role": "photo"
+    },
+    "sections": [
+      {
+        "kind": "editorial",
+        "title": "The AI-enabled LMS for SCORM, xAPI & HTML5",
+        "rows": [
+          {
+            "text": "Kaz Software designs and builds learning management systems for companies, universities and development programmes. We also built and run DTCLMS , our own AI-enabled LMS for SCORM, xAPI and HTML5 courses in Bangla or English. Start from DTCLMS, or have us build an LMS around your own training rules.",
+            "links": [
+              {
+                "label": "DTCLMS",
+                "href": "https://dtclms.com/"
+              }
+            ]
+          },
+          {
+            "text": "Upload SCORM, xAPI & HTML5 as-is — no rebuilding",
+            "bullet": true
+          },
+          {
+            "text": "See who's overdue, by department, in one click",
+            "bullet": true
+          },
+          {
+            "text": "Certificates anyone can verify, renewed automatically",
+            "bullet": true
+          },
+          {
+            "text": "An AI tutor that knows every course",
+            "bullet": true
+          }
+        ],
+        "items": [
+          {
+            "title": "Pilot and evaluation partners",
+            "rows": [
+              {
+                "text": "Organisations testing DTCLMS in their training programmes include UNICEF, Passport to Earning, NDB Capital and National University Bangladesh."
+              }
+            ],
+            "image": {
+              "src": "solutions/lms-development-company-1-2.webp",
+              "alt": "UNICEF, Passport to Earning, NDB Capital and National University Bangladesh",
+              "role": "logo-strip"
+            }
+          }
+        ],
+        "links": [
+          {
+            "label": "DTCLMS",
+            "href": "https://dtclms.com/"
+          },
+          {
+            "label": "xAPI",
+            "href": "https://en.wikipedia.org/wiki/Experience_API"
+          }
+        ],
+        "images": [
+          {
+            "src": "solutions/lms-development-company-1-1.webp",
+            "alt": "DTCLMS analytics dashboard",
+            "role": "screenshot"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "LMS features for course delivery and assessment",
+        "rows": [
+          {
+            "text": "Kaz Software has built software in Dhaka since 2004 for clients in 35+ countries. We built DTCLMS because most LMS platforms are file hosts with a progress bar: they store courses, but they can't prove who finished mandatory training, or when.",
+            "emphasis": [
+              "since 2004",
+              "35+ countries"
+            ]
+          },
+          {
+            "text": "We build LMS platforms around how training really runs: courses you already own, deadlines, cohorts and quizzes that have to count. Here's how that works in DTCLMS."
+          }
+        ],
+        "items": [
+          {
+            "title": "Course delivery",
+            "rows": [
+              {
+                "text": "Most organisations already own SCORM courses. Moving to a new LMS shouldn't mean rebuilding them."
+              },
+              {
+                "text": "Upload SCORM 1.2 or 2004 zips as they are. Each module becomes its own unit, so learners see progress module by module.",
+                "bullet": true
+              },
+              {
+                "text": "Courses play in the order their author set in the SCORM file.",
+                "bullet": true
+              },
+              {
+                "text": "Courses you built in HTML5 are tracked too, using a small tracking kit.",
+                "bullet": true
+              },
+              {
+                "text": "Units unlock one after another. Orientation units can stay open to everyone.",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Assessment",
+            "rows": [
+              {
+                "text": "A quiz only proves something if the score is real. Grading happens on the server, so a learner can't edit it in the browser."
+              },
+              {
+                "text": "Write a question once, tag it, and reuse it across quizzes.",
+                "bullet": true
+              },
+              {
+                "text": "Set a pass mark and a time limit for each quiz.",
+                "bullet": true
+              },
+              {
+                "text": "Limit attempts and shuffle questions, so answers are harder to copy.",
+                "bullet": true
+              },
+              {
+                "text": "Import questions from CSV, or let AI draft them. An instructor checks every AI question before it goes live.",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "What LMS platforms we build",
+            "rows": [
+              {
+                "text": "Corporate and compliance training: mandatory courses assigned by department, role or hire date, with reminders, escalation and proof of completion."
+              },
+              {
+                "text": "Onboarding: first-week learning paths that unlock in order."
+              },
+              {
+                "text": "Universities and training institutes: course catalogues, quizzes and transcripts, in Bangla or English."
+              },
+              {
+                "text": "NGO and development programmes: training for field staff and partners, with completion reports you can export."
+              },
+              {
+                "text": "Customer and partner training: product courses with certificates anyone can verify online."
+              }
+            ]
+          }
+        ],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/lms-development-company-3-1.webp",
+            "alt": "LMS technology logos, including xAPI, SCORM and HTML5",
+            "role": "compact-logo-strip"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Upload, assign, and track training in one place, in minutes.",
+        "link": {
+          "label": "Try DTCLMS",
+          "href": "https://dtclms.com/"
+        }
+      },
+      {
+        "kind": "editorial",
+        "title": "One platform, every building block",
+        "rows": [
+          {
+            "text": "Every screen runs on the same documented API — so each module works on its own, or together with the systems you already run."
+          }
+        ],
+        "items": [
+          {
+            "title": "SCORM & HTML5 Player",
+            "rows": [
+              {
+                "text": "Plays SCORM 1.2, SCORM 2004 and HTML5 courses and records progress."
+              }
+            ]
+          },
+          {
+            "title": "Embedded xAPI Store",
+            "rows": [
+              {
+                "text": "Learning records stay inside the LMS, with no separate LRS to run."
+              }
+            ]
+          },
+          {
+            "title": "AI Tutor",
+            "rows": [
+              {
+                "text": "Answers learner questions using the course content."
+              }
+            ]
+          },
+          {
+            "title": "Question Bank & Quizzes",
+            "rows": [
+              {
+                "text": "Reusable, tagged questions and server-graded quizzes."
+              }
+            ]
+          },
+          {
+            "title": "Assignments & Compliance",
+            "rows": [
+              {
+                "text": "Mandatory training by department, role or hire date, with reminders and escalation."
+              }
+            ]
+          },
+          {
+            "title": "Certificates & Verification",
+            "rows": [
+              {
+                "text": "Numbered PDF certificates with a public verification page and renewal cycles."
+              }
+            ]
+          },
+          {
+            "title": "Cohort Analytics",
+            "rows": [
+              {
+                "text": "Completion, drop-off, pass rates and time on task for every course."
+              }
+            ]
+          },
+          {
+            "title": "Content Review Workflow",
+            "rows": [
+              {
+                "text": "Draft, review, publish: nothing reaches learners without approval."
+              }
+            ]
+          },
+          {
+            "title": "Organization & HR Import",
+            "rows": [
+              {
+                "text": "Bring in departments and staff from your HR data."
+              }
+            ]
+          },
+          {
+            "title": "REST API & Playground",
+            "rows": [
+              {
+                "text": "Every screen runs on a documented API you can test before you integrate."
+              }
+            ]
+          }
+        ],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/lms-development-company-6-1.webp",
+            "alt": "DTCLMS course and assignment workspace",
+            "role": "screenshot"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "One platform, purpose-built for every role",
+        "rows": [
+          {
+            "text": "Admins, instructors and learners each get their own portal; managers get My Team the moment someone reports to them. Nobody wades through screens meant for someone else's job."
+          }
+        ],
+        "items": [
+          {
+            "title": "Portal — Admins",
+            "rows": [
+              {
+                "text": "Manage users, roles and enrolments, import the organisation structure from HR, assign training, watch compliance and issue API keys."
+              }
+            ],
+            "image": {
+              "src": "solutions/lms-development-company-9-2.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          },
+          {
+            "title": "Portal — Instructors",
+            "rows": [
+              {
+                "text": "Build courses module by module, import a SCORM package in one upload, build quizzes from the question bank and track their cohorts."
+              }
+            ],
+            "image": {
+              "src": "solutions/lms-development-company-9-3.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          },
+          {
+            "title": "Portal — Learners",
+            "rows": [
+              {
+                "text": "See what's due, take courses, ask the AI tutor, and download certificates and transcripts."
+              }
+            ],
+            "image": {
+              "src": "solutions/lms-development-company-9-4.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          },
+          {
+            "title": "My Team — Managers",
+            "rows": [
+              {
+                "text": "The My Team view follows the reporting line, so managers see who's overdue and act on escalations."
+              }
+            ],
+            "image": {
+              "src": "solutions/lms-development-company-9-5.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          }
+        ],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/lms-development-company-9-1.webp",
+            "alt": "DTCLMS instructor screen for course creation and quiz publishing",
+            "role": "screenshot"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "An AI tutor inside every course",
+        "rows": [
+          {
+            "text": "Help arrives at the moment a learner needs it — right beside the player, so nobody leaves the course to hunt for an answer."
+          },
+          {
+            "text": "✓ Answers come from the course the learner is taking, not the open web. ✓ Progress, certificates and the tutor sit in the same place as the course. ✓ Instructors get AI-drafted quiz questions to review and edit. ✓ Nothing AI-drafted is published without a person approving it."
+          },
+          {
+            "text": "Example: on a workplace safety course, a learner asks \"Can you explain module 2's key idea again?\" and the tutor answers from that course's outline."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/lms-development-company-11-1.webp",
+            "alt": "",
+            "role": "background"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Every course, learner, and certificate in one LMS, built by Kaz Software.",
+        "link": {
+          "label": "Get a free estimate",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "editorial",
+        "title": "How we build your LMS",
+        "rows": [
+          {
+            "text": "Discovery: we map your courses, users, roles and compliance rules.",
+            "bullet": true
+          },
+          {
+            "text": "Design: screens and user flows for each role, reviewed with you.",
+            "bullet": true
+          },
+          {
+            "text": "Build: we build in stages and show you working software as we go, reusing DTCLMS modules where they fit.",
+            "bullet": true
+          },
+          {
+            "text": "Pilot: a real group of learners uses it, and we fix what they find.",
+            "bullet": true
+          },
+          {
+            "text": "Launch: content and SCORM import, data migration and training for your admins.",
+            "bullet": true
+          },
+          {
+            "text": "Support: maintenance, updates and new features.",
+            "bullet": true
+          }
+        ],
+        "items": [
+          {
+            "title": "What affects LMS development cost",
+            "rows": [
+              {
+                "text": "How many user roles and portals you need",
+                "bullet": true
+              },
+              {
+                "text": "Which features are custom and which come from DTCLMS",
+                "bullet": true
+              },
+              {
+                "text": "Systems it must connect to (HR, single sign-on, payments)",
+                "bullet": true
+              },
+              {
+                "text": "How much content and data you migrate",
+                "bullet": true
+              },
+              {
+                "text": "Languages, hosting and support level",
+                "bullet": true
+              },
+              {
+                "text": "Read more: Custom LMS Development Cost in Bangladesh: What Drives the Price",
+                "links": [
+                  {
+                    "label": "Custom LMS Development Cost in Bangladesh: What Drives the Price",
+                    "href": "https://www.kaz.com.bd/blog/custom-lms-development-cost-bangladesh"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Ways to work with us",
+            "rows": [
+              {
+                "text": "Start from DTCLMS: the fastest route. We configure and brand it, then add what you need.",
+                "bullet": true
+              },
+              {
+                "text": "Custom LMS project: a fixed-scope build around your own requirements.",
+                "bullet": true
+              },
+              {
+                "text": "Dedicated team: engineers who work as part of your team.",
+                "links": [
+                  {
+                    "label": "Dedicated team:",
+                    "href": "https://www.kaz.com.bd/services/staff-augmentation"
+                  }
+                ],
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Integrations and tech stack",
+            "rows": [
+              {
+                "text": "DTCLMS is built with React and Next.js. It supports SCORM 1.2, SCORM 2004, xAPI and HTML5, imports your organisation structure from HR data, and exposes every feature through a documented REST API with scoped keys, a request log and OpenAPI export. Other systems connect through that API."
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Custom LMS Development Cost in Bangladesh: What Drives the Price",
+            "href": "https://www.kaz.com.bd/blog/custom-lms-development-cost-bangladesh"
+          },
+          {
+            "label": "Dedicated team:",
+            "href": "https://www.kaz.com.bd/services/staff-augmentation"
+          }
+        ],
+        "images": []
+      },
+      {
+        "kind": "editorial",
+        "title": "Secure by design",
+        "rows": [
+          {
+            "text": "Engineered around OWASP-aligned practices at every layer — authentication, authorization, input handling and content isolation."
+          },
+          {
+            "text": "DTCLMS protects your content from upload to playback. Every file is checked for type and size, and course packages are screened for path traversal and zip bombs before extraction. Courses then run in sandboxed iframes under a strict content security policy, covering the OWASP Top 10 risk areas."
+          },
+          {
+            "text": "Hardened authentication Bcrypt-hashed passwords, short-lived access tokens and single-use rotating refresh tokens in httpOnly, Secure cookies.",
+            "bullet": true
+          },
+          {
+            "text": "Granular access control Resource-action permission checks on every request, with row-level ownership. API keys are scoped and can never escalate.",
+            "bullet": true
+          },
+          {
+            "text": "Brute-force protection Strict rate limits on sign-in and registration, per-key limits for integrations, and a read-only sandbox for the public playground.",
+            "bullet": true
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": []
+      },
+      {
+        "kind": "editorial",
+        "title": "Cohort analytics & compliance",
+        "rows": [
+          {
+            "text": "Answer \"who is overdue in Warehouse?\" in one click — with the numbers behind every course."
+          },
+          {
+            "text": "✓ Completion rates and per-unit drop-off ✓ Quiz pass rates and time-on-task for every course ✓ A people × training compliance matrix ✓ CSV export when you need to go deeper"
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/lms-development-company-18-1.webp",
+            "alt": "DTCLMS compliance matrix and overdue training by department",
+            "role": "screenshot"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Case study: an LMS inside a national compliance platform",
+        "rows": [
+          {
+            "text": "For a maternity-protection programme in Bangladesh's garment sector, we built a compliance platform with an integrated LMS. Factory focal points take courses in a learning hub, while national admins, factory admins and assessors work in their own web portals and a mobile app. A team of 11 (UI/UX, web, mobile, backend, database and QA) built it with Vue.js, Flutter, Laravel and PostgreSQL."
+          }
+        ]
+      },
+      {
+        "kind": "faq",
+        "title": "Frequently asked questions",
+        "items": [
+          {
+            "title": "How much does custom LMS development cost in Bangladesh?",
+            "rows": [
+              {
+                "text": "It depends on how many user roles you need, which features are custom rather than taken from DTCLMS, the systems it must connect to, how much content you migrate, and the languages you support. Starting from DTCLMS modules usually means less to build than starting from scratch. Tell us your requirements and we will send an estimate."
+              }
+            ]
+          },
+          {
+            "title": "Does your LMS support SCORM and xAPI?",
+            "rows": [
+              {
+                "text": "Yes. DTCLMS imports SCORM 1.2 and SCORM 2004 packages as they are, tracks HTML5 courses with a small tracking kit, and stores xAPI statements in a built-in learning record store, so you don't need a separate LRS."
+              }
+            ]
+          },
+          {
+            "title": "Can the LMS run in Bangla?",
+            "rows": [
+              {
+                "text": "Yes. DTCLMS delivers courses in Bangla or English."
+              }
+            ]
+          },
+          {
+            "title": "Can you customise DTCLMS instead of building an LMS from scratch?",
+            "rows": [
+              {
+                "text": "Yes. Many projects start from DTCLMS modules such as the course player, assignments, certificates and analytics, and we build the parts that are specific to your organisation."
+              }
+            ]
+          },
+          {
+            "title": "How does the LMS track mandatory and compliance training?",
+            "rows": [
+              {
+                "text": "Admins assign required courses by department, job role or hire date, with due dates, reminders, manager escalation and an exemption register. A compliance matrix shows who is overdue, and reports export to CSV."
+              }
+            ]
+          },
+          {
+            "title": "Is the AI tutor safe to use with learners?",
+            "rows": [
+              {
+                "text": "The tutor answers from the content of the course the learner is taking. AI-drafted quiz questions go to an instructor for review, and nothing AI-drafted is published without a person approving it."
+              }
+            ]
+          },
+          {
+            "title": "Can the LMS connect to our HR and other systems?",
+            "rows": [
+              {
+                "text": "Yes. You can import your organisation structure from HR data, and every screen runs on a documented REST API with scoped API keys, a request log, OpenAPI export and a public playground for testing."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Related reading",
+        "rows": [
+          {
+            "text": "LMS for Compliance Training in Bangladesh: What to Look For",
+            "bullet": true
+          },
+          {
+            "text": "AI Tutors in an LMS: How They Work and the Risks to Manage",
+            "bullet": true
+          },
+          {
+            "text": "Bangla and English LMS: What Universities and Trainers Need",
+            "bullet": true
+          },
+          {
+            "text": "AI-Enabled LMS Explained: SCORM, xAPI, Compliance Training and Certificates",
+            "bullet": true
+          }
+        ],
+        "links": [
+          {
+            "label": "Choosing an LMS Development Company in Bangladesh: 12 Questions",
+            "href": "https://www.kaz.com.bd/blog/choosing-an-lms-development-company-in-bangladesh"
+          },
+          {
+            "label": "Custom LMS Development Cost in Bangladesh: What Drives the Price",
+            "href": "https://www.kaz.com.bd/blog/custom-lms-development-cost-bangladesh"
+          },
+          {
+            "label": "Custom LMS vs Moodle vs Off-the-Shelf: Which Should You Choose?",
+            "href": "https://www.kaz.com.bd/blog/custom-lms-vs-moodle-vs-off-the-shelf"
+          },
+          {
+            "label": "SCORM vs xAPI: What's the Difference and Which Does Your LMS Need?",
+            "href": "https://www.kaz.com.bd/blog/scorm-vs-xapi-which-does-your-lms-need"
+          },
+          {
+            "label": "LMS Requirements Checklist: What to Put in Your RFP",
+            "href": "https://www.kaz.com.bd/blog/lms-requirements-checklist-for-your-rfp"
+          }
+        ]
+      }
+    ],
+    "intro": "One LMS for every course, every learner, every certificate"
+  },
+  "/solutions": {
+    "title": "Solutions",
+    "pageTitle": "best business software practices | Solutions by Kaz Software",
+    "description": "Discover best business software practices with Kaz Software and book a consultation today.",
+    "hero": {
+      "src": "solutions/solutions-hero.webp",
+      "alt": "",
+      "role": "photo"
+    },
+    "sections": [
+      {
+        "kind": "directory",
+        "title": "Tailored Solutions",
+        "rows": [
+          {
+            "text": "Tailored Solutions for Tomorrow’s Challenges"
+          },
+          {
+            "text": "We believe in solutions that fit like a glove. Our bespoke approach means we listen, understand, and deliver precisely what your business needs to thrive in a competitive landscape. No cookie-cutter templates here – just personalized strategies that solve your unique problems. Let’s create solutions that make a difference!"
+          }
+        ],
+        "items": [],
+        "images": [
+          {
+            "src": "solutions/solutions-13-1.webp",
+            "alt": "",
+            "role": "photo"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Engineering Services",
+        "rows": [
+          {
+            "text": "Crafting Digital Masterpieces, One Line of Code at a Time"
+          },
+          {
+            "text": "We transform your ideas into exceptional digital experiences. Our team of creative geniuses and tech wizards work tirelessly to deliver custom software solutions that not only meet but exceed your expectations. Whether it’s a sleek web application or a robust enterprise system, we’ve got you covered. Let’s build something amazing together!"
+          }
+        ],
+        "items": [],
+        "links": [
+          {
+            "label": "Software Engineering",
+            "href": "https://www.kaz.com.bd/services/software-engineering-web"
+          },
+          {
+            "label": "IT Maintainance & Support",
+            "href": "https://www.kaz.com.bd/services/it-maintenance-support"
+          },
+          {
+            "label": "Software Resource Rental",
+            "href": "https://www.kaz.com.bd/services/performance-testing-service"
+          },
+          {
+            "label": "IT Consulting",
+            "href": "https://www.kaz.com.bd/services/it-consulting"
+          },
+          {
+            "label": "Staff Augmentation",
+            "href": "https://www.kaz.com.bd/services/staff-augmentation"
+          },
+          {
+            "label": "Digital Design",
+            "href": "https://www.kaz.com.bd/services/digital-design-daas"
+          },
+          {
+            "label": "Digital Marketing",
+            "href": "https://www.kaz.com.bd/services/digital-marketing"
+          }
+        ],
+        "images": [
+          {
+            "src": "solutions/solutions-3-1.webp",
+            "alt": "",
+            "role": "photo"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Ready to turn ideas into reality?",
+        "link": {
+          "label": "Get Started Now!",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "testimonial",
+        "title": "Customer Voice",
+        "quote": "I've partnered with Kaz for over 10 years. They are my go-to for good reasons; quality code, great service, cost-effective, easy to work with.",
+        "name": "PJ Bellomo",
+        "credit": "Co-Founder & CEO, Piston, Inc.",
+        "images": [
+          {
+            "src": "solutions/solutions-7-portrait.webp",
+            "alt": "pj-bellemo",
+            "role": "logo"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Advanced Technologies",
+        "rows": [
+          {
+            "text": "Cutting-Edge Tech, Timeless Quality"
+          },
+          {
+            "text": "Dive into the future with Kaz Software’s top-notch technology stack. We stay ahead of the curve, embracing the latest advancements to ensure your project is built on a foundation of innovation and reliability. From AI and machine learning to cloud computing and beyond, we harness the power of technology to drive your business forward. Join us on this tech-savvy journey!"
+          }
+        ],
+        "items": [],
+        "links": [
+          {
+            "label": ".NET Development",
+            "href": "https://www.kaz.com.bd/technologies/dot-net-development"
+          },
+          {
+            "label": "AWS Development",
+            "href": "https://www.kaz.com.bd/technologies/aws-development"
+          },
+          {
+            "label": "Java Development",
+            "href": "https://www.kaz.com.bd/technologies/java-development"
+          },
+          {
+            "label": "Azure Development",
+            "href": "https://www.kaz.com.bd/technologies/azure-development"
+          },
+          {
+            "label": "PHP Development",
+            "href": "https://www.kaz.com.bd/technologies/php-development"
+          },
+          {
+            "label": "iOS Development",
+            "href": "https://www.kaz.com.bd/technologies/ios-development"
+          },
+          {
+            "label": "Node.js Development",
+            "href": "https://www.kaz.com.bd/technologies/node-js-development"
+          },
+          {
+            "label": "Android Development",
+            "href": "https://www.kaz.com.bd/technologies/android-development"
+          },
+          {
+            "label": "Flutter Development",
+            "href": "https://www.kaz.com.bd/technologies/flutter-development"
+          },
+          {
+            "label": "AI Development",
+            "href": "https://www.kaz.com.bd/technologies/ai-development"
+          },
+          {
+            "label": "Frontend Development",
+            "href": "https://www.kaz.com.bd/technologies/frontend-development"
+          },
+          {
+            "label": "VR Development",
+            "href": "https://www.kaz.com.bd/technologies/vr-development"
+          },
+          {
+            "label": "SQL Server Development",
+            "href": "https://www.kaz.com.bd/technologies/sql-server-development"
+          },
+          {
+            "label": "eCommerce",
+            "href": "https://www.kaz.com.bd/technologies/ecommerce"
+          },
+          {
+            "label": "MySQL Development",
+            "href": "https://www.kaz.com.bd/technologies/my-sql-development"
+          },
+          {
+            "label": "Python",
+            "href": "https://www.kaz.com.bd/technologies/python"
+          }
+        ],
+        "images": [
+          {
+            "src": "solutions/solutions-7-1.webp",
+            "alt": "",
+            "role": "photo"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Want tech that’s ahead of the game?",
+        "link": {
+          "label": "Explore Our Tech!",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "clients"
+      },
+      {
+        "kind": "action",
+        "title": "Need a solution that truly fits?",
+        "link": {
+          "label": "Find Your Solution!",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "editorial",
+        "title": "Software development methodologies",
+        "rows": [
+          {
+            "text": "At Kaz Software, we apply a variety of software development life cycle models, from structured to Agile, to ensure smooth delivery and maximum value for our clients."
+          }
+        ],
+        "items": [
+          {
+            "title": "Waterfall",
+            "rows": [
+              {
+                "text": "The development process moves through sequential phases, with each stage starting only after the previous one is complete. Waterfall is best for projects with strict requirements, fixed budgets, and clearly defined outcomes—such as compliance-driven or government systems."
+              },
+              {
+                "text": "For example, we applied the Waterfall model while building an ERP module for a manufacturing client with strict audit requirements."
+              }
+            ],
+            "image": {
+              "src": "solutions/solutions-17-1.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          },
+          {
+            "title": "Scrum",
+            "rows": [
+              {
+                "text": "Scrum is one of the most widely used Agile frameworks at Kaz Software. Work is divided into short sprints, supported by constant communication with clients, ensuring flexibility, speed, and transparency. Teams adapt quickly, delivering incremental value every two to four weeks."
+              },
+              {
+                "text": "Scrum proved effective when we delivered a healthcare application that required rapid iterations and continuous stakeholder feedback."
+              }
+            ],
+            "image": {
+              "src": "solutions/solutions-17-2.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          },
+          {
+            "title": "Kanban",
+            "rows": [
+              {
+                "text": "Kanban enables high mobility and continuous workflow. Tasks are visualized on boards and moved across stages, allowing our teams to adapt to changing priorities and release updates as they are ready. It’s ideal for dynamic projects with evolving requirements."
+              },
+              {
+                "text": "We used Kanban to manage the roll-out of an eCommerce platform, ensuring continuous feature delivery without disrupting live operations."
+              }
+            ],
+            "image": {
+              "src": "solutions/solutions-17-3.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          }
+        ],
+        "links": [],
+        "images": []
+      }
+    ],
+    "intro": ""
+  },
+  "/solutions/ai-call-center": {
+    "title": "AI Voice Call Center",
+    "pageTitle": "AI Call Center | Product",
+    "description": "Kaz Software's AI voice call center answers your helpline in spoken Bangla. Callers ask in their own words and hear an answer taken only from your published documents. Your team sees every call, every transcript and every question the agent couldn't answer.",
+    "hero": {
+      "src": "solutions/ai-call-center-hero.webp",
+      "alt": "",
+      "role": "photo"
+    },
+    "sections": [
+      {
+        "kind": "editorial",
+        "title": "Benefits of an AI voice call center",
+        "rows": [
+          {
+            "text": "Kaz Software's AI voice call center answers your helpline in spoken Bangla. Callers ask in their own words and hear an answer taken only from your published documents. Your team sees every call, every transcript and every question the agent couldn't answer. Here are the key benefits for helplines in Bangladesh."
+          }
+        ],
+        "items": [
+          {
+            "title": "Answers in spoken Bangla",
+            "rows": [
+              {
+                "text": "Callers speak naturally, with no menus or button presses, and can interrupt at any time. The agent stops, listens and answers."
+              }
+            ]
+          },
+          {
+            "title": "Full call visibility",
+            "rows": [
+              {
+                "text": "Supervisors watch calls live and review every saved transcript with an AI quality score."
+              }
+            ]
+          },
+          {
+            "title": "Answers you can trust",
+            "rows": [
+              {
+                "text": "Every answer comes from the FAQs, guides and rules you approve, and every number is checked against its source."
+              }
+            ]
+          },
+          {
+            "title": "Clear knowledge gaps",
+            "rows": [
+              {
+                "text": "Questions the agent couldn't match are listed, so your team knows exactly which answers to add next."
+              }
+            ]
+          },
+          {
+            "title": "Less load on your staff",
+            "rows": [
+              {
+                "text": "Routine questions about deadlines, rates and forms are answered straight away, so your team handles the calls that need a person."
+              }
+            ]
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "faq",
+        "title": "Frequently asked questions",
+        "items": [
+          {
+            "title": "What is an AI voice call center?",
+            "rows": [
+              {
+                "text": "An AI voice call center answers routine calls in spoken Bangla using information from your organization’s documents."
+              }
+            ]
+          },
+          {
+            "title": "Where do the answers come from?",
+            "rows": [
+              {
+                "text": "The system draws answers from published rules, rates and guides that your organization provides."
+              }
+            ]
+          },
+          {
+            "title": "Does it understand natural, spoken Bangla?",
+            "rows": [
+              {
+                "text": "The voice agent is designed to understand and respond to spoken Bangla."
+              }
+            ]
+          },
+          {
+            "title": "Can it look up a caller's personal account?",
+            "rows": [
+              {
+                "text": "Ask Kaz about connecting the agent to your systems and setting the right limits for access to account data."
+              }
+            ]
+          },
+          {
+            "title": "How do supervisors check what it said?",
+            "rows": [
+              {
+                "text": "Supervisors can use the call review tools to check conversations and monitor the quality of answers."
+              }
+            ]
+          },
+          {
+            "title": "Can it run on our own servers?",
+            "rows": [
+              {
+                "text": "Kaz offers hosting and integration services. Discuss your infrastructure and deployment requirements during a demo."
+              }
+            ]
+          },
+          {
+            "title": "How long does it take to set up?",
+            "rows": [
+              {
+                "text": "Setup depends on the documents, phone systems and integrations involved. Kaz can estimate the timeline after reviewing your requirements."
+              }
+            ]
+          },
+          {
+            "title": "How much does an AI voice call center cost?",
+            "rows": [
+              {
+                "text": "Request an estimate from Kaz based on the scope of your helpline and the systems it needs to connect to."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "projects",
+        "title": "Related work",
+        "items": [
+          {
+            "title": "A Bangla AI helpline for citizen services",
+            "rows": [
+              {
+                "text": "See how Kaz built an AI voice call center that answers citizens’ questions in spoken Bangla, using only official published guidance."
+              }
+            ],
+            "href": "https://www.kaz.com.bd/blog/how-an-ai-voice-call-center-answers-calls-in-bangla",
+            "category": "AgriTech",
+            "value": "",
+            "image": {
+              "src": "solutions/ai-call-center-7-work-0.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          },
+          {
+            "title": "From dense PDFs to spoken answers",
+            "rows": [
+              {
+                "text": "Learn how Kaz turned long official guides and laws into short, number-checked answers callers hear in Bangla."
+              }
+            ],
+            "href": "https://www.kaz.com.bd/blog/how-to-choose-an-ai-call-center-in-bangladesh",
+            "category": "Agritech",
+            "value": "",
+            "image": {
+              "src": "solutions/ai-call-center-7-work-1.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Advanced Technologies",
+        "rows": [
+          {
+            "text": "Real-time voice AI, built on proven tech."
+          },
+          {
+            "text": "Our AI voice call center runs on Google's Gemini models for real-time Bangla speech, with a native-audio model as backup. A search that combines meaning and keywords finds each answer in your documents, and voice activity detection decides when the caller has finished speaking. It runs in the browser, so callers need no app, and every call is stored for review."
+          }
+        ],
+        "items": [],
+        "links": [
+          {
+            "label": ".NET Development",
+            "href": "https://www.kaz.com.bd/technologies/dot-net-development"
+          },
+          {
+            "label": "AWS Development",
+            "href": "https://www.kaz.com.bd/technologies/aws-development"
+          },
+          {
+            "label": "Java Development",
+            "href": "https://www.kaz.com.bd/technologies/java-development"
+          },
+          {
+            "label": "Azure Development",
+            "href": "https://www.kaz.com.bd/technologies/azure-development"
+          },
+          {
+            "label": "PHP Development",
+            "href": "https://www.kaz.com.bd/technologies/php-development"
+          },
+          {
+            "label": "iOS Development",
+            "href": "https://www.kaz.com.bd/technologies/ios-development"
+          },
+          {
+            "label": "Node.js Development",
+            "href": "https://www.kaz.com.bd/technologies/node-js-development"
+          },
+          {
+            "label": "Android Development",
+            "href": "https://www.kaz.com.bd/technologies/android-development"
+          },
+          {
+            "label": "Flutter Development",
+            "href": "https://www.kaz.com.bd/technologies/flutter-development"
+          },
+          {
+            "label": "AI Development",
+            "href": "https://www.kaz.com.bd/technologies/ai-development"
+          },
+          {
+            "label": "Frontend Development",
+            "href": "https://www.kaz.com.bd/technologies/frontend-development"
+          },
+          {
+            "label": "VR Development",
+            "href": "https://www.kaz.com.bd/technologies/vr-development"
+          },
+          {
+            "label": "SQL Server Development",
+            "href": "https://www.kaz.com.bd/technologies/sql-server-development"
+          },
+          {
+            "label": "eCommerce",
+            "href": "https://www.kaz.com.bd/technologies/ecommerce"
+          },
+          {
+            "label": "MySQL Development",
+            "href": "https://www.kaz.com.bd/technologies/my-sql-development"
+          },
+          {
+            "label": "Python",
+            "href": "https://www.kaz.com.bd/technologies/python"
+          }
+        ],
+        "images": []
+      },
+      {
+        "kind": "editorial",
+        "title": "Why build your AI call center with Kaz Software",
+        "rows": [
+          {
+            "text": "20+ years in custom software development and engineering"
+          },
+          {
+            "text": "100+ experienced developers across diverse technologies"
+          },
+          {
+            "text": "200+ successful software deliveries worldwide"
+          },
+          {
+            "text": "10+ industry leaders trust our IT solutions, including Microsoft, AWS, and Google Cloud"
+          },
+          {
+            "text": "OpenAI Select Partner , with AWS and Microsoft platform partnerships"
+          },
+          {
+            "text": "A Dhaka team that builds for Bangla-speaking users"
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": []
+      },
+      {
+        "kind": "editorial",
+        "title": "How the AI Voice Call Center Works",
+        "rows": [
+          {
+            "text": "Three parts work together on every call: the caller's voice, your approved knowledge base and a supervisor view that records what happened."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/ai-call-center-13-1.webp",
+            "alt": "AI voice call flow from caller to voice agent, document retrieval and answer.",
+            "role": "diagram"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Helplines That Speak Bangla",
+        "rows": [
+          {
+            "text": "Why we built a Bangla-first AI call center"
+          },
+          {
+            "text": "Most people in Bangladesh would rather ask a question out loud, in Bangla, than search a long PDF written in formal English. Yet helpline queues are long, and the same questions about deadlines, rates and forms come up again and again. We built our AI voice call center to answer those routine calls the moment they come in, in natural spoken Bangla, using only the organisation's own published information. Staff get their time back for the cases that truly need a person, and every call leaves a record the team can learn from."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": []
+      },
+      {
+        "kind": "action",
+        "title": "Hear it answer a call in Bangla. Book a live demo of the AI voice call center.",
+        "link": {
+          "label": "Book a demo",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "editorial",
+        "title": "From Your Documents to Live Calls",
+        "rows": [
+          {
+            "text": "We set up your AI voice call center in five clear steps, starting from the documents you already have. Each update is tested before callers hear it."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/ai-call-center-19-1.webp",
+            "alt": "Steps from source documents to a live AI voice helpline.",
+            "role": "diagram"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "AI CALL CENTER SOLUTIONS",
+        "rows": [
+          {
+            "text": "We deliver AI voice call centers that combine Bangla speech AI, your knowledge base and supervisor tools. Here's what each part of our service covers."
+          }
+        ],
+        "items": [
+          {
+            "title": "Knowledge Base Setup",
+            "rows": [
+              {
+                "text": "We turn your FAQs, guides, notices and regulations into short spoken answers, generate the ways callers are likely to ask each question, and check every number against the source."
+              }
+            ]
+          },
+          {
+            "title": "Hosting and Integration",
+            "rows": [
+              {
+                "text": "The agent runs on your website in any modern browser. An optional proxy lets the voice connection run on your own server."
+              }
+            ]
+          },
+          {
+            "title": "Bangla Voice Agent",
+            "rows": [
+              {
+                "text": "A real-time voice agent that speaks natural Bangla, lets callers interrupt, shows live captions and offers a type-a-question box in Bangla, English or Banglish."
+              }
+            ]
+          },
+          {
+            "title": "Ongoing Updates and Support",
+            "rows": [
+              {
+                "text": "As your rules change, we add new answers, test them against caller-style questions and keep the agent's knowledge current."
+              }
+            ]
+          },
+          {
+            "title": "Supervisor and Quality Tools",
+            "rows": [
+              {
+                "text": "A live view with call status, transcript and response times, plus a quality page with saved calls, AI scores, a needs-review filter and a missed-question list."
+              }
+            ]
+          }
+        ],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/ai-call-center-21-1.webp",
+            "alt": "Supervisor interface showing live and completed calls",
+            "role": "screenshot"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Running a busy helpline? Let routine calls answer themselves.",
+        "link": {
+          "label": "Talk to us",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "editorial",
+        "title": "Built for Every Busy Helpline",
+        "rows": [
+          {
+            "text": "Proven tech, local language, real helplines."
+          },
+          {
+            "text": "Our AI voice call center suits any team that answers the same questions every day from published rules, rates or guides: government offices, banks, telecoms, utilities, NGOs and universities. It is built with modern web technology and Google's Gemini models."
+          }
+        ],
+        "items": [
+          {
+            "title": "Programming languages",
+            "rows": [
+              {
+                "text": "TypeScript",
+                "bullet": true
+              },
+              {
+                "text": "JavaScript",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Platforms",
+            "rows": [
+              {
+                "text": "Next.js",
+                "bullet": true
+              },
+              {
+                "text": "React",
+                "bullet": true
+              },
+              {
+                "text": "Node.js",
+                "bullet": true
+              },
+              {
+                "text": "Tailwind CSS",
+                "bullet": true
+              },
+              {
+                "text": "Upstash Redis",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Technologies",
+            "rows": [
+              {
+                "text": "Gemini Live",
+                "bullet": true
+              },
+              {
+                "text": "Gemini embeddings",
+                "bullet": true
+              },
+              {
+                "text": "Silero VAD",
+                "bullet": true
+              },
+              {
+                "text": "ONNX Runtime",
+                "bullet": true
+              },
+              {
+                "text": "Web Audio API",
+                "bullet": true
+              },
+              {
+                "text": "Vitest",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Domains",
+            "rows": [
+              {
+                "text": "Government",
+                "bullet": true
+              },
+              {
+                "text": "Banking and finance",
+                "bullet": true
+              },
+              {
+                "text": "Telecom",
+                "bullet": true
+              },
+              {
+                "text": "Utilities",
+                "bullet": true
+              },
+              {
+                "text": "NGOs",
+                "bullet": true
+              },
+              {
+                "text": "Education",
+                "bullet": true
+              }
+            ]
+          }
+        ],
+        "links": [],
+        "images": []
+      },
+      {
+        "kind": "action",
+        "title": "Ready to add an AI voice call center? Get a free estimate for your helpline.",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      }
+    ],
+    "intro": ""
+  },
+  "/solutions/drone-based-solution": {
+    "title": "Drone-based Solution",
+    "pageTitle": "Drone-based Solution | Product | Air Doctor- Kaz",
+    "description": "Purpose-built aerial systems that support inspection, monitoring, and analysis through accurate data capture, safer workflows, and measurable operational gains.",
+    "hero": {
+      "src": "solutions/drone-based-solution-hero.webp",
+      "alt": "",
+      "role": "photo"
+    },
+    "sections": [
+      {
+        "kind": "editorial",
+        "title": "Benefits of drone-based solutions",
+        "rows": [
+          {
+            "text": "We deliver drone-based solutions that help organizations capture accurate data, improve visibility, and make better operational decisions. Our experience in this space allows us to design solutions that are practical, reliable, and purpose-driven. Here are some of the key benefits of adopting drone-based solutions."
+          }
+        ],
+        "items": [
+          {
+            "title": "Real-time data capture",
+            "rows": [
+              {
+                "text": "Our solutions enable timely data collection from hard-to-reach areas, supporting faster insights and informed decision-making."
+              }
+            ]
+          },
+          {
+            "title": "Actionable insights",
+            "rows": [
+              {
+                "text": "Processed drone data is transformed into usable outputs such as maps, reports, and visuals to support analysis and planning."
+              }
+            ]
+          },
+          {
+            "title": "Improved operational visibility",
+            "rows": [
+              {
+                "text": "We provide clear visual and data-driven views of sites, assets, and environments, helping teams monitor conditions more effectively."
+              }
+            ]
+          },
+          {
+            "title": "Enhanced safety",
+            "rows": [
+              {
+                "text": "Drone-based operations minimize the need for physical access to risky or remote locations, improving overall safety for teams."
+              }
+            ]
+          },
+          {
+            "title": "Higher efficiency",
+            "rows": [
+              {
+                "text": "By reducing manual inspections and field effort, drone-based workflows help teams save time and operate more efficiently."
+              }
+            ]
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "faq",
+        "title": "Frequently asked questions",
+        "items": [
+          {
+            "title": "How long does it take to build a drone-based solution?",
+            "rows": [
+              {
+                "text": "Timelines depend on use case, hardware selection, and system integrations. A basic drone solution can take a few weeks, while more advanced systems involving data processing, automation, and compliance may take several months."
+              }
+            ]
+          },
+          {
+            "title": "Why should I choose a drone-based solution for my business?",
+            "rows": [
+              {
+                "text": "Drone-based solutions enable faster data collection, improved visibility, and automation across industries such as agriculture, infrastructure, logistics, surveillance, and mapping, helping businesses reduce costs and improve efficiency."
+              }
+            ]
+          },
+          {
+            "title": "Can you integrate drone-based systems into my existing platform?",
+            "rows": [
+              {
+                "text": "Yes. We integrate drone data, control systems, and analytics with existing software platforms, dashboards, and databases to ensure seamless workflows and real-time insights."
+              }
+            ]
+          },
+          {
+            "title": "How much does it cost to develop a drone-based solution?",
+            "rows": [
+              {
+                "text": "Costs vary based on hardware, software complexity, data processing needs, and regulatory requirements. We provide transparent estimates after understanding your operational goals and technical scope."
+              }
+            ]
+          },
+          {
+            "title": "Do you offer ongoing support and maintenance for drone-based solutions?",
+            "rows": [
+              {
+                "text": "Absolutely. We provide ongoing support, system updates, performance optimization, and maintenance to ensure drone-based solutions remain reliable, compliant, and scalable."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "projects",
+        "title": "Related work",
+        "items": [
+          {
+            "title": "An IoT solution for dairy farms",
+            "rows": [
+              {
+                "text": "Explore how Kaz created a Raspberry Pi–driven platform with mobile apps to optimize feeding and increase milk production."
+              }
+            ],
+            "href": "/our-work/dairy-applications",
+            "category": "AgriTech",
+            "value": "",
+            "image": {
+              "src": "solutions/drone-based-solution-7-work-0.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          },
+          {
+            "title": "An AI-powered crop protection platform",
+            "rows": [
+              {
+                "text": "Learn how Kaz partnered with Virus Shield Biosciences to build PlantGuard AI, a drone-based solution that detects crop viruses early and guides targeted pesticide use."
+              }
+            ],
+            "href": "/portfolio/virus-shield-bioscience",
+            "category": "Agritech",
+            "value": "",
+            "image": {
+              "src": "solutions/drone-based-solution-7-work-1.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Advanced Technologies",
+        "rows": [
+          {
+            "text": "Cutting-Edge Tech, Timeless Quality"
+          },
+          {
+            "text": "Dive into the future with Kaz Software’s top-notch technology stack. We stay ahead of the curve, embracing the latest advancements to ensure your project is built on a foundation of innovation and reliability. From AI and machine learning to cloud computing and beyond, we harness the power of technology to drive your business forward. Join us on this tech-savvy journey!"
+          }
+        ],
+        "items": [],
+        "links": [
+          {
+            "label": ".NET Development",
+            "href": "https://www.kaz.com.bd/technologies/dot-net-development"
+          },
+          {
+            "label": "AWS Development",
+            "href": "https://www.kaz.com.bd/technologies/aws-development"
+          },
+          {
+            "label": "Java Development",
+            "href": "https://www.kaz.com.bd/technologies/java-development"
+          },
+          {
+            "label": "Azure Development",
+            "href": "https://www.kaz.com.bd/technologies/azure-development"
+          },
+          {
+            "label": "PHP Development",
+            "href": "https://www.kaz.com.bd/technologies/php-development"
+          },
+          {
+            "label": "iOS Development",
+            "href": "https://www.kaz.com.bd/technologies/ios-development"
+          },
+          {
+            "label": "Node.js Development",
+            "href": "https://www.kaz.com.bd/technologies/node-js-development"
+          },
+          {
+            "label": "Android Development",
+            "href": "https://www.kaz.com.bd/technologies/android-development"
+          },
+          {
+            "label": "Flutter Development",
+            "href": "https://www.kaz.com.bd/technologies/flutter-development"
+          },
+          {
+            "label": "AI Development",
+            "href": "https://www.kaz.com.bd/technologies/ai-development"
+          },
+          {
+            "label": "Frontend Development",
+            "href": "https://www.kaz.com.bd/technologies/frontend-development"
+          },
+          {
+            "label": "VR Development",
+            "href": "https://www.kaz.com.bd/technologies/vr-development"
+          },
+          {
+            "label": "SQL Server Development",
+            "href": "https://www.kaz.com.bd/technologies/sql-server-development"
+          },
+          {
+            "label": "eCommerce",
+            "href": "https://www.kaz.com.bd/technologies/ecommerce"
+          },
+          {
+            "label": "MySQL Development",
+            "href": "https://www.kaz.com.bd/technologies/my-sql-development"
+          },
+          {
+            "label": "Python",
+            "href": "https://www.kaz.com.bd/technologies/python"
+          }
+        ],
+        "images": [
+          {
+            "src": "solutions/drone-based-solution-9-1.webp",
+            "alt": "",
+            "role": "photo"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Unmatched Experience in IT Solutions and Innovation",
+        "rows": [
+          {
+            "text": "20+ years in custom software development and engineering"
+          },
+          {
+            "text": "Dedicated Centers of Excellence in FinTech, Healthcare, Retail, and Manufacturing"
+          },
+          {
+            "text": "Continuous innovation through company-wide R&D initiatives"
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [],
+        "highlights": [
+          {
+            "value": "100+",
+            "label": "experienced developers across diverse technologies"
+          },
+          {
+            "value": "200+",
+            "label": "successful software deliveries worldwide"
+          },
+          {
+            "value": "10+",
+            "label": "industry leaders trust our IT solutions, including Microsoft, AWS, and Google Cloud"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Empowering Your Dedicated Development Team for Success",
+        "rows": [
+          {
+            "text": "We build skilled teams with the right expertise, infrastructure, and processes to boost productivity and ensure seamless communication, fully aligned with your project goals."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/drone-based-solution-13-1.webp",
+            "alt": "Empowering Your Dedicated Development Team for Success",
+            "role": "diagram"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Agriculture Reimagined",
+        "rows": [
+          {
+            "text": "A UK-Based Partnership on Precision and Purpose"
+          },
+          {
+            "text": "Agriculture has a dual challenge: feeding more people while protecting the planet. In this conversation, our team sits down with a UK-based partner to explore how drone-powered precision technology is tackling both. From restoring yields in underserved regions to breaking cycles of chemical dependency, the discussion reveals what happens when innovation prioritizes people over just productivity. We talk about reducing emissions, protecting soil, and even reviving lands that hadn't produced in years. This is agriculture reimagined for the communities and ecosystems that need it most."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": []
+      },
+      {
+        "kind": "action",
+        "title": "Unlock the full potential of your project. Need additional resources?",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "editorial",
+        "title": "Seamless Collaboration Across Distributed Teams",
+        "rows": [
+          {
+            "text": "We've perfected collaboration and project management in distributed teams, mastering industry best practices to overcome geographic, language, and cultural barriers. Our expertise ensures smooth integration into global, multi-vendor environments for efficient teamwork."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/drone-based-solution-19-1.webp",
+            "alt": "Seamless Collaboration Across Distributed Teams",
+            "role": "diagram"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "DRONE-BASED SOLUTIONS",
+        "rows": [
+          {
+            "text": "We deliver drone-based solutions that combine hardware, software, and data workflows to support inspection, monitoring, and analysis use cases. Here’s a snapshot of how our drone solutions create real operational value."
+          }
+        ],
+        "items": [
+          {
+            "title": "Use Case Planning",
+            "rows": [
+              {
+                "text": "We help define objectives, environments, and workflows to ensure drone solutions align with operational needs and outcomes."
+              }
+            ]
+          },
+          {
+            "title": "System Integration",
+            "rows": [
+              {
+                "text": "We integrate drone data with dashboards, applications, or existing systems to support decision-making and workflows."
+              }
+            ]
+          },
+          {
+            "title": "Drone Data Capture",
+            "rows": [
+              {
+                "text": "We enable structured data collection through drone flights, supporting imaging, mapping, and monitoring requirements."
+              }
+            ]
+          },
+          {
+            "title": "Ongoing Operations & Support",
+            "rows": [
+              {
+                "text": "We provide continuous support to maintain reliability, adapt solutions, and scale drone operations over time."
+              }
+            ]
+          },
+          {
+            "title": "Data Processing & Analysis",
+            "rows": [
+              {
+                "text": "We process and analyze drone data to generate actionable insights, visual outputs, and usable reports."
+              }
+            ]
+          }
+        ],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/drone-based-solution-21-1.webp",
+            "alt": "",
+            "role": "photo"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Tailored Tech Solutions for Every Industry",
+        "rows": [
+          {
+            "text": "Proven expertise, industry knowledge, tailored results."
+          },
+          {
+            "text": "Across industries, we craft custom solutions designed to meet the specific needs of healthcare, telecom, finance, automotive, and retail. Our expertise ensures seamless integration and optimization of operations. From concept to execution, we deliver technology that empowers."
+          }
+        ],
+        "items": [
+          {
+            "title": "Programming languages",
+            "rows": [
+              {
+                "text": "Java",
+                "bullet": true
+              },
+              {
+                "text": ".NET",
+                "bullet": true
+              },
+              {
+                "text": "C++",
+                "bullet": true
+              },
+              {
+                "text": "Python",
+                "bullet": true
+              },
+              {
+                "text": "C#",
+                "bullet": true
+              },
+              {
+                "text": "PHP",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Platforms",
+            "rows": [
+              {
+                "text": "Office 365",
+                "bullet": true
+              },
+              {
+                "text": "SPA Commerce",
+                "bullet": true
+              },
+              {
+                "text": "SharePoint",
+                "bullet": true
+              },
+              {
+                "text": "Salesforce",
+                "bullet": true
+              },
+              {
+                "text": "Atlassian",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Technologies",
+            "rows": [
+              {
+                "text": "Clo",
+                "bullet": true
+              },
+              {
+                "text": "Machine Learning",
+                "bullet": true
+              },
+              {
+                "text": "Internet of Things",
+                "bullet": true
+              },
+              {
+                "text": "Augmented & Virtual Reality",
+                "bullet": true
+              },
+              {
+                "text": "Cybersecurity",
+                "bullet": true
+              },
+              {
+                "text": "Blockchain",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Domains",
+            "rows": [
+              {
+                "text": "Healthcare",
+                "bullet": true
+              },
+              {
+                "text": "Telecom",
+                "bullet": true
+              },
+              {
+                "text": "Finance",
+                "bullet": true
+              },
+              {
+                "text": "Automotive",
+                "bullet": true
+              },
+              {
+                "text": "Retail",
+                "bullet": true
+              }
+            ]
+          }
+        ],
+        "links": [],
+        "images": []
+      }
+    ],
+    "intro": ""
+  },
+  "/solutions/field-sales-force-solution": {
+    "title": "Field Sales Force Solution",
+    "pageTitle": "Field Sales Force Solution | Product | Kaz Software",
+    "description": "Field sales force solutions enabling real-time data access, performance analytics, and seamless team coordination to improve productivity and customer engagement.",
+    "hero": {
+      "src": "solutions/field-sales-force-solution-hero.webp",
+      "alt": "",
+      "role": "photo"
+    },
+    "sections": [
+      {
+        "kind": "editorial",
+        "title": "Benefits of Field Sales Force Solutions",
+        "rows": [
+          {
+            "text": "We build field sales force solutions that equip sales teams with practical tools to work more efficiently. With experience in this domain, solutions are designed to improve visibility, coordination, and day-to-day execution. Explore how a field sales force solution can support more effective sales operations."
+          }
+        ],
+        "items": [
+          {
+            "title": "Real-time data access",
+            "rows": [
+              {
+                "text": "Our solutions equip sales representatives with real-time access to customer data and inventory, enabling them to make informed decisions on the go."
+              }
+            ]
+          },
+          {
+            "title": "Detailed analytics",
+            "rows": [
+              {
+                "text": "Our platforms include analytics tools that track sales performance, helping identify trends and opportunities for improvement."
+              }
+            ]
+          },
+          {
+            "title": "Streamlined communication",
+            "rows": [
+              {
+                "text": "We facilitate seamless communication between field teams and management, ensuring alignment and swift response to market demands."
+              }
+            ]
+          },
+          {
+            "title": "Enhanced customer engagement",
+            "rows": [
+              {
+                "text": "With access to customer insights, sales representatives can tailor their approaches, improving customer satisfaction and loyalty."
+              }
+            ]
+          },
+          {
+            "title": "Increased productivity",
+            "rows": [
+              {
+                "text": "By automating routine tasks and providing user-friendly interfaces, our solutions help sales teams maximize their time and focus on closing deals."
+              }
+            ]
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "metric",
+        "value": "60%+",
+        "rows": [
+          {
+            "text": "Over 60% of enterprise sales teams use Salesforce Sales Cloud, with companies like Unilever relying on it to optimize field operations and streamline on-the-go workforce productivity."
+          }
+        ],
+        "images": [
+          {
+            "src": "solutions/field-sales-force-solution-5-1.webp",
+            "alt": "Unilever",
+            "role": "logo"
+          }
+        ]
+      },
+      {
+        "kind": "faq",
+        "title": "Frequently asked questions",
+        "items": [
+          {
+            "title": "How long does it take to implement a field sales force solution?",
+            "rows": [
+              {
+                "text": "Most deployments take 6–12 weeks depending on workflow complexity, device support, and integrations."
+              }
+            ]
+          },
+          {
+            "title": "Why should my company use a field sales force automation system?",
+            "rows": [
+              {
+                "text": "It boosts productivity by automating visit logs, order capture, reporting, and route planning — reducing manual work and improving real-time visibility."
+              }
+            ]
+          },
+          {
+            "title": "Can the solution integrate with my ERP, CRM, or inventory system?",
+            "rows": [
+              {
+                "text": "Yes. We integrate with SAP, Salesforce, Oracle, Zoho, and custom enterprise systems to sync orders, stock, and customer data."
+              }
+            ]
+          },
+          {
+            "title": "What is the cost range for a field sales force solution?",
+            "rows": [
+              {
+                "text": "Most implementations range from $15,000 to $90,000 depending on user roles, features, and analytics dashboards."
+              }
+            ]
+          },
+          {
+            "title": "Do you provide ongoing support for field sales force platforms?",
+            "rows": [
+              {
+                "text": "Absolutely. We offer continuous updates, performance optimization, new features, and support for both mobile and web modules."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "projects",
+        "title": "Related work",
+        "items": [
+          {
+            "title": "An IoT solution for dairy farms",
+            "rows": [
+              {
+                "text": "Explore how Kaz created a Raspberry Pi–driven platform with mobile apps to optimize feeding and increase milk production."
+              }
+            ],
+            "href": "/our-work/dairy-applications",
+            "category": "AgriTech",
+            "value": "",
+            "image": {
+              "src": "solutions/drone-based-solution-7-work-0.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          },
+          {
+            "title": "A dynamic M&E platform",
+            "rows": [
+              {
+                "text": "See how Kaz helped CCDB digitize project monitoring, surveys, and reporting with a scalable MIS used across Bangladesh."
+              }
+            ],
+            "href": "/our-work/ccdb",
+            "category": "NGO MIS",
+            "value": "",
+            "image": {
+              "src": "solutions/field-sales-force-solution-9-work-1.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Advanced Technologies",
+        "rows": [
+          {
+            "text": "Cutting-Edge Tech, Timeless Quality"
+          },
+          {
+            "text": "Dive into the future with Kaz Software’s top-notch technology stack. We stay ahead of the curve, embracing the latest advancements to ensure your project is built on a foundation of innovation and reliability. From AI and machine learning to cloud computing and beyond, we harness the power of technology to drive your business forward. Join us on this tech-savvy journey!"
+          }
+        ],
+        "items": [],
+        "links": [
+          {
+            "label": ".NET Development",
+            "href": "https://www.kaz.com.bd/technologies/dot-net-development"
+          },
+          {
+            "label": "AWS Development",
+            "href": "https://www.kaz.com.bd/technologies/aws-development"
+          },
+          {
+            "label": "Java Development",
+            "href": "https://www.kaz.com.bd/technologies/java-development"
+          },
+          {
+            "label": "Azure Development",
+            "href": "https://www.kaz.com.bd/technologies/azure-development"
+          },
+          {
+            "label": "PHP Development",
+            "href": "https://www.kaz.com.bd/technologies/php-development"
+          },
+          {
+            "label": "iOS Development",
+            "href": "https://www.kaz.com.bd/technologies/ios-development"
+          },
+          {
+            "label": "Node.js Development",
+            "href": "https://www.kaz.com.bd/technologies/node-js-development"
+          },
+          {
+            "label": "Android Development",
+            "href": "https://www.kaz.com.bd/technologies/android-development"
+          },
+          {
+            "label": "Flutter Development",
+            "href": "https://www.kaz.com.bd/technologies/flutter-development"
+          },
+          {
+            "label": "AI Development",
+            "href": "https://www.kaz.com.bd/technologies/ai-development"
+          },
+          {
+            "label": "Frontend Development",
+            "href": "https://www.kaz.com.bd/technologies/frontend-development"
+          },
+          {
+            "label": "VR Development",
+            "href": "https://www.kaz.com.bd/technologies/vr-development"
+          },
+          {
+            "label": "SQL Server Development",
+            "href": "https://www.kaz.com.bd/technologies/sql-server-development"
+          },
+          {
+            "label": "eCommerce",
+            "href": "https://www.kaz.com.bd/technologies/ecommerce"
+          },
+          {
+            "label": "MySQL Development",
+            "href": "https://www.kaz.com.bd/technologies/my-sql-development"
+          },
+          {
+            "label": "Python",
+            "href": "https://www.kaz.com.bd/technologies/python"
+          }
+        ],
+        "images": [
+          {
+            "src": "solutions/field-sales-force-solution-11-1.webp",
+            "alt": "",
+            "role": "photo"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Unmatched Experience in IT Solutions and Innovation",
+        "rows": [
+          {
+            "text": "20+ years in custom software development and engineering"
+          },
+          {
+            "text": "Dedicated Centers of Excellence in FinTech, Healthcare, Retail, and Manufacturing"
+          },
+          {
+            "text": "Continuous innovation through company-wide R&D initiatives"
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [],
+        "highlights": [
+          {
+            "value": "100+",
+            "label": "experienced developers across diverse technologies"
+          },
+          {
+            "value": "200+",
+            "label": "successful software deliveries worldwide"
+          },
+          {
+            "value": "10+",
+            "label": "industry leaders trust our IT solutions, including Microsoft, AWS, and Google Cloud"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Empowering Your Dedicated Development Team for Success",
+        "rows": [
+          {
+            "text": "We build skilled teams with the right expertise, infrastructure, and processes to boost productivity and ensure seamless communication, fully aligned with your project goals."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/drone-based-solution-13-1.webp",
+            "alt": "Empowering Your Dedicated Development Team for Success",
+            "role": "diagram"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Unlock the full potential of your project. Need additional resources?",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "editorial",
+        "title": "Seamless Collaboration Across Distributed Teams",
+        "rows": [
+          {
+            "text": "We've perfected collaboration and project management in distributed teams, mastering industry best practices to overcome geographic, language, and cultural barriers. Our expertise ensures smooth integration into global, multi-vendor environments for efficient teamwork."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/drone-based-solution-19-1.webp",
+            "alt": "Seamless Collaboration Across Distributed Teams",
+            "role": "diagram"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "FIELD SALES FORCE SOLUTIONS",
+        "rows": [
+          {
+            "text": "We build field sales force solutions that help teams manage leads, track activity, and stay connected while on the move. Here’s a snapshot of how our solutions support sales operations."
+          }
+        ],
+        "items": [
+          {
+            "title": "Lead & Customer Management",
+            "rows": [
+              {
+                "text": "We design systems to capture, organize, and update leads and customer data from the field in real time."
+              }
+            ]
+          },
+          {
+            "title": "Reporting & Performance",
+            "rows": [
+              {
+                "text": "We provide structured reports and dashboards to track performance, targets, and sales progress."
+              }
+            ]
+          },
+          {
+            "title": "Sales Activity Tracking",
+            "rows": [
+              {
+                "text": "We enable tracking of visits, follow-ups, and interactions to maintain visibility across sales activities."
+              }
+            ]
+          },
+          {
+            "title": "Ongoing System Support",
+            "rows": [
+              {
+                "text": "We offer continuous support to keep sales force systems stable, scalable, and aligned with evolving processes."
+              }
+            ]
+          },
+          {
+            "title": "Mobile & Offline Access",
+            "rows": [
+              {
+                "text": "We support mobile access with offline capabilities, allowing sales teams to work effectively in low-connectivity areas."
+              }
+            ]
+          }
+        ],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/field-sales-force-solution-21-1.webp",
+            "alt": "",
+            "role": "photo"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Tailored Tech Solutions for Every Industry",
+        "rows": [
+          {
+            "text": "Proven expertise, industry knowledge, tailored results."
+          },
+          {
+            "text": "Across industries, we craft custom solutions designed to meet the specific needs of healthcare, telecom, finance, automotive, and retail. Our expertise ensures seamless integration and optimization of operations. From concept to execution, we deliver technology that empowers."
+          }
+        ],
+        "items": [
+          {
+            "title": "Programming languages",
+            "rows": [
+              {
+                "text": "Java",
+                "bullet": true
+              },
+              {
+                "text": ".NET",
+                "bullet": true
+              },
+              {
+                "text": "C++",
+                "bullet": true
+              },
+              {
+                "text": "Python",
+                "bullet": true
+              },
+              {
+                "text": "C#",
+                "bullet": true
+              },
+              {
+                "text": "PHP",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Platforms",
+            "rows": [
+              {
+                "text": "Office 365",
+                "bullet": true
+              },
+              {
+                "text": "SPA Commerce",
+                "bullet": true
+              },
+              {
+                "text": "SharePoint",
+                "bullet": true
+              },
+              {
+                "text": "Salesforce",
+                "bullet": true
+              },
+              {
+                "text": "Atlassian",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Technologies",
+            "rows": [
+              {
+                "text": "Clo",
+                "bullet": true
+              },
+              {
+                "text": "Machine Learning",
+                "bullet": true
+              },
+              {
+                "text": "Internet of Things",
+                "bullet": true
+              },
+              {
+                "text": "Augmented & Virtual Reality",
+                "bullet": true
+              },
+              {
+                "text": "Cybersecurity",
+                "bullet": true
+              },
+              {
+                "text": "Blockchain",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Domains",
+            "rows": [
+              {
+                "text": "Healthcare",
+                "bullet": true
+              },
+              {
+                "text": "Telecom",
+                "bullet": true
+              },
+              {
+                "text": "Finance",
+                "bullet": true
+              },
+              {
+                "text": "Automotive",
+                "bullet": true
+              },
+              {
+                "text": "Retail",
+                "bullet": true
+              }
+            ]
+          }
+        ],
+        "links": [],
+        "images": []
+      }
+    ],
+    "intro": ""
+  },
+  "/solutions/furniture-ecommerce-software": {
+    "title": "Furniture eCommerce Software",
+    "pageTitle": "Furniture eCommerce | Product | Kaz Software",
+    "description": "Sell high-value collections using visual previews, analytics-driven insights, smooth checkout flows, and platforms designed for complex buying journeys.",
+    "hero": {
+      "src": "solutions/furniture-ecommerce-software-hero.webp",
+      "alt": "",
+      "role": "photo"
+    },
+    "sections": [
+      {
+        "kind": "editorial",
+        "title": "Benefits of Furniture eCommerce Software",
+        "rows": [
+          {
+            "text": "At Kaz Software, we harness the power of artificial intelligence to create intelligent solutions that drive innovation! Our expertise in AI enables us to enhance efficiency and automate processes. Discover the significant benefits of adopting AI for your next project!"
+          }
+        ],
+        "items": [
+          {
+            "title": "Tailored inventory management",
+            "rows": [
+              {
+                "text": "Our solutions include customized inventory systems that effectively track stock levels, ensuring your furniture collections are always up-to-date and available"
+              }
+            ]
+          },
+          {
+            "title": "Robust analytics",
+            "rows": [
+              {
+                "text": "We equip your software with analytics tools that provide insights into customer behavior, helping you optimize your offerings and marketing strategies."
+              }
+            ]
+          },
+          {
+            "title": "Augmented reality features",
+            "rows": [
+              {
+                "text": "We integrate AR technology, enabling customers to visualize how furniture pieces fit into their spaces, enhancing their shopping experience."
+              }
+            ]
+          },
+          {
+            "title": "Integrated payment solutions",
+            "rows": [
+              {
+                "text": "Our software supports multiple secure payment options, ensuring a smooth and trustworthy transaction process for your customers."
+              }
+            ]
+          },
+          {
+            "title": "User-friendly design",
+            "rows": [
+              {
+                "text": "Our furniture eCommerce platforms prioritize intuitive navigation, making it easy for customers to browse, compare, and purchase products seamlessly."
+              }
+            ]
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "metric",
+        "value": "$444B+",
+        "rows": [
+          {
+            "text": "Shopify merchants generated over $444 billion in sales last year, and furniture brands like Herman Miller use its platform to deliver high-performance, customizable online buying experiences."
+          }
+        ],
+        "images": [
+          {
+            "src": "solutions/furniture-ecommerce-software-5-1.webp",
+            "alt": "Herman Miller",
+            "role": "logo"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Technologies",
+        "rows": [
+          {
+            "text": "Kaz Software works with a full spectrum of modern technologies to build scalable, secure, and future-ready solutions. From frontend to backend, mobile to cloud, we use the stacks that power the world’s most successful digital products."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "industries/healthcare-7-0.webp",
+            "alt": "Technology stack logos",
+            "role": "logo-strip"
+          }
+        ]
+      },
+      {
+        "kind": "faq",
+        "title": "Frequently asked questions",
+        "items": [
+          {
+            "title": "How long does it take to build a furniture-focused eCommerce platform?",
+            "rows": [
+              {
+                "text": "Most furniture eCommerce platforms take 8–16 weeks depending on catalog size, custom features, and integration needs."
+              }
+            ]
+          },
+          {
+            "title": "Why should I choose a specialized eCommerce solution for the furniture industry?",
+            "rows": [
+              {
+                "text": "Furniture requires advanced visualizations, large catalogs, custom attributes, delivery logic, and price variations — which standard eCommerce setups don’t handle well."
+              }
+            ]
+          },
+          {
+            "title": "Can you integrate AR/3D previews, room visualizers, or custom configurators?",
+            "rows": [
+              {
+                "text": "Yes. We integrate AR modules, 3D viewers, color/size configurators, and product pairing tools to enhance customer experience."
+              }
+            ]
+          },
+          {
+            "title": "What is the cost range for furniture eCommerce software?",
+            "rows": [
+              {
+                "text": "Most furniture eCommerce solutions cost between $20,000 and $120,000 depending on custom features and visualization tools."
+              }
+            ]
+          },
+          {
+            "title": "Do you provide ongoing support for furniture eCommerce platforms?",
+            "rows": [
+              {
+                "text": "Absolutely. We handle updates, performance optimization, inventory sync, security patches, and continuous UX improvements."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "projects",
+        "title": "Related work",
+        "items": [
+          {
+            "title": "A large-scale training MIS",
+            "rows": [
+              {
+                "text": "See how Kaz developed Swisscontact’s B-SkillFUL MIS, managing 40,000 trainees, training providers, and donor reporting."
+              }
+            ],
+            "href": "/our-work/swiss-contact",
+            "category": "Training",
+            "value": "",
+            "image": {
+              "src": "solutions/furniture-ecommerce-software-11-work-0.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          },
+          {
+            "title": "A first VR shooting game",
+            "rows": [
+              {
+                "text": "Read about Kaz’s first VR project — building a Unity-based shooter for HTC VIVE, with new lessons in immersive UX."
+              }
+            ],
+            "href": "/portfolio/htc-vive",
+            "category": "VR",
+            "value": "",
+            "image": {
+              "src": "solutions/furniture-ecommerce-software-11-work-1.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Unlock the full potential of your project. Need additional resources?",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "editorial",
+        "title": "Unmatched Experience in IT Solutions and Innovation",
+        "rows": [
+          {
+            "text": "20+ years in custom software development and engineering"
+          },
+          {
+            "text": "Dedicated Centers of Excellence in FinTech, Healthcare, Retail, and Manufacturing"
+          },
+          {
+            "text": "Continuous innovation through company-wide R&D initiatives"
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [],
+        "highlights": [
+          {
+            "value": "100+",
+            "label": "experienced developers across diverse technologies"
+          },
+          {
+            "value": "200+",
+            "label": "successful software deliveries worldwide"
+          },
+          {
+            "value": "10+",
+            "label": "industry leaders trust our IT solutions, including Microsoft, AWS, and Google Cloud"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Empowering Your Dedicated Development Team for Success",
+        "rows": [
+          {
+            "text": "We build skilled teams with the right expertise, infrastructure, and processes to boost productivity and ensure seamless communication, fully aligned with your project goals."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/drone-based-solution-13-1.webp",
+            "alt": "Empowering Your Dedicated Development Team for Success",
+            "role": "diagram"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Seamless Collaboration Across Distributed Teams",
+        "rows": [
+          {
+            "text": "We've perfected collaboration and project management in distributed teams, mastering industry best practices to overcome geographic, language, and cultural barriers. Our expertise ensures smooth integration into global, multi-vendor environments for efficient teamwork."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/drone-based-solution-19-1.webp",
+            "alt": "Seamless Collaboration Across Distributed Teams",
+            "role": "diagram"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "FURNITURE ECOMMERCE SOFTWARE SERVICES",
+        "rows": [
+          {
+            "text": "We build furniture-focused eCommerce software designed to handle complex catalogs, customization, and high-consideration buying journeys. Here’s a snapshot of how our solutions support furniture brands and retailers."
+          }
+        ],
+        "items": [
+          {
+            "title": "Catalog Management",
+            "rows": [
+              {
+                "text": "We design systems that handle large furniture catalogs, variants, materials, dimensions, and pricing with clarity and structure."
+              }
+            ]
+          },
+          {
+            "title": "Inventory & Order Handling",
+            "rows": [
+              {
+                "text": "We integrate inventory tracking, order management, and fulfillment workflows to support accurate availability and delivery."
+              }
+            ]
+          },
+          {
+            "title": "Customization",
+            "rows": [
+              {
+                "text": "We enable product configuration features such as size, finish, fabric, and options to support personalized buying experiences."
+              }
+            ]
+          },
+          {
+            "title": "Platform Support & Scaling",
+            "rows": [
+              {
+                "text": "We provide ongoing support to keep furniture eCommerce platforms stable, scalable, and ready for business growth."
+              }
+            ]
+          },
+          {
+            "title": "Shopping & Checkout Flow",
+            "rows": [
+              {
+                "text": "We build smooth browsing, cart, and checkout experiences optimized for high-value furniture purchases and conversions."
+              }
+            ]
+          }
+        ],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/furniture-ecommerce-software-23-1.webp",
+            "alt": "",
+            "role": "photo"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Tailored Tech Solutions for Every Industry",
+        "rows": [
+          {
+            "text": "Proven expertise, industry knowledge, tailored results."
+          },
+          {
+            "text": "Across industries, we craft custom solutions designed to meet the specific needs of healthcare, telecom, finance, automotive, and retail. Our expertise ensures seamless integration and optimization of operations. From concept to execution, we deliver technology that empowers."
+          }
+        ],
+        "items": [
+          {
+            "title": "Programming languages",
+            "rows": [
+              {
+                "text": "Java",
+                "bullet": true
+              },
+              {
+                "text": ".NET",
+                "bullet": true
+              },
+              {
+                "text": "C++",
+                "bullet": true
+              },
+              {
+                "text": "Python",
+                "bullet": true
+              },
+              {
+                "text": "C#",
+                "bullet": true
+              },
+              {
+                "text": "PHP",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Platforms",
+            "rows": [
+              {
+                "text": "Office 365",
+                "bullet": true
+              },
+              {
+                "text": "SPA Commerce",
+                "bullet": true
+              },
+              {
+                "text": "SharePoint",
+                "bullet": true
+              },
+              {
+                "text": "Salesforce",
+                "bullet": true
+              },
+              {
+                "text": "Atlassian",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Technologies",
+            "rows": [
+              {
+                "text": "Clo",
+                "bullet": true
+              },
+              {
+                "text": "Machine Learning",
+                "bullet": true
+              },
+              {
+                "text": "Internet of Things",
+                "bullet": true
+              },
+              {
+                "text": "Augmented & Virtual Reality",
+                "bullet": true
+              },
+              {
+                "text": "Cybersecurity",
+                "bullet": true
+              },
+              {
+                "text": "Blockchain",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Domains",
+            "rows": [
+              {
+                "text": "Healthcare",
+                "bullet": true
+              },
+              {
+                "text": "Telecom",
+                "bullet": true
+              },
+              {
+                "text": "Finance",
+                "bullet": true
+              },
+              {
+                "text": "Automotive",
+                "bullet": true
+              },
+              {
+                "text": "Retail",
+                "bullet": true
+              }
+            ]
+          }
+        ],
+        "links": [],
+        "images": []
+      },
+      {
+        "kind": "projects",
+        "title": "Client spotlight: selected work",
+        "items": [
+          {
+            "title": "AI drone crop protection",
+            "rows": [
+              {
+                "text": "An AI-powered drone system that detects plant disease from live video and automates GPS-precision spraying—cutting pesticide waste by 70% through targeted treatment."
+              }
+            ],
+            "href": "/portfolio/virus-shield-bioscience",
+            "category": "labor hours saved annually",
+            "value": "5,000+",
+            "image": {
+              "src": "solutions/furniture-ecommerce-software-29-work-0.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          },
+          {
+            "title": "Data intelligence module",
+            "rows": [
+              {
+                "text": "A high-availability analytical component enhancing TR’s enterprise research suite with faster search, structured insights, and seamless integration into existing workflows."
+              }
+            ],
+            "href": "/our-work/thompson-reuters",
+            "category": "legal research queries processed",
+            "value": "100,000+",
+            "image": {
+              "src": "solutions/furniture-ecommerce-software-29-work-1.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          }
+        ]
+      }
+    ],
+    "intro": ""
+  },
+  "/solutions/mis-platforms": {
+    "title": "MIS Software",
+    "pageTitle": "Healthcare MIS software platforms for nonprofits | Kaz Software",
+    "description": "Explore healthcare mis software platforms that centralize data, reporting, and workflows for nonprofits. Talk to Kaz Software’s experts today.",
+    "hero": {
+      "src": "solutions/mis-platforms-hero.webp",
+      "alt": "",
+      "role": "photo"
+    },
+    "sections": [
+      {
+        "kind": "editorial",
+        "title": "Nonprofit Manager Pro",
+        "rows": [
+          {
+            "text": "See how leading nonprofits replaced fragmented tools with a single, purpose-built MIS — and transformed their program visibility overnight."
+          }
+        ],
+        "items": [],
+        "links": [
+          {
+            "label": "Start free trial",
+            "href": "https://mis-platform.kaz.com.bd/"
+          }
+        ],
+        "images": [
+          {
+            "src": "solutions/mis-platforms-3-1.webp",
+            "alt": "Nonprofit Manager Pro preview",
+            "role": "screenshot"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Benefits of MIS Software",
+        "rows": [
+          {
+            "text": "At Kaz Software, we develop Management Information Systems (MIS) that streamline operations and enhance decision-making processes! Our expertise in this field allows us to create tailored platforms that cater to your organization’s unique needs. Discover the significant benefits of adopting an MIS for your business!"
+          }
+        ],
+        "items": [
+          {
+            "title": "Centralized data management",
+            "rows": [
+              {
+                "text": "Our MIS solutions centralize data from various sources, providing a comprehensive view that simplifies reporting and analysis."
+              }
+            ]
+          },
+          {
+            "title": "Customizable reporting tools",
+            "rows": [
+              {
+                "text": "We offer tailored reporting capabilities that provide actionable insights, helping you monitor key performance indicators and track progress."
+              }
+            ]
+          },
+          {
+            "title": "Improved decision-making",
+            "rows": [
+              {
+                "text": "Our MIS solutions centralize data from various sources, providing a comprehensive view that simplifies reporting and analysis."
+              }
+            ]
+          },
+          {
+            "title": "Increased collaboration",
+            "rows": [
+              {
+                "text": "Our platforms facilitate better communication and collaboration among team members, enhancing productivity and fostering a cohesive work environment."
+              }
+            ]
+          },
+          {
+            "title": "Enhanced efficiency",
+            "rows": [
+              {
+                "text": "By automating routine tasks, our MIS solutions improve operational efficiency, allowing your team to focus on high-impact activities."
+              }
+            ]
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "editorial",
+        "title": "Technologies",
+        "rows": [
+          {
+            "text": "Kaz Software works with a full spectrum of modern technologies to build scalable, secure, and future-ready solutions. From frontend to backend, mobile to cloud, we use the stacks that power the world’s most successful digital products."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "industries/healthcare-7-0.webp",
+            "alt": "Technology stack logos",
+            "role": "logo-strip"
+          }
+        ]
+      },
+      {
+        "kind": "metric",
+        "value": "10M+",
+        "rows": [
+          {
+            "text": "Used by over 10 million nonprofits worldwide, Salesforce Nonprofit Cloud helps organizations like the American Red Cross manage donors, programs, and mission-critical data with precision."
+          }
+        ],
+        "images": [
+          {
+            "src": "solutions/mis-platforms-9-1.webp",
+            "alt": "American Red Cross",
+            "role": "logo"
+          }
+        ]
+      },
+      {
+        "kind": "demo",
+        "title": "Book a Free Demo"
+      },
+      {
+        "kind": "faq",
+        "title": "Frequently asked questions",
+        "items": [
+          {
+            "title": "How long does it take to implement an MIS system?",
+            "rows": [
+              {
+                "text": "Most MIS implementations take 8–14 weeks depending on data structure, reporting needs, and integrations."
+              }
+            ]
+          },
+          {
+            "title": "Why do nonprofits need an MIS platform?",
+            "rows": [
+              {
+                "text": "MIS helps nonprofits track donors, programs, beneficiaries, and resources with greater accuracy, transparency, and efficiency."
+              }
+            ]
+          },
+          {
+            "title": "Can an MIS integrate with donor management or fundraising tools?",
+            "rows": [
+              {
+                "text": "Yes. We integrate MIS systems with CRMs, donor platforms, accounting tools, and data dashboards."
+              }
+            ]
+          },
+          {
+            "title": "What is the cost range for developing an MIS solution?",
+            "rows": [
+              {
+                "text": "Most MIS solutions cost between $15,000 and $80,000 depending on workflows, automation, and database complexity."
+              }
+            ]
+          },
+          {
+            "title": "Do you provide ongoing MIS support and improvements?",
+            "rows": [
+              {
+                "text": "Absolutely. We offer system updates, reporting enhancements, data maintenance, and structural optimizations."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "projects",
+        "title": "Client spotlight",
+        "items": [
+          {
+            "title": "Community development MIS",
+            "rows": [
+              {
+                "text": "A visual learning and monitoring tool powering field operations with digital reporting, behavior-change tracking, and program performance dashboards."
+              }
+            ],
+            "href": "/our-work/world-vision-bangladesh",
+            "category": "beneficiaries tracked across districts",
+            "value": "50,000+",
+            "image": {
+              "src": "solutions/mis-platforms-14-work-0.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          },
+          {
+            "title": "Humanitarian monitoring system",
+            "rows": [
+              {
+                "text": "A multi-program platform integrating DIP/IPTT, real-time dashboards, offline tools, and program-specific workflows — improving execution speed by 60%."
+              }
+            ],
+            "href": "/portfolio/care-bangladesh",
+            "category": "beneficiaries unified under one MIS",
+            "value": "100,000+",
+            "image": {
+              "src": "solutions/mis-platforms-14-work-1.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "",
+        "rows": [
+          {
+            "text": "“Innovative solutions that helped us scale our business seamlessly.”"
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/mis-platforms-16-6.webp",
+            "alt": "Glassdoor",
+            "role": "logo"
+          }
+        ]
+      },
+      {
+        "kind": "projects",
+        "title": "Related work",
+        "items": [
+          {
+            "title": "A paperless MIS for NGOs",
+            "rows": [
+              {
+                "text": "Find out how Kaz transformed Good Neighbors Bangladesh’s operations with a digital MIS for activity tracking, budgeting, and monitoring."
+              }
+            ],
+            "href": "/our-work/good-neighbours",
+            "category": "NGO MIS",
+            "value": "",
+            "image": {
+              "src": "solutions/mis-platforms-18-work-0.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          },
+          {
+            "title": "A live concert engagement app",
+            "rows": [
+              {
+                "text": "See how Kaz developed Octava’s EnCue platform, giving orchestras tools to deliver real-time insights and analytics to their audiences."
+              }
+            ],
+            "href": "/our-work/encue",
+            "category": "Culture Tech",
+            "value": "",
+            "image": {
+              "src": "solutions/mis-platforms-18-work-1.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Advanced Technologies",
+        "rows": [
+          {
+            "text": "Cutting-Edge Tech, Timeless Quality"
+          },
+          {
+            "text": "Dive into the future with Kaz Software’s top-notch technology stack. We stay ahead of the curve, embracing the latest advancements to ensure your project is built on a foundation of innovation and reliability. From AI and machine learning to cloud computing and beyond, we harness the power of technology to drive your business forward. Join us on this tech-savvy journey!"
+          }
+        ],
+        "items": [],
+        "links": [
+          {
+            "label": ".NET Development",
+            "href": "https://www.kaz.com.bd/technologies/dot-net-development"
+          },
+          {
+            "label": "AWS Development",
+            "href": "https://www.kaz.com.bd/technologies/aws-development"
+          },
+          {
+            "label": "Java Development",
+            "href": "https://www.kaz.com.bd/technologies/java-development"
+          },
+          {
+            "label": "Azure Development",
+            "href": "https://www.kaz.com.bd/technologies/azure-development"
+          },
+          {
+            "label": "PHP Development",
+            "href": "https://www.kaz.com.bd/technologies/php-development"
+          },
+          {
+            "label": "iOS Development",
+            "href": "https://www.kaz.com.bd/technologies/ios-development"
+          },
+          {
+            "label": "Node.js Development",
+            "href": "https://www.kaz.com.bd/technologies/node-js-development"
+          },
+          {
+            "label": "Android Development",
+            "href": "https://www.kaz.com.bd/technologies/android-development"
+          },
+          {
+            "label": "Flutter Development",
+            "href": "https://www.kaz.com.bd/technologies/flutter-development"
+          },
+          {
+            "label": "AI Development",
+            "href": "https://www.kaz.com.bd/technologies/ai-development"
+          },
+          {
+            "label": "Frontend Development",
+            "href": "https://www.kaz.com.bd/technologies/frontend-development"
+          },
+          {
+            "label": "VR Development",
+            "href": "https://www.kaz.com.bd/technologies/vr-development"
+          },
+          {
+            "label": "SQL Server Development",
+            "href": "https://www.kaz.com.bd/technologies/sql-server-development"
+          },
+          {
+            "label": "eCommerce",
+            "href": "https://www.kaz.com.bd/technologies/ecommerce"
+          },
+          {
+            "label": "MySQL Development",
+            "href": "https://www.kaz.com.bd/technologies/my-sql-development"
+          },
+          {
+            "label": "Python",
+            "href": "https://www.kaz.com.bd/technologies/python"
+          }
+        ],
+        "images": [
+          {
+            "src": "solutions/mis-platforms-20-1.webp",
+            "alt": "",
+            "role": "photo"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Unmatched Experience in IT Solutions and Innovation",
+        "rows": [
+          {
+            "text": "20+ years in custom software development and engineering"
+          },
+          {
+            "text": "Dedicated Centers of Excellence in FinTech, Healthcare, Retail, and Manufacturing"
+          },
+          {
+            "text": "Continuous innovation through company-wide R&D initiatives"
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [],
+        "highlights": [
+          {
+            "value": "100+",
+            "label": "experienced developers across diverse technologies"
+          },
+          {
+            "value": "200+",
+            "label": "successful software deliveries worldwide"
+          },
+          {
+            "value": "10+",
+            "label": "industry leaders trust our IT solutions, including Microsoft, AWS, and Google Cloud"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Empowering Your Dedicated Development Team for Success",
+        "rows": [
+          {
+            "text": "We build skilled teams with the right expertise, infrastructure, and processes to boost productivity and ensure seamless communication, fully aligned with your project goals."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/drone-based-solution-13-1.webp",
+            "alt": "Empowering Your Dedicated Development Team for Success",
+            "role": "diagram"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Unlock the full potential of your project. Need additional resources?",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "editorial",
+        "title": "Seamless Collaboration Across Distributed Teams",
+        "rows": [
+          {
+            "text": "We've perfected collaboration and project management in distributed teams, mastering industry best practices to overcome geographic, language, and cultural barriers. Our expertise ensures smooth integration into global, multi-vendor environments for efficient teamwork."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/drone-based-solution-19-1.webp",
+            "alt": "Seamless Collaboration Across Distributed Teams",
+            "role": "diagram"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "MIS PLATFORM FOR NONPROFITS",
+        "rows": [
+          {
+            "text": "We build Management Information Systems that help nonprofits manage data, programs, and reporting with clarity and control. Here’s a snapshot of how our MIS solutions support nonprofit operations."
+          }
+        ],
+        "items": [
+          {
+            "title": "Data Management",
+            "rows": [
+              {
+                "text": "We design centralized systems to capture, organize, and manage program, beneficiary, and operational data accurately."
+              }
+            ]
+          },
+          {
+            "title": "User & Access Control",
+            "rows": [
+              {
+                "text": "We implement role-based access to ensure the right information is available to the right stakeholders securely."
+              }
+            ]
+          },
+          {
+            "title": "Reporting & Insights",
+            "rows": [
+              {
+                "text": "We enable structured reporting and dashboards that support monitoring, evaluation, and informed decision-making."
+              }
+            ]
+          },
+          {
+            "title": "System Support & Evolution",
+            "rows": [
+              {
+                "text": "We provide ongoing support to maintain system stability and adapt the MIS as programs, funding, and requirements evolve."
+              }
+            ]
+          },
+          {
+            "title": "Workflow Automation",
+            "rows": [
+              {
+                "text": "We streamline internal processes such as approvals, tracking, and updates to reduce manual effort and improve efficiency."
+              }
+            ]
+          }
+        ],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/mis-platforms-30-1.webp",
+            "alt": "",
+            "role": "photo"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Tailored Tech Solutions for Every Industry",
+        "rows": [
+          {
+            "text": "Proven expertise, industry knowledge, tailored results."
+          },
+          {
+            "text": "Across industries, we craft custom solutions designed to meet the specific needs of healthcare, telecom, finance, automotive, and retail. Our expertise ensures seamless integration and optimization of operations. From concept to execution, we deliver technology that empowers."
+          }
+        ],
+        "items": [
+          {
+            "title": "Programming languages",
+            "rows": [
+              {
+                "text": "Java",
+                "bullet": true
+              },
+              {
+                "text": ".NET",
+                "bullet": true
+              },
+              {
+                "text": "C++",
+                "bullet": true
+              },
+              {
+                "text": "Python",
+                "bullet": true
+              },
+              {
+                "text": "C#",
+                "bullet": true
+              },
+              {
+                "text": "PHP",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Platforms",
+            "rows": [
+              {
+                "text": "Office 365",
+                "bullet": true
+              },
+              {
+                "text": "SPA Commerce",
+                "bullet": true
+              },
+              {
+                "text": "SharePoint",
+                "bullet": true
+              },
+              {
+                "text": "Salesforce",
+                "bullet": true
+              },
+              {
+                "text": "Atlassian",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Technologies",
+            "rows": [
+              {
+                "text": "Clo",
+                "bullet": true
+              },
+              {
+                "text": "Machine Learning",
+                "bullet": true
+              },
+              {
+                "text": "Internet of Things",
+                "bullet": true
+              },
+              {
+                "text": "Augmented & Virtual Reality",
+                "bullet": true
+              },
+              {
+                "text": "Cybersecurity",
+                "bullet": true
+              },
+              {
+                "text": "Blockchain",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Domains",
+            "rows": [
+              {
+                "text": "Healthcare",
+                "bullet": true
+              },
+              {
+                "text": "Telecom",
+                "bullet": true
+              },
+              {
+                "text": "Finance",
+                "bullet": true
+              },
+              {
+                "text": "Automotive",
+                "bullet": true
+              },
+              {
+                "text": "Retail",
+                "bullet": true
+              }
+            ]
+          }
+        ],
+        "links": [],
+        "images": []
+      }
+    ],
+    "intro": ""
+  },
+  "/solutions/omnisight-marketing-analytics": {
+    "title": "Omnisight Marketing Analytics",
+    "pageTitle": "Marketing Analytics Software Bangladesh | Omnisight",
+    "description": "Explore software development process for startups. Simplify content management and elevate your digital presence with us.",
+    "hero": {
+      "src": "solutions/omnisight-marketing-analytics-hero.webp",
+      "alt": "",
+      "role": "photo"
+    },
+    "sections": [
+      {
+        "kind": "editorial",
+        "title": "Benefits of Omnisight",
+        "rows": [
+          {
+            "text": "Omnisight is a marketing analytics platform built for marketing teams in Bangladesh. It joins your paid ads, press coverage, social conversation and TV, radio and print airings with your own spend and outcomes, then explains what changed, in Bangla, Banglish or English."
+          }
+        ],
+        "items": [
+          {
+            "title": "Every channel in one place",
+            "rows": [
+              {
+                "text": "Meta, Google, TikTok, news portals, social media and TV land in one data model, so every number is finally comparable."
+              }
+            ]
+          },
+          {
+            "title": "Proof for the budget",
+            "rows": [
+              {
+                "text": "Map campaigns to real outcomes, such as accounts opened, and see cost per outcome and the return from each channel."
+              }
+            ]
+          },
+          {
+            "title": "Bangla is a first language",
+            "rows": [
+              {
+                "text": "Bangla e-papers are read with OCR, Banglish spellings of your brand are matched automatically, and the whole app runs in Bangla."
+              }
+            ]
+          },
+          {
+            "title": "Catch a crisis early",
+            "rows": [
+              {
+                "text": "Negative news and social spikes trigger alerts in the app or by email, SMS, Slack or Teams, checked about every five minutes."
+              }
+            ]
+          },
+          {
+            "title": "Know what changed, fast",
+            "rows": [
+              {
+                "text": "Unusual spikes and drops are flagged against the same weekday of the previous four weeks, with every number cited."
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Get Started Now",
+            "href": "https://www.kaz.com.bd/contact"
+          },
+          {
+            "label": "Media monitoring",
+            "href": "https://www.kaz.com.bd/blog/tv-ad-monitoring-bangladesh"
+          },
+          {
+            "label": "Media mix modelling",
+            "href": "https://www.kaz.com.bd/blog/ad-value-equivalent-pr"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "See your marketing clearly in 30 minutes. Connect Meta and Google and your dashboard fills in.",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "editorial",
+        "title": "How Omnisight Works",
+        "rows": [
+          {
+            "text": "Three steps turn scattered dashboards into one answer: connect every source, unify it into one model, and explain what changed."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/omnisight-marketing-analytics-7-1.webp",
+            "alt": "Omnisight combines marketing data, normalizes it and delivers reporting and insights.",
+            "role": "diagram"
+          }
+        ]
+      },
+      {
+        "kind": "metric",
+        "value": "64M",
+        "rows": [
+          {
+            "text": "Meta's ad tools reached 64 million people in Bangladesh in late 2025 (DataReportal, Digital 2026). Much of what they say about brands is in Bangla, and Omnisight listens to all of it."
+          }
+        ],
+        "images": []
+      },
+      {
+        "kind": "faq",
+        "title": "Frequently asked questions",
+        "items": [
+          {
+            "title": "What is Omnisight?",
+            "rows": [
+              {
+                "text": "Omnisight is a marketing analytics platform built for marketing teams in Bangladesh. It brings paid media, press coverage, social listening and offline TV, radio and print into one place with your own spend and outcomes, and explains what changed."
+              }
+            ]
+          },
+          {
+            "title": "Which channels can Omnisight track?",
+            "rows": [
+              {
+                "text": "Meta, Google Ads, GA4, LinkedIn, TikTok, DV360 and YouTube; 60+ Bangladeshi news portals and national dailies; X, YouTube, app-store reviews and your Meta pages; and TV, radio and print from telecast certificates and spot logs."
+              }
+            ]
+          },
+          {
+            "title": "Does it understand Bangla and Banglish?",
+            "rows": [
+              {
+                "text": "Yes. Sentiment, intent and brand matching are tuned for Bangla, Banglish and English, Bangla e-papers are read with OCR, and the whole app is available in Bangla."
+              }
+            ]
+          },
+          {
+            "title": "How does Omnisight measure TV and radio?",
+            "rows": [
+              {
+                "text": "Upload telecast certificates, spot logs or GRP exports as CSV, Excel or PDF. Omnisight maps them to one format, you review every row, and it shows airtime, cost per GRP and spots aired against your media plan."
+              }
+            ]
+          },
+          {
+            "title": "How much does Omnisight cost?",
+            "rows": [
+              {
+                "text": "Plans start at BDT 25,000 a month, excluding VAT, with a 14-day free trial. Agency and enterprise plans are available."
+              }
+            ]
+          },
+          {
+            "title": "How long does setup take?",
+            "rows": [
+              {
+                "text": "Connect Meta and Google and your dashboard starts filling within about 30 minutes, while older history loads in the background."
+              }
+            ]
+          },
+          {
+            "title": "Is our data secure?",
+            "rows": [
+              {
+                "text": "Every query is limited to your workspace with row-level security. Omnisight supports single sign-on (SAML or OIDC), keeps an audit log, and offers a single-tenant option in your own region."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "projects",
+        "title": "Related work",
+        "items": [
+          {
+            "title": "One view of a bank's TV, press and Facebook",
+            "rows": [
+              {
+                "text": ".See how a retail bank put ads, news coverage, social complaints and TV spots in one place, and tied them to accounts opened."
+              }
+            ],
+            "href": "/our-work/confidoo",
+            "category": "Banking",
+            "value": "",
+            "image": {
+              "src": "solutions/omnisight-marketing-analytics-13-work-0.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          },
+          {
+            "title": "A curated social discovery app",
+            "rows": [
+              {
+                "text": "Weekly client reports in Bangla, sent automatically"
+              }
+            ],
+            "href": "/our-work/joylist",
+            "category": "Agency",
+            "value": "",
+            "image": {
+              "src": "solutions/omnisight-marketing-analytics-13-work-1.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Advanced Technologies",
+        "rows": [
+          {
+            "text": "One data model, built for Bangla."
+          },
+          {
+            "text": "Omnisight normalises every source into one data model, in BDT and Dhaka time. It reads Bangla e-papers with OCR, scores sentiment, intent and emotion in Bangla and Banglish, and uses AI to map messy TV spot logs to standard fields. Anomaly detection, a weekly summary that cites its numbers, and an adstock media-mix model turn the data into decisions."
+          }
+        ],
+        "items": [],
+        "links": [
+          {
+            "label": ".NET Development",
+            "href": "https://www.kaz.com.bd/technologies/dot-net-development"
+          },
+          {
+            "label": "AWS Development",
+            "href": "https://www.kaz.com.bd/technologies/aws-development"
+          },
+          {
+            "label": "Java Development",
+            "href": "https://www.kaz.com.bd/technologies/java-development"
+          },
+          {
+            "label": "Azure Development",
+            "href": "https://www.kaz.com.bd/technologies/azure-development"
+          },
+          {
+            "label": "PHP Development",
+            "href": "https://www.kaz.com.bd/technologies/php-development"
+          },
+          {
+            "label": "iOS Development",
+            "href": "https://www.kaz.com.bd/technologies/ios-development"
+          }
+        ],
+        "images": []
+      },
+      {
+        "kind": "editorial",
+        "title": "From Scattered Dashboards to One Answer",
+        "rows": [
+          {
+            "text": "Get started in five steps, beginning with the ad accounts you already use. Each step builds on the one before, so a team can be live in the first week."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/omnisight-marketing-analytics-17-1.webp",
+            "alt": "Omnisight setup steps from channel connection to reporting.",
+            "role": "diagram"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "OMNISIGHT MODULES",
+        "rows": [
+          {
+            "text": "Seven modules share one data model. Start with paid media and outcomes, then add press, social and offline channels as you need them."
+          }
+        ],
+        "items": [
+          {
+            "title": "Ad Performance Aggregator",
+            "rows": [
+              {
+                "text": "Pulls Meta, Google Ads, GA4, LinkedIn, TikTok, DV360 and YouTube into one view, with hourly sync and up to 37 months of history."
+              }
+            ]
+          },
+          {
+            "title": "Offline & Manual Channels",
+            "rows": [
+              {
+                "text": "Upload telecast certificates, spot logs and GRP exports; AI maps them to one format, with a review step before anything is saved."
+              }
+            ]
+          },
+          {
+            "title": "Media & PR Monitoring",
+            "rows": [
+              {
+                "text": "Tracks 60+ news portals and national dailies, including Bangla e-papers via OCR, with sentiment, share of voice and ad-value equivalent."
+              }
+            ]
+          },
+          {
+            "title": "Outcomes & Spend Connector",
+            "rows": [
+              {
+                "text": "Push spend and business outcomes by API or CSV, map campaign codes, and see cost per outcome and ROI."
+              }
+            ]
+          },
+          {
+            "title": "Social Listening",
+            "rows": [
+              {
+                "text": "Listens across X, YouTube, app-store reviews and your Meta pages, with sentiment, emotion and intent tuned for Bangla and Banglish."
+              }
+            ]
+          },
+          {
+            "title": "Dashboards & Reporting",
+            "rows": [
+              {
+                "text": "Executive, campaign and creative views, custom dashboards, scheduled PDF and PowerPoint reports, and export to your warehouse."
+              }
+            ]
+          }
+        ],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/omnisight-marketing-analytics-19-1.webp",
+            "alt": "Omnisight dashboards and alerts",
+            "role": "screenshot"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Running TV, press and social at once? Put every channel in one view.",
+        "link": {
+          "label": "Book a demo",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "editorial",
+        "title": "Every Channel, One Model",
+        "rows": [
+          {
+            "text": "Ads, news, social and TV, side by side."
+          },
+          {
+            "text": "Omnisight is built for teams that buy media across many channels: banks, telecoms, FMCG brands, fintechs and the agencies that serve them. Every source below feeds the same data model, so a TV spot and a Facebook ad can be compared on the same screen."
+          }
+        ],
+        "items": [
+          {
+            "title": "Ad platforms",
+            "rows": [
+              {
+                "text": "Meta Ads",
+                "bullet": true
+              },
+              {
+                "text": "Google Ads",
+                "bullet": true
+              },
+              {
+                "text": "GA4",
+                "bullet": true
+              },
+              {
+                "text": "LinkedIn Ads",
+                "bullet": true
+              },
+              {
+                "text": "TikTok Ads",
+                "bullet": true
+              },
+              {
+                "text": "DV360",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Earned and social",
+            "rows": [
+              {
+                "text": "60+ news portals",
+                "bullet": true
+              },
+              {
+                "text": "Bangla e-papers (OCR)",
+                "bullet": true
+              },
+              {
+                "text": "X and YouTube",
+                "bullet": true
+              },
+              {
+                "text": "App-store reviews",
+                "bullet": true
+              },
+              {
+                "text": "Meta pages",
+                "bullet": true
+              },
+              {
+                "text": "Customer feedback",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Offline",
+            "rows": [
+              {
+                "text": "TV telecast certificates",
+                "bullet": true
+              },
+              {
+                "text": "Spot logs",
+                "bullet": true
+              },
+              {
+                "text": "GRP exports",
+                "bullet": true
+              },
+              {
+                "text": "Radio and print",
+                "bullet": true
+              },
+              {
+                "text": "Third-party inventory",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Outputs",
+            "rows": [
+              {
+                "text": "Custom dashboards",
+                "bullet": true
+              },
+              {
+                "text": "PDF and PowerPoint reports",
+                "bullet": true
+              },
+              {
+                "text": "SMS, email, Slack, Teams alerts",
+                "bullet": true
+              },
+              {
+                "text": "Warehouse push and API",
+                "bullet": true
+              },
+              {
+                "text": "Ask the data (SQL)",
+                "bullet": true
+              },
+              {
+                "text": "Media-mix model",
+                "bullet": true
+              }
+            ]
+          }
+        ],
+        "links": [],
+        "images": []
+      },
+      {
+        "kind": "action",
+        "title": "Ready to prove what your budget did? Plans from BDT 25,000 a month.",
+        "link": {
+          "label": "See plans",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "editorial",
+        "title": "Always-On Marketing Monitoring",
+        "rows": [
+          {
+            "text": "Omnisight keeps watching after your team logs off. News and social are checked every few minutes, ad accounts refresh hourly, and reports arrive on schedule, so problems surface before the Monday meeting, not during it."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/omnisight-marketing-analytics-28-1.webp",
+            "alt": "Timeline for always-on marketing monitoring.",
+            "role": "diagram"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Why Omnisight Is Built by Kaz Software",
+        "rows": [
+          {
+            "text": "20+ years in custom software development and engineering",
+            "emphasis": [
+              "20+ years"
+            ]
+          },
+          {
+            "text": "250+ software products launched for clients",
+            "emphasis": [
+              "250+ software products"
+            ]
+          },
+          {
+            "text": "200+ companies served, from Fortune 500 to startups",
+            "emphasis": [
+              "200+ companies",
+              "Fortune 500"
+            ]
+          },
+          {
+            "text": "Clients in 35 countries across Asia, Europe and North America",
+            "emphasis": [
+              "35 countries"
+            ]
+          },
+          {
+            "text": "OpenAI Select Partner, with AWS and Microsoft platform partnerships",
+            "emphasis": [
+              "OpenAI Select Partner"
+            ]
+          },
+          {
+            "text": "A Dhaka team that builds for Bangla-speaking users",
+            "emphasis": [
+              "Bangla-speaking users"
+            ]
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": []
+      }
+    ],
+    "intro": ""
+  },
+  "/solutions/omnisight-marketing-analytics/custom-cms": {
+    "title": "Custom CMS",
+    "pageTitle": "Custom CMS | Product | Kaz Software",
+    "description": "Custom content management systems: Bespoke CMS development, role-based access, API integration & ongoing support. Enterprise solutions by Kaz Software.",
+    "hero": {
+      "src": "solutions/custom-cms-hero.webp",
+      "alt": "",
+      "role": "photo"
+    },
+    "sections": [
+      {
+        "kind": "editorial",
+        "title": "Benefits of Custom CMS",
+        "rows": [
+          {
+            "text": "We build custom content management systems tailored to specific business requirements. By focusing on custom development, solutions are designed to improve efficiency and simplify content workflows. Explore how a custom CMS can support greater control and flexibility."
+          }
+        ],
+        "items": [
+          {
+            "title": "Tailored functionality",
+            "rows": [
+              {
+                "text": "We develop Custom CMS solutions with features specifically designed to meet your business’s needs, ensuring optimal performance and usability."
+              }
+            ]
+          },
+          {
+            "title": "Seamless integration",
+            "rows": [
+              {
+                "text": "We ensure that your Custom CMS can integrate with existing systems, providing a cohesive digital experience and data management."
+              }
+            ]
+          },
+          {
+            "title": "Enhanced security",
+            "rows": [
+              {
+                "text": "We provide a range of customizable templates, enabling organizations to maintain a consistent brand identity across all digital content."
+              }
+            ]
+          },
+          {
+            "title": "Personalized user experience",
+            "rows": [
+              {
+                "text": "Our tailored approach allows for the creation of unique user experiences, enhancing customer engagement and satisfaction."
+              }
+            ]
+          },
+          {
+            "title": "Flexible scalability",
+            "rows": [
+              {
+                "text": "Our Custom CMS solutions are designed to grow with your organization, accommodating increasing content demands and user requirements seamlessly."
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "WordPress",
+            "href": "https://www.kaz.com.bd/solutions/omnisight-marketing-analytics/wordpress"
+          },
+          {
+            "label": "Omnisight Marketing Analytics",
+            "href": "https://www.kaz.com.bd/solutions/omnisight-marketing-analytics"
+          }
+        ]
+      },
+      {
+        "kind": "metric",
+        "value": "200K+",
+        "rows": [
+          {
+            "text": "With over 200,000 businesses using custom CMS platforms for high-control digital"
+          },
+          {
+            "text": "ecosystems, enterprises like Tesla leverage bespoke architectures to support deeply"
+          },
+          {
+            "text": "integrated, multi-system workflows."
+          }
+        ],
+        "images": [
+          {
+            "src": "solutions/custom-cms-5-1.webp",
+            "alt": "Tesla",
+            "role": "logo"
+          }
+        ]
+      },
+      {
+        "kind": "faq",
+        "title": "Frequently asked questions",
+        "items": [
+          {
+            "title": "How long does it take to build a custom CMS?",
+            "rows": [
+              {
+                "text": "Custom CMS platforms typically take 8–16 weeks depending on workflow design, user roles, and integrations."
+              }
+            ]
+          },
+          {
+            "title": "Why should I choose a custom CMS instead of a ready-made one?",
+            "rows": [
+              {
+                "text": "A custom CMS gives you full control, stronger security, and tailor-made workflows optimized for your business processes."
+              }
+            ]
+          },
+          {
+            "title": "Can you migrate my existing website to a custom CMS?",
+            "rows": [
+              {
+                "text": "Yes. We handle smooth migrations from WordPress, Drupal, legacy systems, and proprietary platforms with minimal downtime."
+              }
+            ]
+          },
+          {
+            "title": "What is the cost range for custom CMS development?",
+            "rows": [
+              {
+                "text": "Custom CMS solutions range from $20,000 to $120,000 depending on features, user roles, and integrations."
+              }
+            ]
+          },
+          {
+            "title": "Do you provide long-term support for custom CMS systems?",
+            "rows": [
+              {
+                "text": "Yes. We offer updates, security enhancements, new modules, data optimization, and ongoing maintenance."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "projects",
+        "title": "Related work",
+        "items": [
+          {
+            "title": "A paperless MIS for NGOs",
+            "rows": [
+              {
+                "text": "Find out how Kaz transformed Good Neighbors Bangladesh’s operations with a digital MIS for activity tracking, budgeting, and monitoring."
+              }
+            ],
+            "href": "/our-work/good-neighbours",
+            "category": "NGO MIS",
+            "value": "",
+            "image": {
+              "src": "solutions/mis-platforms-18-work-0.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          },
+          {
+            "title": "A live concert engagement app",
+            "rows": [
+              {
+                "text": "See how Kaz developed Octava’s EnCue platform, giving orchestras tools to deliver real-time insights and analytics to their audiences."
+              }
+            ],
+            "href": "/our-work/encue",
+            "category": "Culture Tech",
+            "value": "",
+            "image": {
+              "src": "solutions/mis-platforms-18-work-1.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Unlock the full potential of your project. Need additional resources?",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "editorial",
+        "title": "Unmatched Experience in IT Solutions and Innovation",
+        "rows": [
+          {
+            "text": "20+ years in custom software development and engineering"
+          },
+          {
+            "text": "Dedicated Centers of Excellence in FinTech, Healthcare, Retail, and Manufacturing"
+          },
+          {
+            "text": "Continuous innovation through company-wide R&D initiatives"
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [],
+        "highlights": [
+          {
+            "value": "100+",
+            "label": "experienced developers across diverse technologies"
+          },
+          {
+            "value": "200+",
+            "label": "successful software deliveries worldwide"
+          },
+          {
+            "value": "10+",
+            "label": "industry leaders trust our IT solutions, including Microsoft, AWS, and Google Cloud"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Empowering Your Dedicated Development Team for Success",
+        "rows": [
+          {
+            "text": "We build skilled teams with the right expertise, infrastructure, and processes to boost productivity and ensure seamless communication, fully aligned with your project goals."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/drone-based-solution-13-1.webp",
+            "alt": "Empowering Your Dedicated Development Team for Success",
+            "role": "diagram"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Seamless Collaboration Across Distributed Teams",
+        "rows": [
+          {
+            "text": "We've perfected collaboration and project management in distributed teams, mastering industry best practices to overcome geographic, language, and cultural barriers. Our expertise ensures smooth integration into global, multi-vendor environments for efficient teamwork."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/drone-based-solution-19-1.webp",
+            "alt": "Seamless Collaboration Across Distributed Teams",
+            "role": "diagram"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "CUSTOM CMS DEVELOPMENT SERVICES",
+        "rows": [
+          {
+            "text": "We build custom content management systems tailored to your workflows, content types, and operational needs. Here’s a snapshot of how our custom CMS solutions support teams and organizations."
+          }
+        ],
+        "items": [
+          {
+            "title": "Content Architecture",
+            "rows": [
+              {
+                "text": "We design structured content models that reflect how your teams create, manage, and publish information."
+              }
+            ]
+          },
+          {
+            "title": "System Integration",
+            "rows": [
+              {
+                "text": "We integrate the CMS with existing tools, platforms, and APIs to support seamless workflows."
+              }
+            ]
+          },
+          {
+            "title": "Custom CMS Development",
+            "rows": [
+              {
+                "text": "We build CMS platforms from the ground up to match your exact requirements, without unnecessary constraints."
+              }
+            ]
+          },
+          {
+            "title": "Ongoing CMS Support",
+            "rows": [
+              {
+                "text": "We provide continuous support to keep custom CMS platforms stable, secure, and adaptable over time."
+              }
+            ]
+          },
+          {
+            "title": "User & Permission Control",
+            "rows": [
+              {
+                "text": "We implement role-based access to ensure secure and controlled content management across users."
+              }
+            ]
+          }
+        ],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/custom-cms-21-1.webp",
+            "alt": "",
+            "role": "photo"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Tailored Tech Solutions for Every Industry",
+        "rows": [
+          {
+            "text": "Proven expertise, industry knowledge, tailored results."
+          },
+          {
+            "text": "Across industries, we craft custom solutions designed to meet the specific needs of healthcare, telecom, finance, automotive, and retail. Our expertise ensures seamless integration and optimization of operations. From concept to execution, we deliver technology that empowers."
+          }
+        ],
+        "items": [
+          {
+            "title": "Programming languages",
+            "rows": [
+              {
+                "text": "Java",
+                "bullet": true
+              },
+              {
+                "text": ".NET",
+                "bullet": true
+              },
+              {
+                "text": "C++",
+                "bullet": true
+              },
+              {
+                "text": "Python",
+                "bullet": true
+              },
+              {
+                "text": "C#",
+                "bullet": true
+              },
+              {
+                "text": "PHP",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Platforms",
+            "rows": [
+              {
+                "text": "Office 365",
+                "bullet": true
+              },
+              {
+                "text": "SPA Commerce",
+                "bullet": true
+              },
+              {
+                "text": "SharePoint",
+                "bullet": true
+              },
+              {
+                "text": "Salesforce",
+                "bullet": true
+              },
+              {
+                "text": "Atlassian",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Technologies",
+            "rows": [
+              {
+                "text": "Clo",
+                "bullet": true
+              },
+              {
+                "text": "Machine Learning",
+                "bullet": true
+              },
+              {
+                "text": "Internet of Things",
+                "bullet": true
+              },
+              {
+                "text": "Augmented & Virtual Reality",
+                "bullet": true
+              },
+              {
+                "text": "Cybersecurity",
+                "bullet": true
+              },
+              {
+                "text": "Blockchain",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Domains",
+            "rows": [
+              {
+                "text": "Healthcare",
+                "bullet": true
+              },
+              {
+                "text": "Telecom",
+                "bullet": true
+              },
+              {
+                "text": "Finance",
+                "bullet": true
+              },
+              {
+                "text": "Automotive",
+                "bullet": true
+              },
+              {
+                "text": "Retail",
+                "bullet": true
+              }
+            ]
+          }
+        ],
+        "links": [],
+        "images": []
+      }
+    ],
+    "intro": ""
+  },
+  "/solutions/omnisight-marketing-analytics/wordpress": {
+    "title": "WordPress",
+    "pageTitle": "WordPress | CMS | Product | Kaz Software",
+    "description": "Expert WordPress development services from Kaz Software: custom themes, plugins, SEO-friendly designs, performance optimization, and ongoing support for scalable, user-friendly business websites.",
+    "hero": {
+      "src": "solutions/wordpress-hero.webp",
+      "alt": "",
+      "role": "photo"
+    },
+    "sections": [
+      {
+        "kind": "editorial",
+        "title": "Benefits of WordPress",
+        "rows": [
+          {
+            "text": "We use WordPress to build flexible websites that support a wide range of business needs. With deep familiarity across the platform, solutions are tailored to improve usability, content management, and engagement. Explore how WordPress can support a scalable and adaptable online presence."
+          }
+        ],
+        "items": [
+          {
+            "title": "Ease of use",
+            "rows": [
+              {
+                "text": "WordPress features a user-friendly interface that allows anyone, regardless of technical skill, to manage content effortlessly and effectively."
+              }
+            ]
+          },
+          {
+            "title": "Responsive themes",
+            "rows": [
+              {
+                "text": "Our designs ensure that your WordPress website looks great on any device, enhancing the user experience across all platforms."
+              }
+            ]
+          },
+          {
+            "title": "Extensive plugin ecosystem",
+            "rows": [
+              {
+                "text": "Our WordPress solutions leverage a vast library of plugins, enabling easy customization and enhanced functionality to meet specific needs."
+              }
+            ]
+          },
+          {
+            "title": "Strong community support",
+            "rows": [
+              {
+                "text": "The large WordPress community offers abundant resources, tutorials, and forums, providing invaluable support for ongoing development and troubleshooting."
+              }
+            ]
+          },
+          {
+            "title": "SEO-friendly design",
+            "rows": [
+              {
+                "text": "With built-in SEO features, we help optimize your WordPress site for search engines, increasing visibility and driving more traffic."
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "label": "Custom CMS",
+            "href": "https://www.kaz.com.bd/solutions/omnisight-marketing-analytics/custom-cms"
+          },
+          {
+            "label": "Omnisight Marketing Analytics",
+            "href": "https://www.kaz.com.bd/solutions/omnisight-marketing-analytics"
+          }
+        ]
+      },
+      {
+        "kind": "metric",
+        "value": "43%",
+        "rows": [
+          {
+            "text": "Powering 43% of the world’s websites, WordPress helps global brands like Sony Music deliver content-rich digital experiences with speed and reliability."
+          }
+        ],
+        "images": [
+          {
+            "src": "solutions/wordpress-5-1.webp",
+            "alt": "Sony Music",
+            "role": "logo"
+          }
+        ]
+      },
+      {
+        "kind": "faq",
+        "title": "Frequently asked questions",
+        "items": [
+          {
+            "title": "How long does it take to build a WordPress website?",
+            "rows": [
+              {
+                "text": "Most WordPress websites take 4–8 weeks depending on theme design, plugins, and content requirements."
+              }
+            ]
+          },
+          {
+            "title": "Why should I choose WordPress for my business site?",
+            "rows": [
+              {
+                "text": "WordPress is flexible, SEO-friendly, and powers 43% of the internet — ideal for fast, scalable website development."
+              }
+            ]
+          },
+          {
+            "title": "Can WordPress integrate with payment, CRM, or marketing tools?",
+            "rows": [
+              {
+                "text": "Yes. WordPress integrates with WooCommerce, CRMs, payment systems, analytics tools, and third-party APIs."
+              }
+            ]
+          },
+          {
+            "title": "What is the cost range for WordPress development?",
+            "rows": [
+              {
+                "text": "Most WordPress projects cost between $3,000 and $25,000 depending on design customization and features."
+              }
+            ]
+          },
+          {
+            "title": "Do you provide ongoing WordPress support?",
+            "rows": [
+              {
+                "text": "Absolutely. We handle updates, security patches, plugin compatibility, backups, and performance improvements."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "projects",
+        "title": "Client spotlight: selected work",
+        "items": [
+          {
+            "title": "Omnichannel furniture platform",
+            "rows": [
+              {
+                "text": "A web + mobile ecosystem with 360° views, room planner, order automation, and real-time delivery tracking — cutting manual processes by 40%."
+              }
+            ],
+            "href": "/portfolio/hatil",
+            "category": "monthly active digital shoppers",
+            "value": "100,000+",
+            "image": {
+              "src": "solutions/wordpress-9-work-0.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          },
+          {
+            "title": "Corporate eCommerce stack",
+            "rows": [
+              {
+                "text": "A CMS-driven corporate and D2C platform enabling campaigns,"
+              },
+              {
+                "text": "secure dealer access, online sales, and enterprise-grade content governance."
+              }
+            ],
+            "href": "/our-work/berger-paints-corporate-website",
+            "category": "annual digital impressions",
+            "value": "1.2M+",
+            "image": {
+              "src": "solutions/wordpress-9-work-1.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "projects",
+        "title": "Related work",
+        "items": [
+          {
+            "title": "A large-scale training MIS",
+            "rows": [
+              {
+                "text": "See how Kaz developed Swisscontact’s B-SkillFUL MIS, managing 40,000 trainees, training providers, and donor reporting."
+              }
+            ],
+            "href": "/our-work/swiss-contact",
+            "category": "Training",
+            "value": "",
+            "image": {
+              "src": "solutions/furniture-ecommerce-software-11-work-0.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          },
+          {
+            "title": "A first VR shooting game",
+            "rows": [
+              {
+                "text": "Read about Kaz’s first VR project — building a Unity-based shooter for HTC VIVE, with new lessons in immersive UX."
+              }
+            ],
+            "href": "/portfolio/htc-vive",
+            "category": "VR",
+            "value": "",
+            "image": {
+              "src": "solutions/furniture-ecommerce-software-11-work-1.webp",
+              "alt": "",
+              "role": "photo"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Advanced Technologies",
+        "rows": [
+          {
+            "text": "Cutting-Edge Tech, Timeless Quality"
+          },
+          {
+            "text": "Dive into the future with Kaz Software’s top-notch technology stack. We stay ahead of the curve, embracing the latest advancements to ensure your project is built on a foundation of innovation and reliability. From AI and machine learning to cloud computing and beyond, we harness the power of technology to drive your business forward. Join us on this tech-savvy journey!"
+          }
+        ],
+        "items": [],
+        "links": [
+          {
+            "label": ".NET Development",
+            "href": "https://www.kaz.com.bd/technologies/dot-net-development"
+          },
+          {
+            "label": "AWS Development",
+            "href": "https://www.kaz.com.bd/technologies/aws-development"
+          },
+          {
+            "label": "Java Development",
+            "href": "https://www.kaz.com.bd/technologies/java-development"
+          },
+          {
+            "label": "Azure Development",
+            "href": "https://www.kaz.com.bd/technologies/azure-development"
+          },
+          {
+            "label": "PHP Development",
+            "href": "https://www.kaz.com.bd/technologies/php-development"
+          },
+          {
+            "label": "iOS Development",
+            "href": "https://www.kaz.com.bd/technologies/ios-development"
+          },
+          {
+            "label": "Node.js Development",
+            "href": "https://www.kaz.com.bd/technologies/node-js-development"
+          },
+          {
+            "label": "Android Development",
+            "href": "https://www.kaz.com.bd/technologies/android-development"
+          },
+          {
+            "label": "Flutter Development",
+            "href": "https://www.kaz.com.bd/technologies/flutter-development"
+          },
+          {
+            "label": "AI Development",
+            "href": "https://www.kaz.com.bd/technologies/ai-development"
+          },
+          {
+            "label": "Frontend Development",
+            "href": "https://www.kaz.com.bd/technologies/frontend-development"
+          },
+          {
+            "label": "VR Development",
+            "href": "https://www.kaz.com.bd/technologies/vr-development"
+          },
+          {
+            "label": "SQL Server Development",
+            "href": "https://www.kaz.com.bd/technologies/sql-server-development"
+          },
+          {
+            "label": "eCommerce",
+            "href": "https://www.kaz.com.bd/technologies/ecommerce"
+          },
+          {
+            "label": "MySQL Development",
+            "href": "https://www.kaz.com.bd/technologies/my-sql-development"
+          },
+          {
+            "label": "Python",
+            "href": "https://www.kaz.com.bd/technologies/python"
+          }
+        ],
+        "images": [
+          {
+            "src": "solutions/wordpress-13-1.webp",
+            "alt": "",
+            "role": "photo"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Unmatched Experience in IT Solutions and Innovation",
+        "rows": [
+          {
+            "text": "20+ years in custom software development and engineering"
+          },
+          {
+            "text": "Dedicated Centers of Excellence in FinTech, Healthcare, Retail, and Manufacturing"
+          },
+          {
+            "text": "Continuous innovation through company-wide R&D initiatives"
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [],
+        "highlights": [
+          {
+            "value": "100+",
+            "label": "experienced developers across diverse technologies"
+          },
+          {
+            "value": "200+",
+            "label": "successful software deliveries worldwide"
+          },
+          {
+            "value": "10+",
+            "label": "industry leaders trust our IT solutions, including Microsoft, AWS, and Google Cloud"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Empowering Your Dedicated Development Team for Success",
+        "rows": [
+          {
+            "text": "We build skilled teams with the right expertise, infrastructure, and processes to boost productivity and ensure seamless communication, fully aligned with your project goals."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/drone-based-solution-13-1.webp",
+            "alt": "Empowering Your Dedicated Development Team for Success",
+            "role": "diagram"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Unlock the full potential of your project. Need additional resources?",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "editorial",
+        "title": "Seamless Collaboration Across Distributed Teams",
+        "rows": [
+          {
+            "text": "We've perfected collaboration and project management in distributed teams, mastering industry best practices to overcome geographic, language, and cultural barriers. Our expertise ensures smooth integration into global, multi-vendor environments for efficient teamwork."
+          }
+        ],
+        "items": [],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/drone-based-solution-19-1.webp",
+            "alt": "Seamless Collaboration Across Distributed Teams",
+            "role": "diagram"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "WORDPRESS DEVELOPMENT SERVICES",
+        "rows": [
+          {
+            "text": "At Kaz Software, we cover every aspect of web application development with precision and creativity. Here's a snapshot of what our comprehensive services include."
+          }
+        ],
+        "items": [
+          {
+            "title": "WordPress Setup",
+            "rows": [
+              {
+                "text": "We configure WordPress environments tailored to your site structure, content, and business goals."
+              }
+            ]
+          },
+          {
+            "title": "Performance & Security",
+            "rows": [
+              {
+                "text": "We improve WordPress performance and security through optimization, updates, and best practices."
+              }
+            ]
+          },
+          {
+            "title": "Theme & Plugin Development",
+            "rows": [
+              {
+                "text": "We develop custom themes and plugins to deliver functionality beyond standard templates."
+              }
+            ]
+          },
+          {
+            "title": "Ongoing WordPress Support",
+            "rows": [
+              {
+                "text": "We provide continuous support to keep WordPress sites stable, updated, and reliable."
+              }
+            ]
+          },
+          {
+            "title": "Content & Editor Experience",
+            "rows": [
+              {
+                "text": "We optimize the editing experience to make content creation simple, structured, and efficient."
+              }
+            ]
+          }
+        ],
+        "links": [],
+        "images": [
+          {
+            "src": "solutions/wordpress-23-1.webp",
+            "alt": "",
+            "role": "photo"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Tailored Tech Solutions for Every Industry",
+        "rows": [
+          {
+            "text": "Proven expertise, industry knowledge, tailored results."
+          },
+          {
+            "text": "Across industries, we craft custom solutions designed to meet the specific needs of healthcare, telecom, finance, automotive, and retail. Our expertise ensures seamless integration and optimization of operations. From concept to execution, we deliver technology that empowers."
+          }
+        ],
+        "items": [
+          {
+            "title": "Programming languages",
+            "rows": [
+              {
+                "text": "Java",
+                "bullet": true
+              },
+              {
+                "text": ".NET",
+                "bullet": true
+              },
+              {
+                "text": "C++",
+                "bullet": true
+              },
+              {
+                "text": "Python",
+                "bullet": true
+              },
+              {
+                "text": "C#",
+                "bullet": true
+              },
+              {
+                "text": "PHP",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Platforms",
+            "rows": [
+              {
+                "text": "Office 365",
+                "bullet": true
+              },
+              {
+                "text": "SPA Commerce",
+                "bullet": true
+              },
+              {
+                "text": "SharePoint",
+                "bullet": true
+              },
+              {
+                "text": "Salesforce",
+                "bullet": true
+              },
+              {
+                "text": "Atlassian",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Technologies",
+            "rows": [
+              {
+                "text": "Clo",
+                "bullet": true
+              },
+              {
+                "text": "Machine Learning",
+                "bullet": true
+              },
+              {
+                "text": "Internet of Things",
+                "bullet": true
+              },
+              {
+                "text": "Augmented & Virtual Reality",
+                "bullet": true
+              },
+              {
+                "text": "Cybersecurity",
+                "bullet": true
+              },
+              {
+                "text": "Blockchain",
+                "bullet": true
+              }
+            ]
+          },
+          {
+            "title": "Domains",
+            "rows": [
+              {
+                "text": "Healthcare",
+                "bullet": true
+              },
+              {
+                "text": "Telecom",
+                "bullet": true
+              },
+              {
+                "text": "Finance",
+                "bullet": true
+              },
+              {
+                "text": "Automotive",
+                "bullet": true
+              },
+              {
+                "text": "Retail",
+                "bullet": true
+              }
+            ]
+          }
+        ],
+        "links": [],
+        "images": []
+      }
+    ],
+    "intro": ""
+  }
+}

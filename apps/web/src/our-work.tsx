@@ -3,6 +3,8 @@ import { SiteLayout } from './SiteLayout';
 import { mountPage } from './mount-page';
 import source from './work-content.json';
 import './our-work.css';
+import { localIndustryHref } from './industry-routes';
+import { localSolutionHref } from './solution-routes';
 
 type WorkImage = { src: string; alt: string };
 type Link = { href: string; label: string };
@@ -35,7 +37,7 @@ function href(path: string) {
   if (local === '/contact' || local === '/our-work' || local === '/portfolio' || Object.hasOwn(projects, local)) {
     return siteRoot + local.slice(1) + '/';
   }
-  return path;
+  return localIndustryHref(path, siteRoot) ?? localSolutionHref(path, siteRoot) ?? path;
 }
 
 function WorkPhoto({ image, priority = false }: { image: WorkImage; priority?: boolean }) {
@@ -118,7 +120,7 @@ function WorkListing({ onlyPortfolio }: { onlyPortfolio: boolean }) {
             <h2 id="work-intro">{landing.introTitle}</h2>
             <p>{landing.intro}</p>
             <ul className="portfolio-industries" aria-label="Industries">
-              {landing.industries.map((industry) => <li key={industry.href}><a href={industry.href}>{industry.label}</a></li>)}
+              {landing.industries.map((industry) => <li key={industry.href}><a href={href(industry.href)}>{industry.label}</a></li>)}
             </ul>
             <a className="inline-link" href="#case-studies">Browse case studies <span aria-hidden="true">↓</span></a>
           </section>

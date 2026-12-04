@@ -215,7 +215,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, #0001 10%, #000c 48%, #000 100%);
+  background: var(--photo-overlay);
 }
 .related-work .portfolio-card-copy { position: relative; padding-top: 0; }
 .related-work .portfolio-card-copy .kicker { color: var(--orange-light); }

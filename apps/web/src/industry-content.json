@@ -1,0 +1,4186 @@
+{
+  "/industries": {
+    "title": "Industries",
+    "pageTitle": "Industries Solutions | Kaz Software",
+    "description": "Industry-focused software solutions across telecom, healthcare, fintech, eCommerce, manufacturing, edtech, and more built to drive efficiency, scalability, and innovation.",
+    "hero": {
+      "src": "industries/industries-hero.webp",
+      "alt": ""
+    },
+    "sections": [
+      {
+        "kind": "directory",
+        "title": "Telecom",
+        "href": "https://www.kaz.com.bd/industries/telecom",
+        "copy": "Delivering telecom solutions that improve connectivity,",
+        "items": [
+          "enhance customer experience, and drive operational efficiency.",
+          "Data Analytics and Insights",
+          "Network Management Systems",
+          "Customer Experience Platforms",
+          "Fraud Detection Systems",
+          "Telecom Billing Solutions"
+        ],
+        "image": {
+          "src": "industries/industries-telecom.webp",
+          "alt": ""
+        }
+      },
+      {
+        "kind": "directory",
+        "title": "Tax & Trade",
+        "href": "https://www.kaz.com.bd/industries/tax-trade",
+        "copy": "Helping tax and trade professionals streamline compliance, maximize efficiency, and navigate the complexities of the global market with innovative digital solutions.",
+        "items": [
+          "Tax Compliance Software",
+          "Automated Reporting Tools",
+          "Trade Management Systems"
+        ],
+        "image": {
+          "src": "industries/industries-tax-trade.webp",
+          "alt": ""
+        }
+      },
+      {
+        "kind": "action",
+        "title": "Discover how we can drive innovation and efficiency in your business",
+        "link": {
+          "label": "Learn More",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "directory",
+        "title": "Manufacturing",
+        "href": "https://www.kaz.com.bd/industries/manufacturing",
+        "copy": "Empowering manufacturers to optimize production, enhance supply chain efficiency, and ensure quality with cutting-edge technologies and custom solutions.",
+        "items": [
+          "ERP systems",
+          "Production management software",
+          "Supply chain optimization",
+          "Quality Management Systems",
+          "Predictive Maintenance Tools",
+          "Manufacturing Execution Systems (MES)"
+        ],
+        "image": {
+          "src": "industries/industries-manufacturing.webp",
+          "alt": ""
+        }
+      },
+      {
+        "kind": "directory",
+        "title": "eCommerce",
+        "href": "https://www.kaz.com.bd/industries/e-commerce",
+        "copy": "Helping online businesses thrive with scalable, secure, and user-friendly solutions that enhance the shopping experience and drive sales.",
+        "items": [
+          "Custom eCommerce platforms",
+          "Mobile commerce solutions",
+          "Customer experience optimization"
+        ],
+        "image": {
+          "src": "industries/industries-ecommerce.webp",
+          "alt": ""
+        }
+      },
+      {
+        "kind": "action",
+        "title": "Ready to launch your idea? Let’s build your MVP and attract investors.",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "directory",
+        "title": "Digital Healthcare",
+        "href": "https://www.kaz.com.bd/industries/healthcare",
+        "copy": "Revolutionizing healthcare with interconnected systems that improve patient care, streamline operations, and support clinical decisions.",
+        "items": [
+          "Hospital management software",
+          "Patient engagement platforms",
+          "Health Information Management Solutions",
+          "Healthcare Analytics and Reporting Tools",
+          "Telemedicine solutions"
+        ],
+        "image": {
+          "src": "industries/industries-healthcare.webp",
+          "alt": ""
+        }
+      },
+      {
+        "kind": "directory",
+        "title": "NGO",
+        "href": "https://www.kaz.com.bd/industries/ngo",
+        "copy": "Supporting non-profits with tailored solutions that enhance fundraising, streamline operations, and increase impact.",
+        "items": [
+          "Fundraising management",
+          "Volunteer coordination tools",
+          "Impact measurement systems"
+        ],
+        "image": {
+          "src": "industries/industries-ngo.webp",
+          "alt": ""
+        }
+      },
+      {
+        "kind": "directory",
+        "title": "Startups",
+        "href": "https://www.kaz.com.bd/industries/start-up",
+        "copy": "Navigating the startup journey can be challenging, but with our tailored solutions, we help you accelerate your growth. Our innovative tools and services streamline operations, support scalability, and foster innovation, ensuring your startup can adapt and thrive in a competitive landscape.",
+        "items": []
+      },
+      {
+        "kind": "directory",
+        "title": "Fintech",
+        "href": "https://www.kaz.com.bd/industries/fintech",
+        "copy": "Developing fintech solutions that automate financial processes, ensure compliance, and enhance customer experiences.",
+        "items": [
+          "Banking software",
+          "Mobile payment solutions",
+          "Blockchain and smart contracts"
+        ],
+        "image": {
+          "src": "industries/industries-fintech.webp",
+          "alt": ""
+        }
+      },
+      {
+        "kind": "directory",
+        "title": "Enterprise",
+        "href": "https://www.kaz.com.bd/industries/enterprise",
+        "copy": "Empowering enterprises with scalable solutions that streamline operations, enhance collaboration, and drive business growth.",
+        "items": [
+          "Enterprise resource planning (ERP)",
+          "Business intelligence tools",
+          "Collaboration platforms"
+        ],
+        "image": {
+          "src": "industries/industries-enterprise.webp",
+          "alt": ""
+        }
+      },
+      {
+        "kind": "directory",
+        "title": "Publishing",
+        "href": "https://www.kaz.com.bd/industries/publishing",
+        "copy": "Supporting publishers with advanced digital solutions that streamline content management, enhance distribution channels, and boost reader engagement. Our innovative tools are designed to simplify workflows, optimize content delivery, and provide actionable insights to drive growth. Empower your publishing operations with technology that adapts to the evolving media landscape.",
+        "items": []
+      },
+      {
+        "kind": "directory",
+        "title": "Edtech",
+        "href": "https://www.kaz.com.bd/industries/edtech",
+        "copy": "Delivering educational technology solutions that enhance learning experiences, streamline administration, and support student success.",
+        "items": [
+          "Learning management systems (LMS)",
+          "Online course platforms",
+          "Student engagement tools"
+        ],
+        "image": {
+          "src": "industries/industries-edtech.webp",
+          "alt": ""
+        }
+      },
+      {
+        "kind": "directory",
+        "title": "Gaming",
+        "href": "https://www.kaz.com.bd/industries/gaming",
+        "copy": "Creating gaming solutions that enhance player experiences, streamline development processes, and drive engagement.",
+        "items": [
+          "Game development platforms",
+          "Business intelligence tools",
+          "In-game monetization solutions"
+        ],
+        "image": {
+          "src": "industries/industries-gaming.webp",
+          "alt": ""
+        }
+      },
+      {
+        "kind": "directory",
+        "title": "Government",
+        "href": "https://www.kaz.com.bd/industries/government",
+        "copy": "In an era of digital transformation, our software solutions are tailored to enhance public sector efficiency and transparency. With over two decades of experience, we empower government agencies to streamline operations, improve service delivery, and engage citizens more effectively.",
+        "items": [],
+        "image": {
+          "src": "industries/government-hero.webp",
+          "alt": ""
+        }
+      }
+    ]
+  },
+  "/industries/e-commerce": {
+    "title": "E-Commerce",
+    "pageTitle": "eCommerce Solutions | Drive Sales & Customer Engagement | Kaz",
+    "description": "Custom eCommerce solutions: Build scalable online stores with payment integration, inventory management & 24/7 support. Expert development by Kaz Software.",
+    "hero": {
+      "src": "industries/e-commerce-hero.webp",
+      "alt": ""
+    },
+    "sections": [
+      {
+        "kind": "facts",
+        "title": "Transforming Online Shopping Experiences",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "With the rapid growth of digital commerce, our software solutions are designed to elevate online shopping experiences. For over two decades, we have been helping eCommerce businesses optimize their operations, enhance customer engagement, and drive sales through innovative technology."
+          }
+        ],
+        "facts": [
+          {
+            "kind": "text",
+            "text": "20+ years in developing eCommerce platforms",
+            "emphasis": "20+"
+          },
+          {
+            "kind": "text",
+            "text": "Integration of payment gateways and multi-channel selling",
+            "emphasis": "gateways and multi-channel selling"
+          },
+          {
+            "kind": "text",
+            "text": "Expertise in personalized shopping experiences using AI",
+            "emphasis": "AI"
+          },
+          {
+            "kind": "text",
+            "text": "Achieved a 30% increase in conversion rates for clients",
+            "emphasis": "30%"
+          },
+          {
+            "kind": "text",
+            "text": "Scalable solutions for businesses of all sizes",
+            "emphasis": "sizes"
+          },
+          {
+            "kind": "text",
+            "text": "Proven track record of reducing cart abandonment by up to 40%",
+            "emphasis": "40%"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Platforms We Work With",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Kaz Software develops E-commerce solutions using leading platforms that drive online sales and enhance customer experiences. Our expertise includes the implementation of niche systems designed to meet the specific demands of the e-commerce landscape."
+          }
+        ],
+        "photos": [],
+        "diagrams": [],
+        "logos": [
+          {
+            "src": "industries/e-commerce-5-0.webp",
+            "alt": "shopify"
+          },
+          {
+            "src": "industries/e-commerce-5-1.webp",
+            "alt": "magento"
+          },
+          {
+            "src": "industries/e-commerce-5-2.webp",
+            "alt": "woocommerce"
+          },
+          {
+            "src": "industries/e-commerce-5-3.webp",
+            "alt": "ecommerce-1"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Transform your online store with cutting-edge technology. Ready to elevate your eCommerce experience?",
+        "link": {
+          "label": "Start Now",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "features",
+        "title": "Empowering Your Online Business",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "In the fast-paced world of eCommerce, our solutions enable businesses to thrive. By leveraging the latest technologies, we help you create seamless shopping experiences that keep customers coming back for more."
+          }
+        ],
+        "items": [
+          {
+            "title": "Custom eCommerce Solutions",
+            "copy": "Tailored platforms designed for your unique business needs.",
+            "image": {
+              "src": "industries/e-commerce-10-feature-0.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Mobile Optimization",
+            "copy": "Ensure a smooth shopping experience on any device.",
+            "image": {
+              "src": "industries/e-commerce-10-feature-1.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Inventory Management",
+            "copy": "Efficiently track and manage stock levels in real time.",
+            "image": {
+              "src": "industries/e-commerce-10-feature-2.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Data Analytics",
+            "copy": "Gain insights into customer behavior to drive smarter decisions.",
+            "image": {
+              "src": "industries/e-commerce-10-feature-3.webp",
+              "alt": ""
+            }
+          }
+        ],
+        "tagline": "Engaging interfaces, streamlined transactions, enhanced customer loyalty."
+      },
+      {
+        "kind": "metrics",
+        "title": "eCommerce market overview",
+        "rows": [],
+        "items": [
+          {
+            "value": "$6.3T",
+            "label": "Global eCommerce sales in 2024",
+            "credit": "Statista"
+          },
+          {
+            "value": "8.9%",
+            "label": "Projected annual growth rate of global eCommerce from 2024 to 2029",
+            "credit": "Statista"
+          },
+          {
+            "value": "$1.4T",
+            "label": "Expected global furniture eCommerce market by 2030",
+            "credit": "Market Research Future"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Boost sales and improve customer engagement. Want to increase your conversion rates?",
+        "link": {
+          "label": "Discover More",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "groups",
+        "title": "Our Differentiators",
+        "rows": [],
+        "layout": "lineup",
+        "items": [
+          {
+            "title": "Scale",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "We have the capacity and experience to handle projects of any size, delivering consistent quality from proof-of-concept to enterprise-wide rollouts."
+              }
+            ]
+          },
+          {
+            "title": "Expertise",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Our team combines deep technical skills with domain knowledge, ensuring solutions are not just functional but also strategically aligned."
+              }
+            ]
+          },
+          {
+            "title": "Transparency",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "We operate with clear communication, predictable timelines, and full visibility at every stage of the project."
+              }
+            ]
+          },
+          {
+            "title": "Flexibility",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "From engagement models to delivery approaches, we adapt to your needs—ensuring the right fit for every partnership."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "highlight",
+        "value": "$780B+",
+        "copy": "Furniture eCommerce is part of a $780 billion global market, and brands like Hatil use advanced digital platforms to enhance product discovery and customer experience.",
+        "image": {
+          "src": "industries/e-commerce-18-mark.webp",
+          "alt": "hatil"
+        }
+      },
+      {
+        "kind": "projects",
+        "title": "Client spotlight",
+        "related": false,
+        "items": [
+          {
+            "title": "Climate finance navigator",
+            "href": "https://www.kaz.com.bd/our-work/giz",
+            "copy": "A strategic discovery engine helping government and NGOs find funds aligned with NDCs/SDGs, compare financing terms, and track pipelines in one ecosystem.",
+            "image": {
+              "src": "industries/e-commerce-20-project-0.webp",
+              "alt": ""
+            },
+            "category": "ClimateTech / GovTech",
+            "value": "500+",
+            "label": "climate projects indexed nationally"
+          },
+          {
+            "title": "Geospatial advocacy platform",
+            "href": "https://www.kaz.com.bd/our-work/oxfam-bangladesh",
+            "copy": "A real-time spatial system mapping loss & damage, empowering policy advocacy with evidence-based climate visuals and community-reported data.",
+            "image": {
+              "src": "industries/e-commerce-20-project-1.webp",
+              "alt": ""
+            },
+            "category": "ClimateTech / NGO",
+            "value": "50,000+",
+            "label": "climate impact datapoints mapped"
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/edtech": {
+    "title": "Edtech",
+    "pageTitle": "Build EdTech Platforms | Education Software Solutions | Kaz",
+    "description": "Custom EdTech software development: e-learning platforms, virtual classrooms, LMS, assessment tools. 20+ years experience. Deployed in 12+ countries globally.",
+    "hero": {
+      "src": "industries/edtech-hero.webp",
+      "alt": ""
+    },
+    "sections": [
+      {
+        "kind": "features",
+        "title": "Empowering Learning with Innovative Solutions",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Our edtech solutions support engaging and effective learning experiences. Through thoughtful use of technology, we help educators and institutions deliver personalized learning that meets the needs of diverse learners."
+          }
+        ],
+        "items": [
+          {
+            "title": "E-Learning Platforms",
+            "copy": "Flexible online learning solutions for all educational levels.",
+            "image": {
+              "src": "industries/edtech-3-feature-0.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Virtual Classrooms",
+            "copy": "Interactive environments that bridge the gap between students and educators.",
+            "image": {
+              "src": "industries/edtech-3-feature-1.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Assessment Tools",
+            "copy": "Tools to measure student progress and adapt learning paths.",
+            "image": {
+              "src": "industries/edtech-3-feature-2.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Content Creation Software",
+            "copy": "Easy-to-use tools for developing engaging educational content.",
+            "image": {
+              "src": "industries/edtech-3-feature-3.webp",
+              "alt": ""
+            }
+          }
+        ],
+        "tagline": "Enhanced learning, personalized experiences, empowering educators."
+      },
+      {
+        "kind": "facts",
+        "title": "Transforming education through technology",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "With over 20 years of experience, we deliver innovative software solutions that revolutionize the educational landscape. Our mission is to enhance learning experiences, empower educators, and provide students with the tools they need to succeed in a digital world."
+          }
+        ],
+        "facts": [
+          {
+            "kind": "text",
+            "text": "20+ years in developing software solutions",
+            "emphasis": "20+"
+          },
+          {
+            "kind": "text",
+            "text": "Expertise in e-learning platforms and virtual classrooms"
+          },
+          {
+            "kind": "text",
+            "text": "Improved student engagement by up to 60% for clients",
+            "emphasis": "60%"
+          },
+          {
+            "kind": "text",
+            "text": "Successful deployments in schools and universities across 12+ countries",
+            "emphasis": "12+"
+          },
+          {
+            "kind": "text",
+            "text": "Integration with advanced analytics to track student performance",
+            "emphasis": "analytics"
+          },
+          {
+            "kind": "text",
+            "text": "Award-winning tools for content creation and collaboration"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Platforms We Work With",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Kaz Software revolutionizes education technology by building solutions on top of leading e-learning platforms. We also have expertise in implementing tailored systems that address the unique challenges faced by educational institutions."
+          }
+        ],
+        "photos": [],
+        "diagrams": [],
+        "logos": [
+          {
+            "src": "industries/edtech-7-0.webp",
+            "alt": "moodle"
+          },
+          {
+            "src": "industries/edtech-7-1.webp",
+            "alt": "bb"
+          },
+          {
+            "src": "industries/edtech-7-2.webp",
+            "alt": "edtech-1"
+          },
+          {
+            "src": "industries/edtech-7-3.webp",
+            "alt": "canvas"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Revolutionize your educational approach with our innovative solutions.",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "metrics",
+        "title": "Edtech software market overview",
+        "rows": [],
+        "items": [
+          {
+            "value": "$163B",
+            "label": "Global value of the EdTech market in 2024",
+            "credit": "Data Bridge Market Research"
+          },
+          {
+            "value": "13.3%",
+            "label": "Projected annual EdTech industry growth from 2025 to 2033",
+            "credit": "Grand View Research"
+          },
+          {
+            "value": "$721B",
+            "label": "Forecast global EdTech market size by 2033",
+            "credit": "IMARC Group"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Empower educators with tools designed for success. Want to create personalized learning experiences?",
+        "link": {
+          "label": "Explore Now",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "highlight",
+        "value": "$300B+",
+        "copy": "The global EdTech market exceeds $300 billion, with platforms like Kreebo enabling digital learning experiences that boost student engagement and teacher productivity.",
+        "image": {
+          "src": "industries/edtech-15-mark.webp",
+          "alt": "kreebo"
+        }
+      },
+      {
+        "kind": "groups",
+        "title": "Our Differentiators",
+        "rows": [],
+        "layout": "lineup",
+        "items": [
+          {
+            "title": "Scale",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "We have the capacity and experience to handle projects of any size, delivering consistent quality from proof-of-concept to enterprise-wide rollouts."
+              }
+            ]
+          },
+          {
+            "title": "Expertise",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Our team combines deep technical skills with domain knowledge, ensuring solutions are not just functional but also strategically aligned."
+              }
+            ]
+          },
+          {
+            "title": "Transparency",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "We operate with clear communication, predictable timelines, and full visibility at every stage of the project."
+              }
+            ]
+          },
+          {
+            "title": "Flexibility",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "From engagement models to delivery approaches, we adapt to your needs—ensuring the right fit for every partnership."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "projects",
+        "title": "Client spotlight: selected work",
+        "related": false,
+        "items": [
+          {
+            "title": "AI speaking coach",
+            "href": "https://www.kaz.com.bd/our-work/bandscore9",
+            "copy": "A full IELTS ecosystem with speech scoring, mock tests, analytics, lessons, tutor booking, and anonymous global speaking rooms.",
+            "image": {
+              "src": "industries/edtech-19-project-0.webp",
+              "alt": ""
+            },
+            "category": "EdTech / AI Learning",
+            "value": "60,000+",
+            "label": "AI-evaluated speaking tests completed"
+          },
+          {
+            "title": "Climate project tracker",
+            "href": "https://www.kaz.com.bd/our-work/pksf",
+            "copy": "A multi-partner system unifying workflows, fund control, role-based access, and impact logging — achieving $3M+ in operational savings.",
+            "image": {
+              "src": "industries/edtech-19-project-1.webp",
+              "alt": ""
+            },
+            "category": "ClimateTech / NGO",
+            "value": "50,000+",
+            "label": "beneficiaries tracked in real time"
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/enterprise": {
+    "title": "Enterprise",
+    "pageTitle": "Enterprise software in the ai era | Kaz Software",
+    "description": "Scale securely with enterprise software in the ai era from Kaz Software.",
+    "hero": {
+      "src": "industries/enterprise-hero.webp",
+      "alt": ""
+    },
+    "sections": [
+      {
+        "kind": "facts",
+        "title": "Scalable Solutions for Business Success",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "In today’s fast-paced business environment, our software solutions are designed to drive enterprise growth and adaptability. With over two decades of experience, we empower enterprises to streamline operations, enhance collaboration, and leverage data for informed decision-making."
+          }
+        ],
+        "facts": [
+          {
+            "kind": "text",
+            "text": "20+ years in enterprise software development",
+            "emphasis": "20+"
+          },
+          {
+            "kind": "text",
+            "text": "Expertise in creating scalable solutions tailored to complex need",
+            "emphasis": "solutions"
+          },
+          {
+            "kind": "text",
+            "text": "Enhanced operational efficiency by up to 40% for clients",
+            "emphasis": "40%"
+          },
+          {
+            "kind": "text",
+            "text": "Successful deployments in over 7+ industries worldwide",
+            "emphasis": "over 7+ industries"
+          },
+          {
+            "kind": "text",
+            "text": "Integration with advanced analytics and BI tools"
+          },
+          {
+            "kind": "text",
+            "text": "Proven track record of improving team collaboration and productivity"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Platforms We Work With",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Kaz Software revolutionizes education technology by building solutions on top of leading e-learning platforms. We also have expertise in implementing tailored systems that address the unique challenges faced by educational institutions."
+          }
+        ],
+        "photos": [],
+        "diagrams": [],
+        "logos": [
+          {
+            "src": "industries/enterprise-5-0.webp",
+            "alt": "enterprise-kaz-2"
+          },
+          {
+            "src": "industries/enterprise-5-1.webp",
+            "alt": "enterprise-kaz-3"
+          },
+          {
+            "src": "industries/enterprise-5-2.webp",
+            "alt": "enterprise-kaz-4"
+          },
+          {
+            "src": "industries/enterprise-5-3.webp",
+            "alt": "enterprise-kaz-5"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Drive growth with tailored enterprise solutions. Ready to improve government efficiency?",
+        "link": {
+          "label": "Start Now",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "features",
+        "title": "Transforming Enterprises with Innovative Technology",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Our tailored solutions empower enterprises to harness the power of technology for enhanced efficiency and growth. By focusing on collaboration and data-driven insights, we help you navigate the complexities of modern business."
+          }
+        ],
+        "items": [
+          {
+            "title": "Custom Software Solutions",
+            "copy": "Tailored applications designed to meet your specific business needs.",
+            "image": {
+              "src": "industries/enterprise-10-feature-0.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Cloud Integration",
+            "copy": "Scalable cloud solutions for flexibility and accessibility.",
+            "image": {
+              "src": "industries/enterprise-10-feature-1.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Business Intelligence",
+            "copy": "Transform data into actionable insights for strategic decisions.",
+            "image": {
+              "src": "industries/enterprise-10-feature-2.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Collaboration Tools",
+            "copy": "Enhance team collaboration and communication across departments.",
+            "image": {
+              "src": "industries/enterprise-10-feature-3.webp",
+              "alt": ""
+            }
+          }
+        ],
+        "tagline": "Streamlined services, enhanced accountability, empowered citizens."
+      },
+      {
+        "kind": "metrics",
+        "title": "Enterprise technology market overview",
+        "rows": [],
+        "items": [
+          {
+            "value": "$4.4T",
+            "label": "Global enterprise IT spending across software, infrastructure, and services",
+            "credit": "Gartner"
+          },
+          {
+            "value": "91%",
+            "label": "Enterprises adopting cloud-first strategies to modernize operations",
+            "credit": "IDC"
+          },
+          {
+            "value": "70%",
+            "label": "Companies accelerating digital transformation to improve efficiency and competitiveness",
+            "credit": "McKinsey & Company"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Unlock the potential of data-driven insights. Want to enhance team collaboration?",
+        "link": {
+          "label": "Discover More",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "projects",
+        "title": "Client spotlight",
+        "related": false,
+        "items": [
+          {
+            "title": "AI drone crop protection",
+            "href": "https://www.kaz.com.bd/lms-development-company",
+            "copy": "An AI-powered drone system that detects plant disease from live video and automates GPS-precision spraying—cutting pesticide waste by 70% through targeted treatment.",
+            "image": {
+              "src": "industries/enterprise-16-project-0.webp",
+              "alt": ""
+            },
+            "category": "AgriTech",
+            "value": "5,000+",
+            "label": "labor hours saved annually"
+          },
+          {
+            "title": "Data intelligence module",
+            "href": "https://www.kaz.com.bd/our-work/thompson-reuters",
+            "copy": "A high-availability analytical component enhancing TR’s enterprise research suite with faster search, structured insights, and seamless integration into existing workflows.",
+            "image": {
+              "src": "industries/enterprise-16-project-1.webp",
+              "alt": ""
+            },
+            "category": "LegalTech / Data Systems",
+            "value": "100,000+",
+            "label": "legal research queries processed"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Ensure transparency with secure, scalable platforms. Ready to modernize your operations?",
+        "link": {
+          "label": "Discover More",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      }
+    ]
+  },
+  "/industries/fintech": {
+    "title": "Fintech",
+    "pageTitle": "FinTech Software Company | Trusted by Financial Leaders | Kaz",
+    "description": "Fintech solutions for the future. From banking software to investment management, we’re committed to building innovative solutions that meet the needs of today’s financial landscape.",
+    "hero": {
+      "src": "industries/fintech-hero.webp",
+      "alt": ""
+    },
+    "sections": [
+      {
+        "kind": "metrics",
+        "title": "Fintech market overview",
+        "rows": [],
+        "items": [
+          {
+            "value": "$11T+",
+            "label": "Total value of global digital payments across consumers and businesses",
+            "credit": "McKinsey Global Payments Report"
+          },
+          {
+            "value": "70%",
+            "label": "Financial institutions accelerating fintech partnerships and digital transformation",
+            "credit": "Deloitte"
+          },
+          {
+            "value": "$305B+",
+            "label": "Estimated global fintech market value across digital banking, payments, and lending",
+            "credit": "Statista"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Fintech Solutions for the Future",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Empower your business with cutting-edge fintech services designed to streamline financial operations, enhance user experience, and drive growth. From banking software to investment management, we’re committed to building innovative solutions that meet the needs of today’s financial landscape."
+          },
+          {
+            "kind": "item",
+            "text": "Banking software"
+          },
+          {
+            "kind": "item",
+            "text": "Digital self-service"
+          },
+          {
+            "kind": "item",
+            "text": "Stock trading systems"
+          },
+          {
+            "kind": "item",
+            "text": "Billing & omnichannel payment solutions"
+          },
+          {
+            "kind": "item",
+            "text": "Financial analytics"
+          },
+          {
+            "kind": "item",
+            "text": "Wealth & investment management"
+          }
+        ],
+        "photos": [
+          {
+            "src": "industries/fintech-5-0.webp",
+            "alt": ""
+          }
+        ],
+        "diagrams": [],
+        "logos": [],
+        "links": [],
+        "tagline": "Seamless integrations, advanced technologies, scalable solutions."
+      },
+      {
+        "kind": "groups",
+        "title": "Our financial tech delivery framework",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "The most common stages of the fintech development process include the following, ensuring precision from planning to maintenance:"
+          }
+        ],
+        "items": [
+          {
+            "title": "Planning",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Gathering requirements"
+              },
+              {
+                "kind": "item",
+                "text": "Business needs analysis"
+              },
+              {
+                "kind": "item",
+                "text": "Detailed project planning"
+              }
+            ]
+          },
+          {
+            "title": "Design",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Solution architecture development"
+              },
+              {
+                "kind": "item",
+                "text": "UI/UX design for seamless user interaction"
+              },
+              {
+                "kind": "item",
+                "text": "Initial prototyping to visualize solutions"
+              }
+            ]
+          },
+          {
+            "title": "Development",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Selecting the best-fit tech stack"
+              },
+              {
+                "kind": "item",
+                "text": "Front-end and back-end development"
+              },
+              {
+                "kind": "item",
+                "text": "Integration with corporate systems for efficiency"
+              }
+            ]
+          },
+          {
+            "title": "Testing",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Manual and automated solution testing"
+              },
+              {
+                "kind": "item",
+                "text": "Expert oversight to ensure quality"
+              }
+            ]
+          },
+          {
+            "title": "Deployment",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Solution rollout to live environments"
+              },
+              {
+                "kind": "item",
+                "text": "Performance tracking for immediate feedback"
+              },
+              {
+                "kind": "item",
+                "text": "Corporate training to ensure smooth adoption"
+              }
+            ]
+          },
+          {
+            "title": "Maintenance",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Scheduled maintenance and regular updates"
+              },
+              {
+                "kind": "item",
+                "text": "Timely bug fixing"
+              },
+              {
+                "kind": "item",
+                "text": "First-line support for continuous operation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Revolutionize your banking operations",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Our fintech solutions empower banks and financial institutions to personalize customer journeys, make data-driven decisions, reduce risks, streamline back-office processes, and drive operational efficiency to new heights."
+          }
+        ],
+        "photos": [
+          {
+            "src": "industries/fintech-9-0.webp",
+            "alt": ""
+          }
+        ],
+        "diagrams": [],
+        "logos": [],
+        "links": []
+      },
+      {
+        "kind": "features",
+        "title": "Advanced analytics for smarter financial decisions",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "We provide cutting-edge solutions in predictive and investment analytics, fraud detection, and risk management, helping financial institutions stay ahead of market shifts, mitigate risks, and prevent fraudulent activities."
+          }
+        ],
+        "items": [
+          {
+            "title": "Predictive analytics",
+            "copy": "Our AI solutions help banks fine-tune strategies by forecasting customer behavior and market trends.",
+            "image": {
+              "src": "industries/fintech-11-feature-0.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Investment analytics",
+            "copy": "ML-powered tools enhance decision-making by analyzing data, identifying patterns, and modeling risks.",
+            "image": {
+              "src": "industries/fintech-11-feature-1.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Fraud detection",
+            "copy": "We build AI-driven KYC, AML, and anomaly detection systems to prevent fraud across transactions.",
+            "image": {
+              "src": "industries/fintech-11-feature-2.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Risk management",
+            "copy": "AI-based solutions address critical risk areas, enabling confident banking operations with prescriptive analytics.",
+            "image": {
+              "src": "industries/fintech-11-feature-3.webp",
+              "alt": ""
+            }
+          }
+        ],
+        "tagline": "Delivering tailored insights, maximizing decision-making, securing your operations."
+      },
+      {
+        "kind": "action",
+        "title": "Unlock Fintech Growth! Ready to elevate your financial platform? Let’s build it together.",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "highlight",
+        "value": "$11T+",
+        "copy": "Digital payments surpassed $11 trillion worldwide, with companies like Stripe powering secure, high-volume transactions for millions of businesses.",
+        "image": {
+          "src": "industries/fintech-15-mark.webp",
+          "alt": "Stripe-kaz-software"
+        }
+      },
+      {
+        "kind": "action",
+        "title": "Reimagine Banking Tech! Upgrade your systems with cutting-edge fintech solutions today.",
+        "link": {
+          "label": "Explore Now",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "projects",
+        "title": "Client spotlight: selected work",
+        "related": false,
+        "items": [
+          {
+            "title": "Enterprise TA/DA automation",
+            "href": "https://www.kaz.com.bd/our-work/novo-nordisk",
+            "copy": "An ERP-integrated module that automates travel allowances, approvals, policy checks, monthly billing, and audit-safe workflows across teams.",
+            "image": {
+              "src": "industries/fintech-19-project-0.webp",
+              "alt": ""
+            },
+            "category": "Enterprise / Pharma",
+            "value": "40%",
+            "label": "faster expense processing"
+          },
+          {
+            "title": "Education management MIS",
+            "href": "https://www.kaz.com.bd/our-work/unicef",
+            "copy": "A full education data system with GIS mapping, historical analytics, mobile data collection, and real-time monitoring for one of the world’s largest refugee education programs.",
+            "image": {
+              "src": "industries/fintech-19-project-1.webp",
+              "alt": ""
+            },
+            "category": "NGO / Education",
+            "value": "35,000+",
+            "label": "adolescents tracked across 4,590 centers"
+          }
+        ]
+      },
+      {
+        "kind": "groups",
+        "title": "Core technologies we use",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "As a specialist in custom healthcare software development, we leverage a comprehensive array of engineering tools and maintain an in-house R&D lab to explore and integrate the latest technologies."
+          }
+        ],
+        "items": [
+          {
+            "title": "Languages",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "c#"
+              },
+              {
+                "kind": "item",
+                "text": "Java"
+              },
+              {
+                "kind": "item",
+                "text": "C++"
+              },
+              {
+                "kind": "item",
+                "text": "PHP"
+              },
+              {
+                "kind": "item",
+                "text": "Python"
+              },
+              {
+                "kind": "item",
+                "text": "C"
+              },
+              {
+                "kind": "item",
+                "text": "Ruby"
+              },
+              {
+                "kind": "item",
+                "text": "JavaScript"
+              }
+            ]
+          },
+          {
+            "title": "Mobile Technologies",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "iOS [Swift/ Objective C]"
+              },
+              {
+                "kind": "item",
+                "text": "Flutter"
+              },
+              {
+                "kind": "item",
+                "text": "Xamarin"
+              },
+              {
+                "kind": "item",
+                "text": "React Native"
+              },
+              {
+                "kind": "item",
+                "text": "Android [Kotlin/ Java]"
+              },
+              {
+                "kind": "item",
+                "text": "Kotlin Multiplatform Mobile [KMM]"
+              }
+            ]
+          }
+        ],
+        "tagline": "Leveraging cutting-edge tools, integrating innovative technologies, delivering reliable solutions"
+      },
+      {
+        "kind": "projects",
+        "title": "Related work",
+        "related": true,
+        "items": [
+          {
+            "title": "A stock market-inspired task manager",
+            "href": "https://www.kaz.com.bd/our-work/confidoo",
+            "copy": "Learn how Kaz built Confidoo, a platform that integrates with MS Teams to gamify project tasks and boost organizational responsiveness.",
+            "image": {
+              "src": "industries/fintech-25-project-0.webp",
+              "alt": ""
+            },
+            "category": "Enterprise"
+          },
+          {
+            "title": "A curated social discovery app",
+            "href": "https://www.kaz.com.bd/our-work/joylist",
+            "copy": "See how Kaz partnered with JoyList to launch a platform where friends share trusted recommendations, blending social connections with curated experiences.",
+            "image": {
+              "src": "industries/fintech-25-project-1.webp",
+              "alt": ""
+            },
+            "category": "Social App"
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/gaming": {
+    "title": "Gaming",
+    "pageTitle": "Gaming Industry Solutions | 20+ Years Experience | Kaz",
+    "description": "Innovative gaming software solutions with 20+ years of expertise, delivering immersive VR, AR, and multiplayer experiences that boost player engagement and game performance.",
+    "hero": {
+      "src": "industries/gaming-hero.webp",
+      "alt": ""
+    },
+    "sections": [
+      {
+        "kind": "facts",
+        "title": "Innovative Software Solutions for the Gaming Industry",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "With over 20 years of experience, we are dedicated to delivering cutting-edge software solutions that elevate the gaming experience. Our team focuses on creating immersive, interactive environments that engage players and drive success in a competitive market."
+          }
+        ],
+        "facts": [
+          {
+            "kind": "text",
+            "text": "20+ years in app development and software engineering",
+            "emphasis": "20+"
+          },
+          {
+            "kind": "text",
+            "text": "Expertise in virtual reality (VR) and augmented reality (AR) gaming."
+          },
+          {
+            "kind": "text",
+            "text": "Enhanced user engagement by up to 70% for clients",
+            "emphasis": "70%"
+          },
+          {
+            "kind": "text",
+            "text": "Successful launch of over 5+ mobile and console games"
+          },
+          {
+            "kind": "text",
+            "text": "Proven track record in multiplayer and online gaming solutions"
+          },
+          {
+            "kind": "text",
+            "text": "Award-winning designs and immersive gameplay experiences"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Platforms We Work With",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Kaz Software enhances the gaming experience through innovative solutions built on industry-leading platforms. We also explore niche technologies to create immersive gaming environments that engage players effectively."
+          }
+        ],
+        "photos": [],
+        "diagrams": [],
+        "logos": [
+          {
+            "src": "industries/gaming-5-0.webp",
+            "alt": "kaz-software-001245"
+          },
+          {
+            "src": "industries/gaming-5-1.webp",
+            "alt": "kaz-software-001235364"
+          },
+          {
+            "src": "industries/gaming-5-2.webp",
+            "alt": "kazz-soft"
+          },
+          {
+            "src": "industries/gaming-5-3.webp",
+            "alt": "kaz-software-001231"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Unleash the potential of your game with our innovative solutions. Are you ready to captivate players and boost engagement?",
+        "link": {
+          "label": "Level Up Your Game",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "features",
+        "title": "Elevating Gaming Experiences with Advanced Technology",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Our innovative gaming solutions are crafted to captivate players and create unforgettable experiences. By leveraging the latest technology, we help developers design, build, and launch games that resonate with audiences worldwide."
+          }
+        ],
+        "items": [
+          {
+            "title": "Game Development",
+            "copy": "Comprehensive solutions from concept to launch.",
+            "image": {
+              "src": "industries/gaming-10-feature-0.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "VR and AR Experiences",
+            "copy": "Create immersive worlds that captivate players.",
+            "image": {
+              "src": "industries/gaming-10-feature-1.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Multiplayer Solutions",
+            "copy": "Build engaging online experiences with real-time interaction.",
+            "image": {
+              "src": "industries/gaming-10-feature-2.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Game Analytics",
+            "copy": "Gain insights into player behavior and enhance gameplay.",
+            "image": {
+              "src": "industries/gaming-10-feature-3.webp",
+              "alt": ""
+            }
+          }
+        ],
+        "tagline": "Immersive experiences, engaging gameplay, cutting-edge technology."
+      },
+      {
+        "kind": "metrics",
+        "title": "Gaming market overview",
+        "rows": [],
+        "items": [
+          {
+            "value": "$184B",
+            "label": "Estimated annual value of the global gaming industry across mobile, console, and PC",
+            "credit": "Newzoo"
+          },
+          {
+            "value": "3.2B+",
+            "label": "People worldwide playing video games",
+            "credit": "Statista"
+          },
+          {
+            "value": "$300B+",
+            "label": "Annual economic impact of gaming hardware, software, and connected services",
+            "credit": "Accenture"
+          }
+        ]
+      },
+      {
+        "kind": "highlight",
+        "value": "$184B+",
+        "copy": "The global gaming market exceeds $184 billion annually, with industry leaders like Tencent driving massive growth across mobile, console, and cloud gaming.",
+        "image": {
+          "src": "industries/gaming-14-mark.webp",
+          "alt": "kaz-software-00121"
+        }
+      },
+      {
+        "kind": "projects",
+        "title": "Client spotlight",
+        "related": false,
+        "items": [
+          {
+            "title": "Enterprise TA/DA automation",
+            "href": "https://www.kaz.com.bd/our-work/novo-nordisk",
+            "copy": "An ERP-integrated module that automates travel allowances, approvals, policy checks, monthly billing, and audit-safe workflows across teams.",
+            "image": {
+              "src": "industries/fintech-19-project-0.webp",
+              "alt": ""
+            },
+            "category": "Enterprise / Pharma",
+            "value": "40%",
+            "label": "faster expense processing"
+          },
+          {
+            "title": "Education management MIS",
+            "href": "https://www.kaz.com.bd/our-work/unicef",
+            "copy": "A full education data system with GIS mapping, historical analytics, mobile data collection, and real-time monitoring for one of the world’s largest refugee education programs.",
+            "image": {
+              "src": "industries/fintech-19-project-1.webp",
+              "alt": ""
+            },
+            "category": "NGO / Education",
+            "value": "35,000+",
+            "label": "adolescents tracked across 4,590 centers"
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/government": {
+    "title": "Government",
+    "pageTitle": "Public Sector Software | Government & Agency Solutions | Kaz",
+    "description": "Kaz delivers secure, scalable e-Government solutions that boost citizen engagement by 35%, automate processes, ensure security, and modernize public services for agencies",
+    "hero": {
+      "src": "industries/government-hero.webp",
+      "alt": ""
+    },
+    "sections": [
+      {
+        "kind": "facts",
+        "title": "Innovative Solutions for Effective Governance",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "In an era of digital transformation, our software solutions are tailored to enhance public sector efficiency and transparency. With over two decades of experience, we empower government agencies to streamline operations, improve service delivery, and engage citizens more effectively."
+          }
+        ],
+        "facts": [
+          {
+            "kind": "text",
+            "text": "20+ years in developing software for government agencies.",
+            "emphasis": "20+"
+          },
+          {
+            "kind": "text",
+            "text": "Proven expertise in e-Government solutions",
+            "emphasis": "e-Government"
+          },
+          {
+            "kind": "text",
+            "text": "Implementation of secure and scalable platforms"
+          },
+          {
+            "kind": "text",
+            "text": "Enhanced citizen engagement by 35% through digital services",
+            "emphasis": "35%"
+          },
+          {
+            "kind": "text",
+            "text": "Successful integration with legacy systems in over 10 countries",
+            "emphasis": "10"
+          },
+          {
+            "kind": "text",
+            "text": "Award-winning solutions for public sector management",
+            "emphasis": "public sector"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Platforms We Work With",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Kaz Software develops government software solutions using leading platforms that enhance public sector efficiency and transparency. Our expertise includes implementing specialized systems that cater to the unique needs of government agencies."
+          }
+        ],
+        "photos": [],
+        "diagrams": [],
+        "logos": [
+          {
+            "src": "industries/enterprise-5-0.webp",
+            "alt": "microsoft"
+          },
+          {
+            "src": "industries/enterprise-5-1.webp",
+            "alt": "governement-logo-1"
+          },
+          {
+            "src": "industries/enterprise-5-2.webp",
+            "alt": "governement-logo-2"
+          },
+          {
+            "src": "industries/enterprise-5-3.webp",
+            "alt": "governement-logo-3"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Enhance public services with digital innovation. Ready to improve government efficiency?",
+        "link": {
+          "label": "Start Now",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "features",
+        "title": "Empowering Public Services through Technology",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Our solutions are designed to support government agencies in delivering high-quality services to citizens. By leveraging advanced technology, we help you improve transparency, accountability, and operational efficiency."
+          }
+        ],
+        "items": [
+          {
+            "title": "e-Government Solutions",
+            "copy": "Seamless digital services for improved citizen access.",
+            "image": {
+              "src": "industries/government-10-feature-0.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Data Security",
+            "copy": "Protect sensitive information with robust security measures.",
+            "image": {
+              "src": "industries/government-10-feature-1.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Process Automation",
+            "copy": "Increase operational efficiency through automated workflows.",
+            "image": {
+              "src": "industries/government-10-feature-2.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Citizen Engagement",
+            "copy": "Foster better communication and interaction with the public.",
+            "image": {
+              "src": "industries/government-10-feature-3.webp",
+              "alt": ""
+            }
+          }
+        ],
+        "tagline": "Streamlined services, enhanced accountability, empowered citizens."
+      },
+      {
+        "kind": "metrics",
+        "title": "Government digital services market overview",
+        "rows": [],
+        "items": [
+          {
+            "value": "$1T+",
+            "label": "Annual global public-sector procurement spend across digital, infrastructure, and technology services",
+            "credit": "World Bank"
+          },
+          {
+            "value": "80%",
+            "label": "National governments adopting digital-government strategies",
+            "credit": "United Nations E-Government Survey"
+          },
+          {
+            "value": "$600B+",
+            "label": "Worldwide public-sector technology spending across cloud, cybersecurity, and digital platforms",
+            "credit": "OECD"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Boost citizen engagement and streamline services. Want to transform your service delivery?",
+        "link": {
+          "label": "Discover More",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "projects",
+        "title": "Client spotlight",
+        "related": false,
+        "items": [
+          {
+            "title": "Paint eCommerce ecosystem",
+            "href": "https://www.kaz.com.bd/our-work/berger-paints-bangladesh",
+            "copy": "A unified digital platform powering D2C sales, dealer ordering, campaign management, and high-traffic scalability — delivering 1.2M+ annual brand impressions.",
+            "image": {
+              "src": "industries/government-16-project-0.webp",
+              "alt": ""
+            },
+            "category": "RetailTech / Manufacturing",
+            "value": "500,000+",
+            "label": "direct online buyers served"
+          },
+          {
+            "title": "Trade compliance engine",
+            "href": "https://www.kaz.com.bd/our-work/hts-rcp",
+            "copy": "A co-built HTS platform delivering accurate tariff search, PGA rule checks, and real-time regulatory updates for US import/export teams.",
+            "image": {
+              "src": "industries/government-16-project-1.webp",
+              "alt": ""
+            },
+            "category": "TradeTech",
+            "value": "150K+",
+            "label": "import classifications processed"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Ensure transparency with secure, scalable platforms. Ready to modernize your operations?",
+        "link": {
+          "label": "Learn How",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      }
+    ]
+  },
+  "/industries/healthcare": {
+    "title": "Healthcare",
+    "pageTitle": "Digital Healthcare Solutions | AI, Cloud & Mobile | Kaz",
+    "description": "Kaz Software delivers secure, scalable healthcare software solutions including EMR/EHR systems, telehealth platforms, patient portals, and hospital management tools – reducing wait times by 60% and empowering 5,000+ professionals worldwide.",
+    "hero": {
+      "src": "industries/healthcare-hero.webp",
+      "alt": ""
+    },
+    "sections": [
+      {
+        "kind": "metrics",
+        "title": "Healthcare market overview",
+        "rows": [],
+        "items": [
+          {
+            "value": "$4.5T",
+            "label": "Global healthcare spending in 2022",
+            "credit": "World Health Organization (WHO)"
+          },
+          {
+            "value": "$6.7T",
+            "label": "Projected size of the global healthcare market by 2030",
+            "credit": "Fortune Business Insights"
+          },
+          {
+            "value": "16.5%",
+            "label": "Expected annual global digital health market growth from 2024 to 2030",
+            "credit": "Grand View Research"
+          }
+        ]
+      },
+      {
+        "kind": "metrics",
+        "title": "Empowering Healthcare with Precision Technology",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Secure, scalable, reliable."
+          },
+          {
+            "kind": "text",
+            "text": "Our cutting-edge software solutions are transforming healthcare, driving efficiency, and enhancing patient care, all tailored to meet the unique demands of the industry."
+          }
+        ],
+        "items": [
+          {
+            "value": "15+",
+            "label": "custom solutions delivered for hospitals and clinics."
+          },
+          {
+            "value": "60%",
+            "label": "reduction in wait times with efficient scheduling systems."
+          },
+          {
+            "value": "5,000+",
+            "label": "professionals supported by intuitive digital tools."
+          },
+          {
+            "value": "85%",
+            "label": "patient satisfaction through integrated management."
+          },
+          {
+            "value": "500,000+",
+            "label": "records securely managed using advanced encryption."
+          },
+          {
+            "value": "97%",
+            "label": "uptime for healthcare apps, ensuring consistent service."
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Technologies",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Kaz Software works with a full spectrum of modern technologies to build scalable, secure, and future-ready solutions. From frontend to backend, mobile to cloud, we use the stacks that power the world’s most successful digital products."
+          }
+        ],
+        "photos": [],
+        "diagrams": [
+          {
+            "src": "industries/healthcare-7-0.webp",
+            "alt": "Java, Kotlin, Laravel, HTML5, CSS3, Android, Xamarin, iOS, Ruby on Rails, JavaScript, Python, Swift, React, .NET, C++, Azure, Node.js, Flutter, and PostgreSQL."
+          }
+        ],
+        "logos": [],
+        "links": []
+      },
+      {
+        "kind": "features",
+        "title": "Comprehensive Healthcare Solutions We Provide",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "We develop tailored healthcare software solutions designed to integrate seamlessly into various medical environments. From hospitals and diagnostic centers to health startups and pharmaceutical companies, our solutions enhance operational efficiency and patient care, meeting the unique needs of each healthcare organization."
+          }
+        ],
+        "items": [
+          {
+            "title": "EMR/EHR",
+            "copy": "Streamline patient data management with secure, integrated EMR/EHR systems.",
+            "image": {
+              "src": "industries/healthcare-10-feature-0.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Healthcare mobile apps",
+            "copy": "Empower patients and providers with intuitive, mobile healthcare solutions.",
+            "image": {
+              "src": "industries/healthcare-10-feature-1.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Healthcare CRM",
+            "copy": "Enhance patient relationships with customized CRM tools.",
+            "image": {
+              "src": "industries/healthcare-10-feature-2.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Patient engagement tools",
+            "copy": "Boost patient involvement with user-friendly engagement platforms.",
+            "image": {
+              "src": "industries/healthcare-10-feature-3.webp",
+              "alt": ""
+            }
+          }
+        ],
+        "tagline": "Unlocking innovation, seamless integration, exceptional care"
+      },
+      {
+        "kind": "editorial",
+        "title": "",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "“Outstanding communication and a highly skilled development team.”"
+          }
+        ],
+        "photos": [],
+        "diagrams": [],
+        "logos": [
+          {
+            "src": "industries/healthcare-12-0.webp",
+            "alt": "Star kaz2.0"
+          },
+          {
+            "src": "industries/healthcare-12-0.webp",
+            "alt": "Star kaz2.0 1"
+          },
+          {
+            "src": "industries/healthcare-12-0.webp",
+            "alt": "Star kaz2.0 11"
+          },
+          {
+            "src": "industries/healthcare-12-0.webp",
+            "alt": "Star kaz2.0 112"
+          },
+          {
+            "src": "industries/healthcare-12-0.webp",
+            "alt": "Star kaz2.0 113"
+          },
+          {
+            "src": "industries/healthcare-12-5.webp",
+            "alt": "Glassdoor"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "groups",
+        "title": "Understanding Telemedicine App Development Costs",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "The cost of developing a telemedicine app can range from $50,000 for a basic solution to over $100,000 for a complex app with extensive features and integrations. Our clients have successfully launched projects that attracted global funding, thanks to our comprehensive approach."
+          }
+        ],
+        "items": [
+          {
+            "title": "Sourcing Model",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "In-house team, local development agency, freelancers, outsourcing"
+              }
+            ]
+          },
+          {
+            "title": "Type of Software",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Web, desktop, mobile, or all-inclusive suite"
+              }
+            ]
+          },
+          {
+            "title": "Software Integrations",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "The number and complexity of integrations"
+              }
+            ]
+          },
+          {
+            "title": "Backup Data Storage Size",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Storage requirements for data backup"
+              }
+            ]
+          },
+          {
+            "title": "Supported Platforms",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "iOS, Android, Windows, Linux"
+              }
+            ]
+          },
+          {
+            "title": "Number of User Roles",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Admins, patients, doctors, nurses, caregivers"
+              }
+            ]
+          },
+          {
+            "title": "Features Complexity",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Basic, advanced, or custom features"
+              }
+            ]
+          },
+          {
+            "title": "Application Model",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Store-and-forward, remote monitoring, real-time interactive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "groups",
+        "title": "Tailored vs ready-made healthcare software solutions",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Choosing between custom-built and platform-based software requires careful consideration of your unique needs. Our experts will guide you in selecting the best option for your healthcare organization, enhancing patient care, boosting satisfaction among healthcare professionals, and optimizing operational efficiency and profitability."
+          }
+        ],
+        "items": [
+          {
+            "title": "Custom Software",
+            "rows": [
+              {
+                "kind": "heading",
+                "text": "Pros"
+              },
+              {
+                "kind": "text",
+                "text": "Functionality tailored to your specific workflows. Full control over the system and data. Can be integrated with any tool of your choice."
+              },
+              {
+                "kind": "heading",
+                "text": "Cons"
+              },
+              {
+                "kind": "text",
+                "text": "Functionality tailored to your specific workflows. Full control over the system and data. Can be integrated with any tool of your choice."
+              }
+            ]
+          },
+          {
+            "title": "Platform- based Software",
+            "rows": [
+              {
+                "kind": "heading",
+                "text": "Pros"
+              },
+              {
+                "kind": "text",
+                "text": "Affordable upfront cost. Fast implementation."
+              },
+              {
+                "kind": "text",
+                "text": "Highly interoperable with the software from the same vendor."
+              },
+              {
+                "kind": "heading",
+                "text": "Cons"
+              },
+              {
+                "kind": "text",
+                "text": "Functionality is pre-determined mainly by the vendor. Less flexible and scalable than custom solutions."
+              }
+            ]
+          }
+        ],
+        "layout": "comparison"
+      },
+      {
+        "kind": "action",
+        "title": "Unlock the potential of customized healthcare software for your organization.",
+        "link": {
+          "label": "Explore Solutions",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "highlight",
+        "value": "$4.5T+",
+        "copy": "The healthcare industry exceeds $4.5 trillion globally, and organizations like Mayo Clinic rely on advanced digital systems to improve patient outcomes and clinical efficiency.",
+        "image": {
+          "src": "industries/healthcare-20-mark.webp",
+          "alt": "Healthcare"
+        }
+      },
+      {
+        "kind": "groups",
+        "title": "Explore our extensive healthcare solutions",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Our healthcare solutions enhance medical practice and patient care. We offer hospital management systems, medical device software, pharmacy management, secure eCommerce, patient portals, and telehealth services for improved efficiency and satisfaction."
+          }
+        ],
+        "layout": "lineup",
+        "items": [
+          {
+            "title": "Hospital Management Software",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Streamline operations with software that handles patient admissions, billing, staff scheduling, and inventory management, boosting hospital efficiency."
+              }
+            ]
+          },
+          {
+            "title": "Patient Portals",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Provide patients with easy access to their medical records, appointment scheduling, and provider communication, improving engagement and streamlining administration."
+              }
+            ]
+          },
+          {
+            "title": "Software for Medical Devices",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Enhance medical devices with software that supports real-time data collection, analysis, and management for accurate diagnostics and monitoring."
+              }
+            ]
+          },
+          {
+            "title": "Telehealth",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Enable remote consultations and virtual care with our telehealth solutions, enhancing access and convenience for patients and providers."
+              }
+            ]
+          },
+          {
+            "title": "Pharmacy Management Solutions",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Simplify inventory control and prescription processing with our solutions, improving pharmacy accuracy and compliance with regulations."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Start optimizing your healthcare systems with our expert solutions.",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "editorial",
+        "title": "Comprehensive Healthcare Software Integrations",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "We seamlessly integrate various healthcare systems to enhance the capabilities of your medical software, creating a unified and efficient health IT ecosystem that supports patient care, data management, and operational efficiency."
+          }
+        ],
+        "photos": [],
+        "diagrams": [],
+        "logos": [],
+        "links": [],
+        "topics": [
+          "Patient portals",
+          "EHR/EMR",
+          "Medical data analytics",
+          "Healthcare ecommerce"
+        ],
+        "tagline": "Unified, efficient, and fully connected"
+      },
+      {
+        "kind": "projects",
+        "title": "Healthcare case studies",
+        "related": false,
+        "items": [
+          {
+            "title": "Digital healthcare discovery platform",
+            "href": "https://www.kaz.com.bd/portfolio/aidfast",
+            "copy": "Making essential healthcare services easier to find across Bangladesh",
+            "image": {
+              "src": "industries/aidfast-case.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "AI-powered medical interpretation platform",
+            "href": "https://www.kaz.com.bd/portfolio/bromberg",
+            "copy": "Making qualified medical interpretation accessible when healthcare teams need it",
+            "image": {
+              "src": "industries/bromberg-case.webp",
+              "alt": ""
+            }
+          }
+        ]
+      },
+      {
+        "kind": "projects",
+        "title": "Client spotlight",
+        "related": false,
+        "items": [
+          {
+            "title": "Sanitation operations system",
+            "href": "https://www.kaz.com.bd/our-work/oxfam-bangladesh-refugee-sanitation",
+            "copy": "An AI-powered platform forecasting desludging needs, guiding field teams, and improving WASH service quality for 10,000+ camp residents.",
+            "image": {
+              "src": "industries/healthcare-28-project-0.webp",
+              "alt": ""
+            },
+            "category": "Humanitarian / WASH Tech",
+            "value": "15,000+",
+            "label": "latrines monitored with AI predictions"
+          },
+          {
+            "title": "Youth learning tracker",
+            "href": "https://www.kaz.com.bd/our-work/unicef-alternative-learning",
+            "copy": "A scalable system with offline field apps, participant pathways, employment mapping, and dashboards — engineered to grow to 100,000+ learners.",
+            "image": {
+              "src": "industries/healthcare-28-project-1.webp",
+              "alt": ""
+            },
+            "category": "EdTech / NGO",
+            "value": "25,000+",
+            "label": "youth monitored in real time"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "See how our solutions can transform your healthcare operations.",
+        "link": {
+          "label": "Request Demo",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "groups",
+        "title": "Tailored Tech Solutions for Every Industry",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Across industries, we craft custom solutions designed to meet the specific needs of healthcare, telecom, finance, automotive, and retail. Our expertise ensures seamless integration and optimization of operations. From concept to execution, we deliver technology that empowers."
+          }
+        ],
+        "items": [
+          {
+            "title": "Programming languages",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Java"
+              },
+              {
+                "kind": "item",
+                "text": ".NET"
+              },
+              {
+                "kind": "item",
+                "text": "C++"
+              },
+              {
+                "kind": "item",
+                "text": "Python"
+              },
+              {
+                "kind": "item",
+                "text": "C#"
+              },
+              {
+                "kind": "item",
+                "text": "PHP"
+              }
+            ]
+          },
+          {
+            "title": "Platforms",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Office 365"
+              },
+              {
+                "kind": "item",
+                "text": "SPA Commerce"
+              },
+              {
+                "kind": "item",
+                "text": "SharePoint"
+              },
+              {
+                "kind": "item",
+                "text": "Salesforce"
+              },
+              {
+                "kind": "item",
+                "text": "Atlassian"
+              }
+            ]
+          },
+          {
+            "title": "Technologies",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Clo"
+              },
+              {
+                "kind": "item",
+                "text": "Machine Learning"
+              },
+              {
+                "kind": "item",
+                "text": "Internet of Things"
+              },
+              {
+                "kind": "item",
+                "text": "Augmented & Virtual Reality"
+              },
+              {
+                "kind": "item",
+                "text": "Cybersecurity"
+              },
+              {
+                "kind": "item",
+                "text": "Blockchain"
+              }
+            ]
+          },
+          {
+            "title": "Domains",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "Healthcare"
+              },
+              {
+                "kind": "item",
+                "text": "Telecom"
+              },
+              {
+                "kind": "item",
+                "text": "Financ"
+              },
+              {
+                "kind": "item",
+                "text": "Automotive"
+              },
+              {
+                "kind": "item",
+                "text": "Retail"
+              }
+            ]
+          }
+        ],
+        "tagline": "Proven expertise, industry knowledge, tailored results."
+      },
+      {
+        "kind": "groups",
+        "title": "Core technologies we use",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "As a specialist in custom healthcare software development, we leverage a comprehensive array of engineering tools and maintain an in-house R&D lab to explore and integrate the latest technologies."
+          }
+        ],
+        "items": [
+          {
+            "title": "Languages",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "c#"
+              },
+              {
+                "kind": "item",
+                "text": "Java"
+              },
+              {
+                "kind": "item",
+                "text": "C++"
+              },
+              {
+                "kind": "item",
+                "text": "PHP"
+              },
+              {
+                "kind": "item",
+                "text": "Python"
+              },
+              {
+                "kind": "item",
+                "text": "C"
+              },
+              {
+                "kind": "item",
+                "text": "Ruby"
+              },
+              {
+                "kind": "item",
+                "text": "JavaScript"
+              }
+            ]
+          },
+          {
+            "title": "Mobile Technologies",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "iOS [Swift/ Objective C]"
+              },
+              {
+                "kind": "item",
+                "text": "Flutter"
+              },
+              {
+                "kind": "item",
+                "text": "Xamarin"
+              },
+              {
+                "kind": "item",
+                "text": "React Native"
+              },
+              {
+                "kind": "item",
+                "text": "Android [Kotlin/ Java]"
+              },
+              {
+                "kind": "item",
+                "text": "Kotlin Multiplatform Mobile [KMM]"
+              }
+            ]
+          }
+        ],
+        "tagline": "Leveraging cutting-edge tools, integrating innovative technologies, delivering reliable solutions"
+      },
+      {
+        "kind": "projects",
+        "title": "Related work",
+        "related": true,
+        "items": [
+          {
+            "title": "Climate impact mapping system",
+            "href": "https://www.kaz.com.bd/our-work/oxfam-bangladesh",
+            "copy": "Learn how Kaz built a spatial platform that visualizes 50,000+ climate data points to document loss, damage, and drive policy advocacy.",
+            "image": {
+              "src": "industries/healthcare-36-project-0.webp",
+              "alt": ""
+            },
+            "category": "GeoDataTech"
+          },
+          {
+            "title": "An AI-powered crop protection platform",
+            "href": "https://www.kaz.com.bd/lms-development-company",
+            "copy": "Learn how Kaz partnered with Virus Shield Biosciences to build PlantGuard AI, a drone-based solution that detects crop viruses early and guides targeted pesticide use.",
+            "image": {
+              "src": "industries/healthcare-36-project-1.webp",
+              "alt": ""
+            },
+            "category": "Agritech"
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/manufacturing": {
+    "title": "Manufacturing",
+    "pageTitle": "Manufacturing Software | IoT, Automation & Analytics | Kaz",
+    "description": "Kaz delivers innovative manufacturing software solutions, including ERP systems, IoT integration, smart factory platforms, and automation tools to boost efficiency, reduce downtime by up to 35%,",
+    "hero": {
+      "src": "industries/manufacturing-hero.webp",
+      "alt": ""
+    },
+    "sections": [
+      {
+        "kind": "facts",
+        "title": "Innovative Software Solutions Powering Modern Manufacturing",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "For over two decades, we've been at the forefront of transforming manufacturing businesses with cutting-edge software. Our solutions are built to drive efficiency, streamline operations, and optimize production—empowering manufacturers to stay ahead in a rapidly evolving landscape."
+          }
+        ],
+        "facts": [
+          {
+            "kind": "text",
+            "text": "20+ years in enterprise software development",
+            "emphasis": "20+"
+          },
+          {
+            "kind": "text",
+            "text": "Expertise in integrating IOT, robotics, AI into manufacturing processes",
+            "emphasis": "IOT, robotics, AI"
+          },
+          {
+            "kind": "text",
+            "text": "Reduced production downtime by up to 35% for our clients",
+            "emphasis": "35%"
+          },
+          {
+            "kind": "text",
+            "text": "Successful implementation of ERP systems in 15+ countries",
+            "emphasis": "15+"
+          },
+          {
+            "kind": "text",
+            "text": "Award-winning solutions tailored to the manufacturing industry",
+            "emphasis": "manufacturing"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Platforms We Work With",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Software solutions are built across a range of industries using leading platforms, alongside hands-on experience with specialized technologies to address specific business needs."
+          }
+        ],
+        "photos": [],
+        "diagrams": [],
+        "logos": [
+          {
+            "src": "industries/manufacturing-5-0.webp",
+            "alt": "oracle  studio"
+          },
+          {
+            "src": "industries/manufacturing-5-1.webp",
+            "alt": "odoo"
+          },
+          {
+            "src": "industries/manufacturing-5-2.webp",
+            "alt": "dynamic"
+          },
+          {
+            "src": "industries/manufacturing-5-3.webp",
+            "alt": "salesforce"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Empower your factory with smarter, faster solutions. Ready for next-level automation?",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "features",
+        "title": "Driving Efficiency with Technology",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Manufacturing is evolving, and our software solutions ensure you're not left behind. By integrating modern technology, we help you automate, optimize, and revolutionize your production lines—so you can focus on innovation."
+          }
+        ],
+        "items": [
+          {
+            "title": "Smart Factory",
+            "copy": "Connect machines, systems, and people for seamless, real-time production monitoring.",
+            "image": {
+              "src": "industries/manufacturing-10-feature-0.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "IoT Integration",
+            "copy": "Turn data into actionable insights by linking IoT devices to your manufacturing systems.",
+            "image": {
+              "src": "industries/manufacturing-10-feature-1.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "ERP Systems",
+            "copy": "Manage resources efficiently with tailored ERP solutions for manufacturing operations.",
+            "image": {
+              "src": "industries/manufacturing-10-feature-2.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Automation Tools",
+            "copy": "Automate routine tasks to reduce errors, cut costs, and boost production speed.",
+            "image": {
+              "src": "industries/fintech-11-feature-3.webp",
+              "alt": ""
+            }
+          }
+        ],
+        "tagline": "Smarter processes, streamlined workflows, enhanced production efficiency."
+      },
+      {
+        "kind": "metrics",
+        "title": "Manufacturing market overview",
+        "rows": [],
+        "items": [
+          {
+            "value": "$14.85T",
+            "label": "Estimated global manufacturing market size in 2025",
+            "credit": "Coherent Market Insights"
+          },
+          {
+            "value": "4.9%",
+            "label": "Projected annual global manufacturing growth from 2025 to 2032",
+            "credit": "Persistence Market Research"
+          },
+          {
+            "value": "$139.5B",
+            "label": "Expected global smart-manufacturing software market size by 2025",
+            "credit": "Fortune Business Insights"
+          }
+        ]
+      },
+      {
+        "kind": "projects",
+        "title": "Client spotlight: selected work",
+        "related": false,
+        "items": [
+          {
+            "title": "Community development MIS",
+            "href": "https://www.kaz.com.bd/our-work/world-vision-bangladesh",
+            "copy": "A visual learning and monitoring tool powering field operations with digital reporting, behavior-change tracking, and program performance dashboards.",
+            "image": {
+              "src": "industries/manufacturing-14-project-0.webp",
+              "alt": ""
+            },
+            "category": "NGO / Development",
+            "value": "50,000+",
+            "label": "beneficiaries tracked across districts"
+          },
+          {
+            "title": "Humanitarian monitoring system",
+            "href": "https://www.kaz.com.bd/portfolio/care-bangladesh",
+            "copy": "A multi-program platform integrating DIP/IPTT, real-time dashboards, offline tools, and program-specific workflows — improving execution speed by 60%.",
+            "image": {
+              "src": "industries/manufacturing-14-project-1.webp",
+              "alt": ""
+            },
+            "category": "NGO / Humanitarian",
+            "value": "100,000+",
+            "label": "beneficiaries unified under one MIS"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Join the future of manufacturing with award-winning solutions. Ready to optimize performance?",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      }
+    ]
+  },
+  "/industries/ngo": {
+    "title": "NGO",
+    "pageTitle": "Trusted NGO Software Partner | UNICEF, OXFAM & More | Kaz",
+    "description": "Systems designed to support donor reporting, regulatory alignment, secure data handling, and long-term operational stability.",
+    "hero": {
+      "src": "industries/ngo-hero.webp",
+      "alt": ""
+    },
+    "sections": [
+      {
+        "kind": "metrics",
+        "title": "Our Global NGO Impact",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "We provide scalable solutions for leading NGOs and humanitarian organizations, helping them streamline operations and expand their reach."
+          }
+        ],
+        "items": [
+          {
+            "value": "10+",
+            "label": "projects delivered for NGOs, boosting efficiency and impact."
+          },
+          {
+            "value": "78%",
+            "label": "increase in resource efficiency for NGOs."
+          },
+          {
+            "value": "250,000+",
+            "label": "individuals positively impacted in vulnerable communities."
+          },
+          {
+            "value": "35%",
+            "label": "expansion in NGO outreach."
+          },
+          {
+            "value": "$3M+",
+            "label": "managed in NGO funds for key programs."
+          },
+          {
+            "value": "20%",
+            "label": "reduction in operational costs for NGO"
+          }
+        ],
+        "tagline": "Global solutions, measurable impact, lasting change."
+      },
+      {
+        "kind": "editorial",
+        "title": "Essential Features for NGO Management Software",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "The solutions we build for NGOs are designed to support transparency, operational stability, regulatory alignment, and long-term scalability, helping organizations manage programs and data with confidence."
+          },
+          {
+            "kind": "heading",
+            "text": "Ensuring Compliance"
+          },
+          {
+            "kind": "text",
+            "text": "We work with nonprofit and social impact organizations to design systems that support regulatory requirements, donor expectations, and internal governance. Our approach focuses on clarity, accountability, and smooth alignment with existing processes."
+          },
+          {
+            "kind": "text",
+            "text": "Key Compliance Services:"
+          },
+          {
+            "kind": "item",
+            "text": "Review of data handling and reporting practices"
+          },
+          {
+            "kind": "item",
+            "text": "Validation of controls and approval workflows"
+          },
+          {
+            "kind": "item",
+            "text": "Security assessments and risk identification"
+          },
+          {
+            "kind": "item",
+            "text": "Pre-audit reporting with clear, actionable insights"
+          }
+        ],
+        "photos": [],
+        "diagrams": [],
+        "logos": [
+          {
+            "src": "industries/ngo-5-0.webp",
+            "alt": "ngo-1"
+          },
+          {
+            "src": "industries/ngo-5-1.webp",
+            "alt": "ngo-2"
+          },
+          {
+            "src": "industries/ngo-5-2.webp",
+            "alt": "ngo-3"
+          },
+          {
+            "src": "industries/ngo-5-3.webp",
+            "alt": "ngo-10"
+          },
+          {
+            "src": "industries/ngo-5-4.webp",
+            "alt": "ngo-4"
+          },
+          {
+            "src": "industries/ngo-5-5.webp",
+            "alt": "ngo-6"
+          },
+          {
+            "src": "industries/ngo-5-6.webp",
+            "alt": "ngo-5"
+          },
+          {
+            "src": "industries/ngo-5-7.webp",
+            "alt": "pkcs"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "editorial",
+        "title": "Strengthen and streamline nonprofit operations",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Our solutions help NGOs improve service delivery, manage data responsibly, reduce operational risk, and streamline internal processes. By supporting informed decision-making and efficient workflows, we enable organizations to focus more on impact and less on complexity."
+          }
+        ],
+        "photos": [],
+        "diagrams": [],
+        "logos": [],
+        "links": []
+      },
+      {
+        "kind": "editorial",
+        "title": "",
+        "rows": [],
+        "photos": [],
+        "diagrams": [],
+        "logos": [
+          {
+            "src": "industries/ngo-8-0.webp",
+            "alt": "World_Bank-Logo"
+          },
+          {
+            "src": "industries/ngo-8-1.webp",
+            "alt": "oxfam logo"
+          },
+          {
+            "src": "industries/ngo-8-2.webp",
+            "alt": "unicef"
+          },
+          {
+            "src": "industries/ngo-8-3.webp",
+            "alt": "ngo-7"
+          },
+          {
+            "src": "industries/ngo-8-4.webp",
+            "alt": "care"
+          },
+          {
+            "src": "industries/ngo-8-5.webp",
+            "alt": "good neighbours"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "highlight",
+        "value": "100K+",
+        "copy": "CARE Bangladesh’s DFAT IV MIS unified multiple humanitarian programs into one platform, onboarding 100,000+ users and enabling 60% faster execution across Rohingya and host community operations.",
+        "image": {
+          "src": "industries/ngo-10-mark.webp",
+          "alt": "care"
+        }
+      },
+      {
+        "kind": "action",
+        "title": "Revolutionize Your Resource Management and Outreach Efforts!",
+        "link": {
+          "label": "Discover How",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "projects",
+        "title": "NGO case studies",
+        "related": false,
+        "items": [
+          {
+            "title": "A paperless MIS for NGOs",
+            "href": "https://www.kaz.com.bd/our-work/good-neighbours",
+            "copy": "Find out how Kaz transformed Good Neighbors Bangladesh’s operations with a digital MIS for activity tracking, budgeting, and monitoring.",
+            "image": {
+              "src": "industries/good-neighbours-case.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Centralized humanitarian MIS",
+            "href": "https://www.kaz.com.bd/portfolio/care-bangladesh",
+            "copy": "Learn how Kaz built a unified platform tracking 100,000+ beneficiaries and projects, improving response speed and cutting execution delays by 60%.",
+            "image": {
+              "src": "industries/care-bangladesh-case.webp",
+              "alt": ""
+            }
+          }
+        ]
+      },
+      {
+        "kind": "projects",
+        "title": "Client spotlight: selected work",
+        "related": false,
+        "items": [
+          {
+            "title": "AI speaking coach",
+            "href": "https://www.kaz.com.bd/our-work/bandscore9",
+            "copy": "A full IELTS ecosystem with speech scoring, mock tests, analytics, lessons, tutor booking, and anonymous global speaking rooms.",
+            "image": {
+              "src": "industries/ngo-14-project-0.webp",
+              "alt": ""
+            },
+            "category": "EdTech / AI Learning",
+            "value": "60,000+",
+            "label": "AI-evaluated speaking tests completed"
+          },
+          {
+            "title": "Climate project tracker",
+            "href": "https://www.kaz.com.bd/our-work/pksf",
+            "copy": "A multi-partner system unifying workflows, fund control, role-based access, and impact logging — achieving $3M+ in operational savings.",
+            "image": {
+              "src": "industries/edtech-19-project-1.webp",
+              "alt": ""
+            },
+            "category": "ClimateTech / NGO",
+            "value": "50,000+",
+            "label": "beneficiaries tracked in real time"
+          }
+        ]
+      },
+      {
+        "kind": "metrics",
+        "title": "NGO and humanitarian sector overview",
+        "rows": [],
+        "items": [
+          {
+            "value": "$220B+",
+            "label": "Annual official development assistance from DAC donor countries",
+            "credit": "OECD Development Assistance Committee (DAC)"
+          },
+          {
+            "value": "300M+",
+            "label": "People projected to require humanitarian assistance and protection",
+            "credit": "UN Office for the Coordination of Humanitarian Affairs (OCHA)"
+          },
+          {
+            "value": "82%",
+            "label": "Surveyed NGOs using digital tools in operations and outreach",
+            "credit": "Tencent & China Internet Development Foundation"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Enhance Your NGO’s Reach and Effectiveness to Drive Change!",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "projects",
+        "title": "Related work",
+        "related": true,
+        "items": [
+          {
+            "title": "A large-scale training MIS",
+            "href": "https://www.kaz.com.bd/our-work/swiss-contact",
+            "copy": "See how Kaz developed Swisscontact’s B-SkillFUL MIS, managing 40,000 trainees, training providers, and donor reporting.",
+            "image": {
+              "src": "industries/ngo-20-project-0.webp",
+              "alt": ""
+            },
+            "category": "Training"
+          },
+          {
+            "title": "A first VR shooting game",
+            "href": "https://www.kaz.com.bd/portfolio/htc-vive",
+            "copy": "Read about Kaz’s first VR project — building a Unity-based shooter for HTC VIVE, with new lessons in immersive UX.",
+            "image": {
+              "src": "industries/ngo-20-project-1.webp",
+              "alt": ""
+            },
+            "category": "VR"
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/publishing": {
+    "title": "Publishing",
+    "pageTitle": "Digital Publishing Solutions | CMS & Workflow Automation",
+    "description": "Two decades of experience delivering platforms that improve editorial workflows, accelerate distribution, and strengthen audience connections.",
+    "hero": {
+      "src": "industries/publishing-hero.webp",
+      "alt": ""
+    },
+    "sections": [
+      {
+        "kind": "facts",
+        "title": "Innovative Solutions for Modern Publishing",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "In a content-driven world, our software solutions help modern publishers manage, distribute, and grow their digital content more effectively. With years of hands-on experience, we support streamlined workflows, structured content management, and meaningful reader engagement."
+          }
+        ],
+        "facts": [
+          {
+            "kind": "text",
+            "text": "20+ years in developing software for the publishing industry",
+            "emphasis": "20+"
+          },
+          {
+            "kind": "text",
+            "text": "Expertise in digital asset management and distribution systems"
+          },
+          {
+            "kind": "text",
+            "text": "Enhanced content delivery speed by up to 50%",
+            "emphasis": "50%"
+          },
+          {
+            "kind": "text",
+            "text": "Successful integration with various publishing platforms",
+            "emphasis": "publishing"
+          },
+          {
+            "kind": "text",
+            "text": "Proven solutions for both print and digital media"
+          },
+          {
+            "kind": "text",
+            "text": "Award-winning tools for content creation and collaboration"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Platforms We Work With",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Kaz Software supports publishers by using proven platforms to simplify workflows and improve content management. We also build specialized solutions that address the unique needs of publishers in today’s evolving digital environment."
+          }
+        ],
+        "photos": [],
+        "diagrams": [],
+        "logos": [
+          {
+            "src": "industries/publishing-5-0.webp",
+            "alt": "publishing-1"
+          },
+          {
+            "src": "industries/publishing-5-1.webp",
+            "alt": "publishing-2"
+          },
+          {
+            "src": "industries/publishing-5-2.webp",
+            "alt": "publishing-4"
+          },
+          {
+            "src": "industries/publishing-5-3.webp",
+            "alt": "publishing-5"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Transform your publishing processes with innovative solutions. Ready to enhance your content management?",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "features",
+        "title": "Empowering Publishers with Cutting-Edge Technology",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Our innovative solutions are tailored to meet the unique challenges of the publishing industry. By leveraging technology, we help you improve workflows, enhance collaboration, and reach wider audiences."
+          }
+        ],
+        "items": [
+          {
+            "title": "Content Management Systems",
+            "copy": "Efficiently manage and organize your digital content.",
+            "image": {
+              "src": "industries/publishing-10-feature-0.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Digital Distribution Platforms",
+            "copy": "Seamlessly distribute content across multiple channels.",
+            "image": {
+              "src": "industries/publishing-10-feature-1.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Collaborative Tools",
+            "copy": "Enhance teamwork and communication among content creators.",
+            "image": {
+              "src": "industries/publishing-10-feature-2.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Analytics and Insights",
+            "copy": "Gain valuable insights into reader engagement and preferences.",
+            "image": {
+              "src": "industries/publishing-10-feature-3.webp",
+              "alt": ""
+            }
+          }
+        ],
+        "tagline": "Streamlined workflows, enhanced content delivery, improved audience engagement."
+      },
+      {
+        "kind": "metrics",
+        "title": "Publishing market overview",
+        "rows": [],
+        "items": [
+          {
+            "value": "$267B",
+            "label": "Estimated global publishing market value across books, digital platforms, and print",
+            "credit": "Statista"
+          },
+          {
+            "value": "$122B",
+            "label": "Global book-publishing sector value driven by digital formats and online distribution",
+            "credit": "PwC Global Entertainment & Media Outlook"
+          },
+          {
+            "value": "60%",
+            "label": "Global publishing revenue from digital channels and online content platforms",
+            "credit": "International Publishers Association (IPA)"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Boost reader engagement with tailored digital strategies. Want to optimize your content distribution?",
+        "link": {
+          "label": "Explore Now",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "projects",
+        "title": "Client spotlight",
+        "related": false,
+        "items": [
+          {
+            "title": "Sanitation operations system",
+            "href": "https://www.kaz.com.bd/our-work/oxfam-bangladesh-refugee-sanitation",
+            "copy": "An AI-powered platform forecasting desludging needs, guiding field teams, and improving WASH service quality for 10,000+ camp residents.",
+            "image": {
+              "src": "industries/healthcare-28-project-0.webp",
+              "alt": ""
+            },
+            "category": "Humanitarian / WASH Tech",
+            "value": "15,000+",
+            "label": "latrines monitored with AI predictions"
+          },
+          {
+            "title": "Youth learning tracker",
+            "href": "https://www.kaz.com.bd/our-work/unicef-alternative-learning",
+            "copy": "A scalable system with offline field apps, participant pathways, employment mapping, and dashboards — engineered to grow to 100,000+ learners.",
+            "image": {
+              "src": "industries/healthcare-28-project-1.webp",
+              "alt": ""
+            },
+            "category": "EdTech / NGO",
+            "value": "25,000+",
+            "label": "youth monitored in real time"
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/start-up": {
+    "title": "Startup",
+    "pageTitle": "MVP Development for Startups | Agile & Affordable | Kaz",
+    "description": "Discover tailored software development for small business solutions that boost efficiency and elevate your startup's growth.",
+    "hero": {
+      "src": "industries/start-up-hero.webp",
+      "alt": ""
+    },
+    "sections": [
+      {
+        "kind": "metrics",
+        "title": "Startup ecosystem market overview",
+        "rows": [],
+        "items": [
+          {
+            "value": "$3.8T",
+            "label": "Estimated annual value created by the global startup economy",
+            "credit": "Startup Genome"
+          },
+          {
+            "value": "1,200+",
+            "label": "Unicorn-stage startups worldwide across technology and digital sectors",
+            "credit": "CB Insights"
+          },
+          {
+            "value": "40%",
+            "label": "Global venture funding concentrated in emerging tech markets across the Middle East, Asia, and Africa",
+            "credit": "KPMG Venture Pulse"
+          }
+        ]
+      },
+      {
+        "kind": "metrics",
+        "title": "Add rocket fuel to your dream idea",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Faster launches, higher funding, greater growth, proven results."
+          },
+          {
+            "kind": "text",
+            "text": "With years of experience supporting startups across industries, we deliver impactful results that help your business scale. Thanks to our tailored tech and strategic expertise, we’ve seen startups grow and thrive from MVP to full-fledged solutions."
+          }
+        ],
+        "items": [
+          {
+            "value": "85%",
+            "label": "of our startup clients secure funding within the first year."
+          },
+          {
+            "value": "70%",
+            "label": "reduction in development costs with our custom solutions."
+          },
+          {
+            "value": "60%",
+            "label": "faster time-to-market for MVP launches."
+          },
+          {
+            "value": "95%",
+            "label": "satisfaction rate among startup founders."
+          },
+          {
+            "value": "50%",
+            "label": "average increase in user retention within 6 months."
+          },
+          {
+            "value": "40%",
+            "label": "increase in revenue growth for our startup partners."
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Technologies",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Kaz Software works with a full spectrum of modern technologies to build scalable, secure, and future-ready solutions. From frontend to backend, mobile to cloud, we use the stacks that power the world’s most successful digital products."
+          }
+        ],
+        "photos": [],
+        "diagrams": [
+          {
+            "src": "industries/healthcare-7-0.webp",
+            "alt": "Java, Kotlin, Laravel, HTML5, CSS3, Android, Xamarin, iOS, Ruby on Rails, JavaScript, Python, Swift, React, .NET, C++, Azure, Node.js, Flutter, and PostgreSQL."
+          }
+        ],
+        "logos": [],
+        "links": []
+      },
+      {
+        "kind": "editorial",
+        "title": "Startup advantages",
+        "rows": [],
+        "photos": [],
+        "diagrams": [],
+        "logos": [],
+        "links": [],
+        "topics": [
+          "Advantages, background & structure",
+          "Fast implementation",
+          "Intuitive handling",
+          "Efficient management & planning",
+          "Fast ROI",
+          "Flexibility, scalability & growth"
+        ]
+      },
+      {
+        "kind": "features",
+        "title": "Our industry expertise in startup success",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "We’ve partnered with innovators across industries, bringing their startup visions to life with cutting-edge tech and strategic insights. Here are some examples of projects we’ve kick-started, tailored for success."
+          }
+        ],
+        "items": [
+          {
+            "title": "Farm Delivery",
+            "copy": "Connecting local farmers directly with consumers, ensuring fresh produce with minimal delays.",
+            "image": {
+              "src": "industries/start-up-12-feature-0.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Mobile Car Service",
+            "copy": "Users can schedule car repairs or servicing with mechanics that come directly to their location.",
+            "image": {
+              "src": "industries/start-up-12-feature-1.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Fitness Coaching",
+            "copy": "Offering personalized training plans and real-time feedback for fitness enthusiasts and professional athletes.",
+            "image": {
+              "src": "industries/start-up-12-feature-2.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Event Ticketing",
+            "copy": "Simplifying ticket sales and event management for organizers, with seamless customer interaction.",
+            "image": {
+              "src": "industries/start-up-12-feature-3.webp",
+              "alt": ""
+            }
+          }
+        ],
+        "tagline": "We deliver results with speed, precision, and proven industry knowledge."
+      },
+      {
+        "kind": "action",
+        "title": "Ignite your startup journey with us! Transform your vision into a thriving venture today!",
+        "link": {
+          "label": "Launch Now",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "highlight",
+        "value": "$3.5B+",
+        "copy": "Saudi Arabia's startup ecosystem attracted over $3.5 billion in funding last year, with companies like STC Pay leading the region’s rapid digital transformation.",
+        "image": {
+          "src": "industries/start-up-16-mark.webp",
+          "alt": "Startup"
+        }
+      },
+      {
+        "kind": "groups",
+        "title": "Discover more of our startup solutions",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Explore how our tailored startup solutions can propel your business from concept to success. We offer comprehensive strategies, advanced tech integration, strategic growth plans, and funding opportunities to help you achieve your entrepreneurial goals. Dive into our offerings and discover how we can support your startup journey."
+          }
+        ],
+        "layout": "lineup",
+        "items": [
+          {
+            "title": "Comprehensive Launch Strategies",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Kickstart your startup with our tailored launch strategies, designed to provide a solid foundation and ensure a successful entry into the market."
+              }
+            ]
+          },
+          {
+            "title": "Funding and Investment Opportunities",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Learn how we facilitate access to essential funding and investment opportunities to support and expand your startup’s potential."
+              }
+            ]
+          },
+          {
+            "title": "Advanced Technology Integration",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Explore our advanced technology solutions that offer seamless integration and support for your startup’s specific needs and goals."
+              }
+            ]
+          },
+          {
+            "title": "Strategic Growth Solutions",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Access our growth strategies and tools to accelerate your startup’s development and scale it efficiently in a competitive landscape."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Engineering Excellence",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Challenging projects with room to grow and learn."
+          }
+        ],
+        "photos": [],
+        "diagrams": [],
+        "logos": [
+          {
+            "src": "industries/healthcare-12-5.webp",
+            "alt": "Glassdoor_Logo"
+          }
+        ],
+        "links": []
+      },
+      {
+        "kind": "action",
+        "title": "Turn your idea into a thriving reality! connectivity. Empower your startup with innovative strategies and support!",
+        "link": {
+          "label": "Start Boldly",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "projects",
+        "title": "Client spotlight: selected work",
+        "related": false,
+        "items": [
+          {
+            "title": "Digital platform for P1ston",
+            "href": "https://www.kaz.com.bd/our-work/p1ston",
+            "copy": "We partnered with P1ston to build a highly scalable digital platform aimed at reinventing an inefficient sector. Using .NET Core, Node.js, and React on AWS with serverless and microservices architecture, our team ensured rapid deployment and adaptability. This solution allowed P1ston to process millions of transactions seamlessly, driving significant operational improvements.",
+            "image": {
+              "src": "industries/start-up-24-project-0.webp",
+              "alt": ""
+            },
+            "category": "Digital Platform",
+            "value": "3mn",
+            "label": "transactions processed"
+          },
+          {
+            "title": "Treaty database platform for QFC",
+            "href": "https://www.kaz.com.bd/our-work/qfc",
+            "copy": "We collaborated with QFC to develop a comprehensive web application for their treaty database. Using Angular.js, we created a responsive front end, paired with a robust back-end for publishing. Our team digitized over 1,500 treaty documents and ensured continuous updates and content management, helping QFC provide seamless access to critical tax treaties and documents.",
+            "image": {
+              "src": "industries/start-up-24-project-1.webp",
+              "alt": ""
+            },
+            "category": "Website + Database",
+            "value": "1500+",
+            "label": "documents digitized"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Accelerate your path to success with our expertise! Unleash your startup’s potential and make an impact!",
+        "link": {
+          "label": "Go Live",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "groups",
+        "title": "Core technologies we use",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "As a specialist in custom healthcare software development, we leverage a comprehensive array of engineering tools and maintain an in-house R&D lab to explore and integrate the latest technologies."
+          }
+        ],
+        "items": [
+          {
+            "title": "Languages",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "c#"
+              },
+              {
+                "kind": "item",
+                "text": "Java"
+              },
+              {
+                "kind": "item",
+                "text": "C++"
+              },
+              {
+                "kind": "item",
+                "text": "PHP"
+              },
+              {
+                "kind": "item",
+                "text": "Python"
+              },
+              {
+                "kind": "item",
+                "text": "C"
+              },
+              {
+                "kind": "item",
+                "text": "Ruby"
+              },
+              {
+                "kind": "item",
+                "text": "JavaScript"
+              }
+            ]
+          },
+          {
+            "title": "Mobile Technologies",
+            "rows": [
+              {
+                "kind": "item",
+                "text": "iOS [Swift/ Objective C]"
+              },
+              {
+                "kind": "item",
+                "text": "Flutter"
+              },
+              {
+                "kind": "item",
+                "text": "Xamarin"
+              },
+              {
+                "kind": "item",
+                "text": "React Native"
+              },
+              {
+                "kind": "item",
+                "text": "Android [Kotlin/ Java]"
+              },
+              {
+                "kind": "item",
+                "text": "Kotlin Multiplatform Mobile [KMM]"
+              }
+            ]
+          }
+        ],
+        "tagline": "Leveraging cutting-edge tools, integrating innovative technologies, delivering reliable solutions"
+      },
+      {
+        "kind": "projects",
+        "title": "Related work",
+        "related": true,
+        "items": [
+          {
+            "title": "A large-scale training MIS",
+            "href": "https://www.kaz.com.bd/our-work/swiss-contact",
+            "copy": "See how Kaz developed Swisscontact’s B-SkillFUL MIS, managing 40,000 trainees, training providers, and donor reporting.",
+            "image": {
+              "src": "industries/ngo-20-project-0.webp",
+              "alt": ""
+            },
+            "category": "Training"
+          },
+          {
+            "title": "A first VR shooting game",
+            "href": "https://www.kaz.com.bd/portfolio/htc-vive",
+            "copy": "Read about Kaz’s first VR project — building a Unity-based shooter for HTC VIVE, with new lessons in immersive UX.",
+            "image": {
+              "src": "industries/ngo-20-project-1.webp",
+              "alt": ""
+            },
+            "category": "VR"
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/tax-trade": {
+    "title": "Tax & Trade",
+    "pageTitle": "Tax & Trade Software Solutions | Compliance & Regulatory | Kaz",
+    "description": "Custom tax & trade software: Regulatory compliance, automated reporting & VAT/sales tax management. 20+ years expertise serving global enterprises.",
+    "hero": {
+      "src": "industries/tax-trade-hero.webp",
+      "alt": ""
+    },
+    "sections": [
+      {
+        "kind": "metrics",
+        "title": "Tax & trade software market overview",
+        "rows": [],
+        "items": [
+          {
+            "value": "$34.4B",
+            "label": "Global tax tech market size in 2024",
+            "credit": "Data Bridge Market Research"
+          },
+          {
+            "value": "12.1%",
+            "label": "Projected annual global tax tech market growth from 2024 to 2032",
+            "credit": "Data Bridge Market Research"
+          },
+          {
+            "value": "69%",
+            "label": "Survey respondents using third-party tax software and cloud-based tax solutions",
+            "credit": "Deloitte"
+          }
+        ]
+      },
+      {
+        "kind": "facts",
+        "title": "Unparalleled accuracy and efficiency for tax professionals",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Experience effortless tax filing with Kaz Software. Our platform simplifies the process, helping you save time and cut down on accountancy fees. With our user-friendly tools and precise calculations, you’ll streamline your tax tasks and maximize savings. Try us for free and see how easy tax filing can be!"
+          }
+        ],
+        "tagline": "Effortless filing, cost-effective, time-saving",
+        "facts": [
+          {
+            "kind": "text",
+            "text": "Over 20 Years of Unmatched Tax Expertise",
+            "emphasis": "Over 20 Years"
+          },
+          {
+            "kind": "text",
+            "text": "99% Client Retention in Tax Solutions",
+            "emphasis": "99% Client"
+          },
+          {
+            "kind": "text",
+            "text": "100+ Tax Projects Delivered Successfully",
+            "emphasis": "100+"
+          },
+          {
+            "kind": "text",
+            "text": "10,000+ Hours Dedicated to Tax Consultation",
+            "emphasis": "10,000+"
+          },
+          {
+            "kind": "text",
+            "text": "Achieving 35% Average Tax Savings for Clients",
+            "emphasis": "35% Average"
+          },
+          {
+            "kind": "text",
+            "text": "Serving Clients in Over 50 Countries Worldwide",
+            "emphasis": "Over 50 Countries"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Industries we empower with tax solutions",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "We’ve partnered with a diverse range of industries, delivering tailored tax software that simplifies compliance, maximizes savings, and ensures seamless integration with existing systems."
+          }
+        ],
+        "photos": [
+          {
+            "src": "industries/tax-trade-7-0.webp",
+            "alt": ""
+          }
+        ],
+        "diagrams": [],
+        "logos": [],
+        "links": [],
+        "tagline": "Tax solutions, tailored precision, global reach",
+        "topics": [
+          "Banking & Finance",
+          "Retail & eCommerce",
+          "Manufacturing",
+          "Healthcare",
+          "Real Estate",
+          "Energy & Utilities",
+          "Transportation & Logistics",
+          "Tech & Software Development"
+        ]
+      },
+      {
+        "kind": "highlight",
+        "value": "100k+",
+        "copy": "RegAnalytics streamlines regulatory oversight for over 100,000 transactions, helping enterprises modernize tax and trade compliance with automated data intelligence.",
+        "image": {
+          "src": "industries/tax-trade-9-mark.webp",
+          "alt": "reganalytics-logo-black"
+        }
+      },
+      {
+        "kind": "features",
+        "title": "Unlock Tax Solutions for Every Need",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Streamline your tax processes with tailored digital services designed to enhance accuracy, compliance, and efficiency. Simplify tax filing, reporting, and management with our expert-driven solutions."
+          }
+        ],
+        "items": [
+          {
+            "title": "Corporate Finance",
+            "copy": "Essential for managing complex tax filings and compliance across multiple jurisdictions.",
+            "image": {
+              "src": "industries/tax-trade-12-feature-0.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Retail and eCommerce",
+            "copy": "Crucial for handling sales tax, VAT, and cross-border transactions efficiently.",
+            "image": {
+              "src": "industries/tax-trade-12-feature-1.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Healthcare Providers",
+            "copy": "Needed for accurate tax reporting and compliance amidst complex regulations.",
+            "image": {
+              "src": "industries/healthcare-10-feature-2.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Real Estate",
+            "copy": "Key for managing property taxes, deductions, and investment-related tax obligations.",
+            "image": {
+              "src": "industries/tax-trade-12-feature-3.webp",
+              "alt": ""
+            }
+          }
+        ],
+        "tagline": "Efficient, precise, transformative"
+      },
+      {
+        "kind": "groups",
+        "title": "Streamlined tax & trade solutions",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Our meticulous process ensures your tax and trade operations are optimized at every stage, from validation to deployment. We tailor solutions that meet compliance standards, secure your data, and deliver long-term efficiency."
+          }
+        ],
+        "items": [
+          {
+            "title": "Validate",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Ensure all tax and trade data is accurate, compliant, and up to date."
+              }
+            ]
+          },
+          {
+            "title": "Plan",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Outline the project scope, timelines, and resource allocation with precision."
+              }
+            ]
+          },
+          {
+            "title": "Design",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Craft tailored solutions, aligning with tax regulations and trade requirements."
+              }
+            ]
+          },
+          {
+            "title": "Develop and Test",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Build robust systems, rigorously tested for functionality and compliance."
+              }
+            ]
+          },
+          {
+            "title": "Assess Security",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Evaluate data protection measures, ensuring confidentiality, integrity, and availability."
+              }
+            ]
+          },
+          {
+            "title": "Deploy and Maintain",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Launch the solution smoothly, with continuous monitoring and regular updates."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Revolutionize your industry's tax strategy today",
+        "link": {
+          "label": "Get Started",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "projects",
+        "title": "Client spotlight: selected work",
+        "related": false,
+        "items": [
+          {
+            "title": "Emergency response system",
+            "href": "https://www.kaz.com.bd/our-work/the-british-red-cross",
+            "copy": "A national-scale humanitarian coordination platform enabling faster case intake, volunteer mobilization, and crisis reporting during peak emergency loads.",
+            "image": {
+              "src": "industries/tax-trade-18-project-0.webp",
+              "alt": ""
+            },
+            "category": "NGO / Humanitarian",
+            "value": "10,000+",
+            "label": "daily emergency case records managed"
+          },
+          {
+            "title": "Telecom commerce suite",
+            "href": "https://www.kaz.com.bd/our-work/thompson-reuters",
+            "copy": "A high-traffic telecom platform powering device sales, account services, analytics, and nationwide promotional scaling with zero downtime.",
+            "image": {
+              "src": "industries/tax-trade-18-project-1.webp",
+              "alt": ""
+            },
+            "category": "Telecom Digital",
+            "value": "1M+",
+            "label": "monthly active digital users"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Optimize compliance, unlock greater savings",
+        "link": {
+          "label": "Explore Now",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "projects",
+        "title": "Related work",
+        "related": true,
+        "items": [
+          {
+            "title": "A digital treaty database",
+            "href": "https://www.kaz.com.bd/our-work/qfc",
+            "copy": "Discover how Kaz built and maintains a responsive platform for QFC to digitize, search, and update international tax treaties.",
+            "image": {
+              "src": "industries/tax-trade-22-project-0.webp",
+              "alt": ""
+            },
+            "category": "Finance"
+          },
+          {
+            "title": "A gamified presentation platform",
+            "href": "https://www.kaz.com.bd/our-work/interacti",
+            "copy": "Learn how Kaz built iNTERACTi’s real-time system with quizzes, polls, and leaderboards to engage audiences at events and classrooms.",
+            "image": {
+              "src": "industries/tax-trade-22-project-1.webp",
+              "alt": ""
+            },
+            "category": "Events"
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/telecom": {
+    "title": "Telecom",
+    "pageTitle": "Telecom IT Solutions | Billing, CRM & Network Management | Kaz",
+    "description": "Custom telecom software for mobile operators. Network management, billing systems, CRM, VAS integration. Partner with 2nd largest telco in Bangladesh.",
+    "hero": {
+      "src": "industries/telecom-hero.webp",
+      "alt": ""
+    },
+    "sections": [
+      {
+        "kind": "facts",
+        "title": "Key facts at a glance",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "With over two decades of specialized experience in the telecom industry, our team is dedicated to delivering cutting-edge solutions that address the complex needs of modern networks. Partner with us for innovative and reliable telecom services."
+          }
+        ],
+        "facts": [
+          {
+            "kind": "text",
+            "text": "Trusted telecom development partner"
+          },
+          {
+            "kind": "text",
+            "text": "20+ years of industry expertise",
+            "emphasis": "20+"
+          },
+          {
+            "kind": "text",
+            "text": "10+ skilled telecom professionals",
+            "emphasis": "10+"
+          },
+          {
+            "kind": "text",
+            "text": "Swift project kick-offs (1–3 weeks)",
+            "emphasis": "Swift"
+          },
+          {
+            "kind": "text",
+            "text": "In-depth experience in network management and live-streaming"
+          },
+          {
+            "kind": "text",
+            "text": "Robi, an Axiata company, is a key partner (2nd largest telco in Bangladesh)",
+            "emphasis": "Robi,"
+          }
+        ]
+      },
+      {
+        "kind": "editorial",
+        "title": "Comprehensive Scope of Our Web Application Development",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "At Kaz Software, we cover every aspect of web application development with precision and creativity. Here's a snapshot of what our comprehensive services include."
+          },
+          {
+            "kind": "heading",
+            "text": "Telecom Inventory Software"
+          },
+          {
+            "kind": "text",
+            "text": "Our team designs platforms to manage the lifecycle of network assets and track their locations. This solution aids in monitoring equipment status, evaluating operational capacity, and optimizing procurement strategies."
+          },
+          {
+            "kind": "heading",
+            "text": "Telecom SLA Monitoring Software"
+          },
+          {
+            "kind": "text",
+            "text": "We build applications to maintain telecom service scope and parameters, aligning with SLAs. Our apps help monitor fulfillment and automatically alert you to issues that could impact SLA execution."
+          },
+          {
+            "kind": "heading",
+            "text": "Telecom Fault Management Software"
+          },
+          {
+            "kind": "text",
+            "text": "Our team designs platforms to manage the lifecycle of network assets and track their locations. This solution aids in monitoring equipment status, evaluating operational capacity, and optimizing procurement strategies."
+          }
+        ],
+        "photos": [
+          {
+            "src": "industries/telecom-5-0.webp",
+            "alt": ""
+          }
+        ],
+        "diagrams": [],
+        "logos": [],
+        "links": [],
+        "topics": [
+          "ISVs",
+          "Mobile carriers",
+          "Landline service providers",
+          "ISPs",
+          "VoIP service providers",
+          "Broadcasting companies"
+        ],
+        "tagline": "Tailored telecom solutions, seamless integration, exceptional service."
+      },
+      {
+        "kind": "action",
+        "title": "Discover seamless telecom solutions for uninterrupted connectivity. Empower your network for flawless performance.",
+        "link": {
+          "label": "Explore Now",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "features",
+        "title": "Unlock VAS and other Digital Dimensions",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Transform your core offerings by embracing new digital frontiers. Our expert team is here to help you design, integrate, and customize value-added services that seamlessly blend into your ecosystem, driving growth and innovation on your terms."
+          }
+        ],
+        "items": [
+          {
+            "title": "Mobile commerce",
+            "copy": "Integrate seamless shopping into your mobile platform to boost engagement and revenue.",
+            "image": {
+              "src": "industries/telecom-10-feature-0.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Online games",
+            "copy": "Offer immersive gaming to keep users entertained and connected worldwide.",
+            "image": {
+              "src": "industries/telecom-10-feature-1.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Live streaming",
+            "copy": "Deliver real-time content to engage your audience with dynamic broadcasts.",
+            "image": {
+              "src": "industries/telecom-10-feature-2.webp",
+              "alt": ""
+            }
+          },
+          {
+            "title": "Instant messaging",
+            "copy": "Enable secure, instant communication to keep users connected.",
+            "image": {
+              "src": "industries/telecom-10-feature-3.webp",
+              "alt": ""
+            }
+          }
+        ],
+        "tagline": "Expand possibilities, innovate effortlessly, amplify value."
+      },
+      {
+        "kind": "groups",
+        "title": "Explore more VAS opportunities",
+        "rows": [
+          {
+            "kind": "text",
+            "text": "Dive deeper into our value-added services to unlock even greater potential for your telecom offerings. These advanced features are designed to enrich your user experience, driving loyalty and maximizing revenue streams."
+          }
+        ],
+        "layout": "lineup",
+        "items": [
+          {
+            "title": "Mobile Payments",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Empower your users with secure and convenient payment options directly through their mobile devices, fostering trust and encouraging frequent transactions."
+              }
+            ]
+          },
+          {
+            "title": "Push Notifications",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Keep your users informed and engaged with timely, personalized alerts that drive interaction, increase app usage, and maintain a strong connection with your brand."
+              }
+            ]
+          },
+          {
+            "title": "Social Media Integration",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Seamlessly connect your platform with popular social media networks, enabling users to share experiences and engage with content in real-time, amplifying your reach."
+              }
+            ]
+          },
+          {
+            "title": "Video On Demand",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Offer instant access to a vast library of video content, providing users with tailored viewing experiences anytime, anywhere, enhancing customer satisfaction and retention."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "highlight",
+        "value": "100K+",
+        "copy": "Robi Axiata’s telecom eCommerce platform supports over 100,000 monthly active users, delivering high-availability digital services for SIM sales, bundles, and account management.",
+        "image": {
+          "src": "industries/telecom-14-mark.webp",
+          "alt": "telecom-robi"
+        }
+      },
+      {
+        "kind": "action",
+        "title": "Optimize your telecom operations for efficiency and growth. Maximize potential, and drive business success.",
+        "link": {
+          "label": "Start Transforming",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "metrics",
+        "title": "Telecom market overview",
+        "rows": [],
+        "items": [
+          {
+            "value": "5.6B+",
+            "label": "People connected to mobile services globally",
+            "credit": "GSMA"
+          },
+          {
+            "value": "$1.4T",
+            "label": "Estimated annual global mobile industry revenue",
+            "credit": "GSMA Intelligence"
+          },
+          {
+            "value": "70%",
+            "label": "Telecom operators accelerating transformation across cloud, eCommerce, and customer platforms",
+            "credit": "McKinsey & Company"
+          }
+        ]
+      },
+      {
+        "kind": "projects",
+        "title": "Client spotlight: selected work",
+        "related": false,
+        "items": [
+          {
+            "title": "Omnichannel furniture platform",
+            "href": "https://www.kaz.com.bd/portfolio/hatil",
+            "copy": "A web + mobile ecosystem with 360° views, room planner, order automation, and real-time delivery tracking — cutting manual processes by 40%.",
+            "image": {
+              "src": "industries/telecom-20-project-0.webp",
+              "alt": ""
+            },
+            "category": "RetailTech / Commerce",
+            "value": "100,000+",
+            "label": "monthly active digital shoppers"
+          },
+          {
+            "title": "Corporate eCommerce stack",
+            "href": "https://www.kaz.com.bd/our-work/berger-paints-corporate-website",
+            "copy": "A CMS-driven corporate and D2C platform enabling campaigns, secure dealer access, online sales, and enterprise-grade content governance.",
+            "image": {
+              "src": "industries/telecom-20-project-1.webp",
+              "alt": ""
+            },
+            "category": "RetailTech / Manufacturing",
+            "value": "1.2M+",
+            "label": "annual digital impressions"
+          }
+        ]
+      },
+      {
+        "kind": "action",
+        "title": "Elevate your network management with cutting-edge technology. Streamline operations, and boost service delivery.",
+        "link": {
+          "label": "Explore Now",
+          "href": "https://www.kaz.com.bd/contact"
+        }
+      },
+      {
+        "kind": "testimonial",
+        "title": "Advanced Technologies",
+        "rows": [
+          {
+            "kind": "item",
+            "text": "Telecom CRM: We create a centralized customer hub to boost marketing, sales, and support efforts, integrating Salesforce and SAP with custom features for managing contracts, subscriptions, and user rights.",
+            "emphasis": "Telecom CRM:"
+          },
+          {
+            "kind": "item",
+            "text": "Telecom Analytics Software: Our BI suites leverage big data and AI to provide insights into performance metrics, customer churn, and fraud risks, empowering data-driven decision-making.",
+            "emphasis": "Telecom Analytics Software:"
+          },
+          {
+            "kind": "item",
+            "text": "Telecom Billing Software: Our tailored billing solutions centralize payments, streamline subscriptions, and ensure compliance with industry standards, integrating seamlessly with multiple payment gateways.",
+            "emphasis": "Telecom Billing Software:"
+          },
+          {
+            "kind": "item",
+            "text": "Telecom Customer Portals: We develop device-agnostic portals with self-help and community features, reducing support workload and giving customers full control over their accounts and services.",
+            "emphasis": "Telecom Customer Portals:"
+          }
+        ],
+        "quote": "I've partnered with Kaz for over 10 years. They are my go-to for good reasons; quality code, great service, cost-effective, easy to work with.",
+        "label": "Customer Voice",
+        "name": "PJ Bellomo",
+        "credit": "Co-Founder & CEO, Piston, Inc.",
+        "image": {
+          "src": "industries/telecom-24-portrait.webp",
+          "alt": ""
+        },
+        "tagline": "Cutting-Edge Tech, Timeless Quality"
+      },
+      {
+        "kind": "groups",
+        "title": "Our Differentiators",
+        "rows": [],
+        "layout": "lineup",
+        "items": [
+          {
+            "title": "Scale",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "We have the capacity and experience to handle projects of any size, delivering consistent quality from proof-of-concept to enterprise-wide rollouts."
+              }
+            ]
+          },
+          {
+            "title": "Expertise",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "Our team combines deep technical skills with domain knowledge, ensuring solutions are not just functional but also strategically aligned."
+              }
+            ]
+          },
+          {
+            "title": "Transparency",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "We operate with clear communication, predictable timelines, and full visibility at every stage of the project."
+              }
+            ]
+          },
+          {
+            "title": "Flexibility",
+            "rows": [
+              {
+                "kind": "text",
+                "text": "From engagement models to delivery approaches, we adapt to your needs—ensuring the right fit for every partnership."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -258,42 +258,42 @@ function Industries() {
   return (
     <section id="industries" className="section surface" aria-labelledby="industries-title">
       <div className="wrap">
-        <div className="section-heading"><h2 id="industries-title">Industries we work in</h2></div>
+        <div className="section-heading"><h2 id="industries-title">Industries we work in</h2><a className="inline-link" href="./industries/">All industries <span className="link-arrow" aria-hidden="true">↗</span></a></div>
         <div className="tile-grid industry-grid" id="industry-list" data-mobile-limit="4" data-more-label="See more industries"><article className="tile industry">
-      <a className="tile-image" href="https://www.kaz.com.bd/industries/tax-trade" aria-label="Tax &amp; Trade →"><img src={asset('original/industries-01.webp')} alt="" decoding="async" loading="lazy" /></a>
-      <h3><a href="https://www.kaz.com.bd/industries/tax-trade">Tax &amp; Trade →</a></h3>
+      <a className="tile-image" href="./industries/tax-trade/" aria-label="Tax &amp; Trade →"><img src={asset('original/industries-01.webp')} alt="" decoding="async" loading="lazy" /></a>
+      <h3><a href="./industries/tax-trade/">Tax &amp; Trade →</a></h3>
       <p>Smarter systems for tax and trade compliance</p>
     </article><article className="tile industry">
-      <a className="tile-image" href="https://www.kaz.com.bd/industries/ngo" aria-label="NGO →"><img src={asset('original/industries-02.webp')} alt="" decoding="async" loading="lazy" /></a>
-      <h3><a href="https://www.kaz.com.bd/industries/ngo">NGO →</a></h3>
+      <a className="tile-image" href="./industries/ngo/" aria-label="NGO →"><img src={asset('original/industries-02.webp')} alt="" decoding="async" loading="lazy" /></a>
+      <h3><a href="./industries/ngo/">NGO →</a></h3>
       <p>Tech, and M&amp;E tools that amplifies impact</p>
     </article><article className="tile industry">
-      <a className="tile-image" href="https://www.kaz.com.bd/industries/manufacturing" aria-label="Manufacturing →"><img src={asset('original/industries-03.webp')} alt="" decoding="async" loading="lazy" /></a>
-      <h3><a href="https://www.kaz.com.bd/industries/manufacturing">Manufacturing →</a></h3>
+      <a className="tile-image" href="./industries/manufacturing/" aria-label="Manufacturing →"><img src={asset('original/industries-03.webp')} alt="" decoding="async" loading="lazy" /></a>
+      <h3><a href="./industries/manufacturing/">Manufacturing →</a></h3>
       <p>Solutions to manage manufacturing processes</p>
     </article><article className="tile industry">
-      <a className="tile-image" href="https://www.kaz.com.bd/industries/start-up" aria-label="Startup →"><img src={asset('original/industries-04.webp')} alt="" decoding="async" loading="lazy" /></a>
-      <h3><a href="https://www.kaz.com.bd/industries/start-up">Startup →</a></h3>
+      <a className="tile-image" href="./industries/start-up/" aria-label="Startup →"><img src={asset('original/industries-04.webp')} alt="" decoding="async" loading="lazy" /></a>
+      <h3><a href="./industries/start-up/">Startup →</a></h3>
       <p>Cost effective MVP development</p>
     </article><article className="tile industry">
-      <a className="tile-image" href="https://www.kaz.com.bd/technologies/ecommerce" aria-label="eCommerce →"><img src={asset('original/industries-05.webp')} alt="" decoding="async" loading="lazy" /></a>
-      <h3><a href="https://www.kaz.com.bd/technologies/ecommerce">eCommerce →</a></h3>
+      <a className="tile-image" href="./industries/e-commerce/" aria-label="eCommerce →"><img src={asset('original/industries-05.webp')} alt="" decoding="async" loading="lazy" /></a>
+      <h3><a href="./industries/e-commerce/">eCommerce →</a></h3>
       <p>Automation for online and offline retail operations</p>
     </article><article className="tile industry">
-      <a className="tile-image" href="https://www.kaz.com.bd/industries/government" aria-label="Government →"><img src={asset('original/industries-06.webp')} alt="" decoding="async" loading="lazy" /></a>
-      <h3><a href="https://www.kaz.com.bd/industries/government">Government →</a></h3>
+      <a className="tile-image" href="./industries/government/" aria-label="Government →"><img src={asset('original/industries-06.webp')} alt="" decoding="async" loading="lazy" /></a>
+      <h3><a href="./industries/government/">Government →</a></h3>
       <p>Digital services that simplify citizen access</p>
     </article><article className="tile industry">
-      <a className="tile-image" href="https://www.kaz.com.bd/industries/healthcare" aria-label="Healthcare →"><img src={asset('original/industries-07.webp')} alt="" decoding="async" loading="lazy" /></a>
-      <h3><a href="https://www.kaz.com.bd/industries/healthcare">Healthcare →</a></h3>
+      <a className="tile-image" href="./industries/healthcare/" aria-label="Healthcare →"><img src={asset('original/industries-07.webp')} alt="" decoding="async" loading="lazy" /></a>
+      <h3><a href="./industries/healthcare/">Healthcare →</a></h3>
       <p>Secure solutions built for patient-first care</p>
     </article><article className="tile industry">
-      <a className="tile-image" href="https://www.kaz.com.bd/industries/gaming" aria-label="Gaming →"><img src={asset('original/industries-08.webp')} alt="" decoding="async" loading="lazy" /></a>
-      <h3><a href="https://www.kaz.com.bd/industries/gaming">Gaming →</a></h3>
+      <a className="tile-image" href="./industries/gaming/" aria-label="Gaming →"><img src={asset('original/industries-08.webp')} alt="" decoding="async" loading="lazy" /></a>
+      <h3><a href="./industries/gaming/">Gaming →</a></h3>
       <p>High-performance tech for immersive gameplay</p>
     </article></div>
         <div className="section-heading split more-industries"><h2>More industries</h2><p>We don’t just build solutions we work with you to make things happen. Having worked across Enterprise, Telecom, Fintech, Publishing, and EdTech, we use our experience to bring practical, reliable technology that fits your needs and helps your business move forward.</p></div>
-        <div className="detail-grid" id="industry-detail-list" data-mobile-limit="2" data-more-label="See more industry details"><article><h3><a href="https://www.kaz.com.bd/technologies/ecommerce">eCommerce →</a></h3><p>From outdated systems to thriving online businesses, we’ve helped companies reinvent themselves with powerful ecommerce platforms designed for growth.</p></article><article><h3><a href="https://www.kaz.com.bd/industries/fintech">Fintech →</a></h3><p>From fragmented financial workflows to seamless digital systems, we’ve helped organizations modernize with secure, compliant fintech built for speed and trust.</p></article><article><h3><a href="https://www.kaz.com.bd/industries/enterprise">Enterprise →</a></h3><p>From legacy bottlenecks to high-performance digital operations, we’ve partnered with enterprises to unify systems and unlock efficiency at scale.</p></article><article><h3><a href="https://www.kaz.com.bd/industries/publishing">Publishing →</a></h3><p>From manual content cycles to fast digital distribution, we’ve enabled publishers to streamline creation and reach audiences with greater speed.</p></article><article><h3><a href="https://www.kaz.com.bd/industries/edtech">Edtech →</a></h3><p>From traditional classrooms to interactive digital learning, we’ve supported educators with scalable edtech that boosts engagement and measurable impact.</p></article></div>
+        <div className="detail-grid" id="industry-detail-list" data-mobile-limit="2" data-more-label="See more industry details"><article><h3><a href="./industries/e-commerce/">eCommerce →</a></h3><p>From outdated systems to thriving online businesses, we’ve helped companies reinvent themselves with powerful ecommerce platforms designed for growth.</p></article><article><h3><a href="./industries/fintech/">Fintech →</a></h3><p>From fragmented financial workflows to seamless digital systems, we’ve helped organizations modernize with secure, compliant fintech built for speed and trust.</p></article><article><h3><a href="./industries/enterprise/">Enterprise →</a></h3><p>From legacy bottlenecks to high-performance digital operations, we’ve partnered with enterprises to unify systems and unlock efficiency at scale.</p></article><article><h3><a href="./industries/publishing/">Publishing →</a></h3><p>From manual content cycles to fast digital distribution, we’ve enabled publishers to streamline creation and reach audiences with greater speed.</p></article><article><h3><a href="./industries/edtech/">Edtech →</a></h3><p>From traditional classrooms to interactive digital learning, we’ve supported educators with scalable edtech that boosts engagement and measurable impact.</p></article></div>
       </div>
     </section>
   );

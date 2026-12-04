@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import { asset } from './assets';
 import { EstimateForm } from './EstimateForm';
 import { companyRoutes } from './company-routes';
+import { solutionDirectory } from './solution-routes';
 
 function SiteHeader({ siteRoot, isContactPage }: { siteRoot: string; isContactPage: boolean }) {
   return (
@@ -34,35 +35,29 @@ function SiteHeader({ siteRoot, isContactPage }: { siteRoot: string; isContactPa
   <li><a href="https://www.kaz.com.bd/technologies/android-development">Android Development</a></li>
   <li><a href="https://www.kaz.com.bd/technologies/vr-development">VR Development</a></li>
   <li><a href="https://www.kaz.com.bd/technologies/ecommerce">eCommerce Development</a></li>
-</ul></div> <div className="menu-group"><strong><a href="https://www.kaz.com.bd/solutions">Solutions</a></strong><ul>
-  <li><a href="https://www.kaz.com.bd/solutions/furniture-ecommerce-software">Furniture eCommerce Software</a></li>
-  <li><a href="https://www.kaz.com.bd/solutions/mis-platforms">MIS Platforms</a></li>
-  <li><a href="https://www.kaz.com.bd/solutions/field-sales-force-solution">Field Sales Force Solution</a></li>
-  <li><a href="https://www.kaz.com.bd/solutions/omnisight-marketing-analytics">Omnisight Marketing Analytics</a></li>
-  <li><a href="https://www.kaz.com.bd/solutions/drone-based-solution">Drone-based Solution</a></li>
-  <li><a href="https://www.kaz.com.bd/lms-development-company">LMS Software</a></li>
-  <li><a href="https://www.kaz.com.bd/solutions/ai-call-center">AI Voice Call Center</a></li>
-</ul></div>
+</ul></div> <div className="menu-group"><strong><a href={siteRoot + 'solutions/'}>Solutions</a></strong><ul>
+        {solutionDirectory.map(({ path, label }) => <li key={path}><a href={siteRoot + path.slice(1) + '/'}>{label}</a></li>)}
+      </ul></div>
     </div>
   </details>
         <details name="homepage-menu" className="menu">
     <summary>Industries</summary>
     <div className="menu-panel">
       <img src={asset('original/menu-02.webp')} alt="" decoding="async" loading="lazy" />
-      <div className="menu-group"><strong><a href="https://www.kaz.com.bd/industries">Industries</a></strong><ul>
-  <li><a href="https://www.kaz.com.bd/industries/tax-trade">Tax and Trade</a></li>
-  <li><a href="https://www.kaz.com.bd/industries/manufacturing">Manufacturing</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/ecommerce">eCommerce</a></li>
-  <li><a href="https://www.kaz.com.bd/industries/healthcare">Healthcare</a></li>
-  <li><a href="https://www.kaz.com.bd/industries/ngo">NGO</a></li>
-  <li><a href="https://www.kaz.com.bd/industries/start-up">Startups</a></li>
-  <li><a href="https://www.kaz.com.bd/industries/government">Government</a></li>
-  <li><a href="https://www.kaz.com.bd/industries/telecom">Telecom</a></li>
-  <li><a href="https://www.kaz.com.bd/industries/fintech">Fintech</a></li>
-  <li><a href="https://www.kaz.com.bd/industries/enterprise">Enterprise</a></li>
-  <li><a href="https://www.kaz.com.bd/industries/publishing">Publishing</a></li>
-  <li><a href="https://www.kaz.com.bd/industries/edtech">Edtech</a></li>
-  <li><a href="https://www.kaz.com.bd/industries/gaming">Gaming</a></li>
+      <div className="menu-group"><strong><a href={siteRoot + 'industries/'}>Industries</a></strong><ul>
+  <li><a href={siteRoot + 'industries/tax-trade/'}>Tax and Trade</a></li>
+  <li><a href={siteRoot + 'industries/manufacturing/'}>Manufacturing</a></li>
+  <li><a href={siteRoot + 'industries/e-commerce/'}>eCommerce</a></li>
+  <li><a href={siteRoot + 'industries/healthcare/'}>Healthcare</a></li>
+  <li><a href={siteRoot + 'industries/ngo/'}>NGO</a></li>
+  <li><a href={siteRoot + 'industries/start-up/'}>Startups</a></li>
+  <li><a href={siteRoot + 'industries/government/'}>Government</a></li>
+  <li><a href={siteRoot + 'industries/telecom/'}>Telecom</a></li>
+  <li><a href={siteRoot + 'industries/fintech/'}>Fintech</a></li>
+  <li><a href={siteRoot + 'industries/enterprise/'}>Enterprise</a></li>
+  <li><a href={siteRoot + 'industries/publishing/'}>Publishing</a></li>
+  <li><a href={siteRoot + 'industries/edtech/'}>Edtech</a></li>
+  <li><a href={siteRoot + 'industries/gaming/'}>Gaming</a></li>
 </ul></div>
     </div>
   </details>
@@ -116,14 +111,14 @@ function SiteFooter({ siteRoot, isContactPage }: { siteRoot: string; isContactPa
         <nav aria-label="Footer navigation"><ul className="footer-links">
   <li><a href={`${siteRoot}company/about-us/`}>About</a></li>
   <li><a href={siteRoot + 'services/'}>Services</a></li>
-  <li><a href="https://www.kaz.com.bd/industries">Industries</a></li>
+  <li><a href={siteRoot + 'industries/'}>Industries</a></li>
   <li><a href={siteRoot + 'our-work/'}>Our Work</a></li>
   <li><a href={`${siteRoot}company/`}>Company</a></li>
   <li><a href="https://www.kaz.com.bd/technologies">Technologies</a></li>
   <li><a href={siteRoot + 'services/software-quality-assurance/'}>Software Quality Assurance</a></li>
   <li><a href={siteRoot + 'services/digital-design-daas/'}>Digital Design (DaaS)</a></li>
   <li><a href={siteRoot + 'services/staff-augmentation/'}>Staff Augmentation</a></li>
-  <li><a href="https://www.kaz.com.bd/solutions">Solutions</a></li>
+  <li><a href={siteRoot + 'solutions/'}>Solutions</a></li>
 </ul></nav>
         <p className="copyright">© 2026 Kaz Software. All rights reserved.</p>
       </div>
