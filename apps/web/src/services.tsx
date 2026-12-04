@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import { CustomerVoice } from './CustomerVoice';
 import { SiteLayout } from './SiteLayout';
 import { mountPage } from './mount-page';
 import { engineeringPages, services } from './service-routes';
@@ -6,6 +7,7 @@ import source from './service-content.json';
 import './services.css';
 import { localIndustryHref } from './industry-routes';
 import { localSolutionHref } from './solution-routes';
+import { localTechnologyHref } from './technology-routes';
 
 type Link = { label: string; href: string };
 type Picture = { src: string; alt: string; form: 'logo' | 'strip' | 'photo'; caption?: string };
@@ -17,6 +19,7 @@ type Content = {
   kind: 'content';
   rows: Row[];
   images: Picture[];
+  backdrop?: Picture;
   links: Link[];
   layout?: 'split' | 'roadmap' | 'comparison' | 'process' | 'facts' | 'paired' | 'industry';
   aside?: Row[];
@@ -46,7 +49,7 @@ function localHref(href: string) {
   if (path === '' || path === '/contact' || path in pages || /^\/(?:our-work|portfolio|company)(?:\/|$)/.test(path)) {
     return siteRoot + (path ? path.slice(1) + '/' : '') + url.search + url.hash;
   }
-  return localIndustryHref(url.href, siteRoot) ?? localSolutionHref(url.href, siteRoot) ?? url.href;
+  return localIndustryHref(url.href, siteRoot) ?? localSolutionHref(url.href, siteRoot) ?? localTechnologyHref(url.href, siteRoot) ?? url.href;
 }
 
 function Photo({ image, priority = false }: { image: Picture; priority?: boolean }) {
@@ -149,7 +152,7 @@ function Gallery({ images }: { images: Picture[] }) {
 
 function BrandStatement({ quote, context, credit, images }: Statement) {
   return (
-    <figure className="service-statement">
+    <figure className="service-statement quote-panel">
       <blockquote>{quote}</blockquote>
       {images.length > 0 && <div className="service-statement-marks">
         {images.map((image) => <Photo key={image.src} image={credit ? { ...image, alt: '' } : image} />)}
@@ -169,6 +172,7 @@ function ServiceContent({ block, id }: { block: Content; id: string }) {
   const media = attachImages ? block.images.filter((image) => !cardImages.includes(image)) : block.images;
   const allMetrics = tiles && !roadmap && groups.every((item) => metricPattern.test(item.title) && item.rows.length > 0);
   const engineeringOverview = isOverview && block.rows[0]?.text === 'Engineering Services';
+  const technologiesOverview = isOverview && block.rows[0]?.text === 'Advanced Technologies';
   const links = engineeringOverview
     ? services.map((service) => ({ label: service.label, href: `/services/${service.path}` }))
     : block.links;
@@ -182,7 +186,10 @@ function ServiceContent({ block, id }: { block: Content; id: string }) {
 
   return (
     <section className="section service-section" data-layout={block.layout} data-link-columns={linkColumns || undefined}
+      data-backdrop={Boolean(block.backdrop) || undefined}
+      data-wide-gallery={technologiesOverview ? 'top' : engineeringOverview ? 'center' : undefined}
       data-showcase={attachImages && cardImages.some(({ form }) => form === 'photo') || undefined}>
+      {block.backdrop && <div className="service-backdrop" aria-hidden="true"><Photo image={block.backdrop} /></div>}
       <div className="service-copy">
         <Copy rows={tiles ? intro : block.rows} id={id} />
         {block.topics && <ul className="service-topics">{block.topics.map((topic) => <li key={topic}>{topic}</li>)}</ul>}
@@ -196,7 +203,10 @@ function ServiceContent({ block, id }: { block: Content; id: string }) {
           {block.mediaColumn === 'aside' && <Gallery images={media} />}
         </div>
       )}
-      {block.testimonial && (
+      {block.testimonial && (isOverview && !block.benefits ? (
+        <CustomerVoice {...block.testimonial}
+          portrait={block.testimonial.image && <Photo image={block.testimonial.image} />} />
+      ) : (
         <div className="service-proof">
           <figure className="service-testimonial">
             <div className="service-testimonial-quote">
@@ -212,7 +222,7 @@ function ServiceContent({ block, id }: { block: Content; id: string }) {
             <li key={benefit}><EmphasizedLabel text={benefit} /></li>
           ))}</ul>}
         </div>
-      )}
+      ))}
       {!block.mediaColumn && <Gallery images={media} />}
       {block.highlights && (
         <dl className="service-highlights">
@@ -247,19 +257,25 @@ function ServiceContent({ block, id }: { block: Content; id: string }) {
 }
 
 function RelatedWork({ title, items, id }: { title: string; items: Work['items']; id: string }) {
+  const projectCards = title !== 'Blog Highlights';
   return (
     <section className="section service-section">
       <div className="service-copy"><h2>{title}</h2></div>
-      <div className="service-grid service-work" id={id} data-mobile-limit={items.length > 2 ? 2 : undefined} data-more-label="See more projects">
+      <div className="service-grid service-work" id={id} data-project-cards={projectCards || undefined}
+        data-mobile-limit={items.length > 2 ? 2 : undefined} data-more-label="See more projects">
         {items.map((item) => {
           const metricIndex = item.rows.findIndex((row) => row.kind === 'heading' && /^\d/.test(row.text));
           const metric = item.rows[metricIndex];
           const label = metric && item.rows[metricIndex + 1];
-          return <article className="service-card" data-reveal="rise" key={item.href}>
-            {item.image && <figure><Photo image={item.image} /></figure>}
+          const copy = <>
             <h3><ServiceLink link={{ label: item.title, href: item.href }} /></h3>
             {metric && label && <p className="service-work-result"><strong className="service-result-value">{metric.text}</strong>{label.text}</p>}
             <Copy rows={metric && label ? item.rows.filter((row) => row !== metric && row !== label) : item.rows} card />
+          </>;
+          return <article className={projectCards ? 'related-project' : 'service-card'}
+            data-reveal={projectCards ? undefined : 'rise'} key={item.href}>
+            {item.image && <figure className={projectCards ? 'related-project-media' : undefined}><Photo image={item.image} /></figure>}
+            {projectCards ? <div className="related-project-copy">{copy}</div> : copy}
           </article>;
         })}
       </div>
@@ -278,15 +294,15 @@ mountPage(
           )}
         </ol>
       </nav>
-      <header className="service-hero">
-        <div className="service-hero-copy">
+      <header className="page-photo-hero">
+        <div className="page-photo-hero-copy">
           <h1>{page.title}</h1>
-          <div className="service-hero-actions">
+          <div className="page-photo-hero-actions">
             <a className="button" href="#contact" data-estimate-trigger>Get a FREE estimate <span className="link-arrow" aria-hidden="true">↗</span></a>
             {isOverview && <a className="inline-link" href="#service-section-1">Explore services <span aria-hidden="true">↓</span></a>}
           </div>
         </div>
-        <figure className="service-hero-photo"><Photo image={page.hero} priority /></figure>
+        <figure className="page-photo-hero-media" aria-hidden="true"><Photo image={page.hero} priority /></figure>
       </header>
       {page.variant && (
         <nav className="engineering-platforms" aria-label="Engineering platforms">
@@ -300,7 +316,7 @@ mountPage(
         if (block.kind === 'content') return <ServiceContent key={id} block={block} id={id} />;
         if (block.kind === 'work') return <RelatedWork key={id} {...block} id={id} />;
         if (block.kind === 'statement') return <BrandStatement key={id} {...block} />;
-        return <div className="service-action" key={id}><p>{block.title}</p><ServiceLink link={block.link} primary={/^Book now$/i.test(block.link.label)} /></div>;
+        return <div className="action-panel service-action" key={id}><p>{block.title}</p><ServiceLink link={block.link} primary={/^Book now$/i.test(block.link.label)} /></div>;
       })}
       {page.variant === 'Web' && (
         <section className="section service-section">

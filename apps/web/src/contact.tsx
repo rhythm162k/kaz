@@ -36,7 +36,7 @@ mountPage(
         <SocialLinks />
       </div>
     </section>
-    <section className="wrap contact-booking" aria-labelledby="booking-title">
+    <section className="wrap action-panel contact-booking" aria-labelledby="booking-title">
       <h2 id="booking-title">Schedule a call with us</h2>
       <a className="button" href="https://calendly.com/kaz-software/let-s-discuss-your-software-needs-book-a-call-now">
         Book your call <span className="link-arrow" aria-hidden="true">↗</span>

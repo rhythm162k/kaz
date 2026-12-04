@@ -1,6 +1,7 @@
 import { asset } from './assets';
 import { SiteLayout } from './SiteLayout';
 import { Testimonials } from './Testimonials';
+import { Methodologies } from './Methodologies';
 import { companyContent, type CompanyBlock, type CompanyImage, type CompanyLink } from './company-content';
 import { companyRoutes } from './company-routes';
 import { mountPage } from './mount-page';
@@ -50,6 +51,8 @@ function Bullets({ items }: { items: string[] }) {
 
 function Block({ block, id }: { block: CompanyBlock; id: string }) {
   switch (block.kind) {
+    case 'methodologies':
+      return <Methodologies id={id} />;
     case 'feature':
       return (
         <section
@@ -149,12 +152,12 @@ mountPage(
             <li><span aria-current="page">{page.title}</span></li>
           </ol>
         </nav>
-        <section className="company-hero" aria-labelledby="company-title">
-          <div className="company-hero-copy">
+        <section className="company-hero page-photo-hero" aria-labelledby="company-title">
+          <div className="page-photo-hero-copy">
             <h1 id="company-title">{page.title}</h1>
             <p className="lead">{page.lead}</p>
           </div>
-          <div className="company-hero-media"><Image image={page.hero} priority /></div>
+          <div className="page-photo-hero-media"><Image image={page.hero} priority /></div>
         </section>
         <div className="company-sections">
           {page.blocks.map((block, index) => <Block key={index} block={block} id={`company-section-${index + 1}`} />)}

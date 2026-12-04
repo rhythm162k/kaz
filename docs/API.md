@@ -9,6 +9,8 @@ The web app uses the [API adapter](../apps/web/src/api.ts) for blog reads and es
 | Planned | `GET /api/blog/posts/:slug` | HTTP 200 with the same fields and `paragraphs` as a string array. HTTP 404 indicates that the public article is unavailable. |
 | Planned | `POST /api/contact` | JSON request with `email` and `message` strings. The frontend treats any 2xx response as success and does not require a response body. |
 
+Blog summaries and detail responses may include `category`, `author`, an ISO `publishedAt` date, and `cover` with a `src` URL and `alt` text. Detail responses may also include `sections`, an array of objects with a `title` and `paragraphs`. The original plain-text response fields still work on their own.
+
 ## Frontend configuration
 
 - With `VITE_API_BASE_URL` unset, the adapter returns [three demo posts](../apps/web/src/demo-posts.ts). The contact form opens an email draft for the visitor to review and send.

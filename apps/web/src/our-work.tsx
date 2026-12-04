@@ -1,10 +1,12 @@
 import { useState, type ReactNode } from 'react';
+import { CustomerVoice } from './CustomerVoice';
 import { SiteLayout } from './SiteLayout';
 import { mountPage } from './mount-page';
 import source from './work-content.json';
 import './our-work.css';
 import { localIndustryHref } from './industry-routes';
 import { localSolutionHref } from './solution-routes';
+import { localTechnologyHref } from './technology-routes';
 
 type WorkImage = { src: string; alt: string };
 type Link = { href: string; label: string };
@@ -37,7 +39,7 @@ function href(path: string) {
   if (local === '/contact' || local === '/our-work' || local === '/portfolio' || Object.hasOwn(projects, local)) {
     return siteRoot + local.slice(1) + '/';
   }
-  return localIndustryHref(path, siteRoot) ?? localSolutionHref(path, siteRoot) ?? path;
+  return localIndustryHref(path, siteRoot) ?? localSolutionHref(path, siteRoot) ?? localTechnologyHref(path, siteRoot) ?? path;
 }
 
 function WorkPhoto({ image, priority = false }: { image: WorkImage; priority?: boolean }) {
@@ -67,15 +69,18 @@ function WorkBreadcrumb({ current }: { current?: string }) {
   );
 }
 
-function WorkCards({ cards, id, limit }: { cards: readonly Card[]; id: string; limit?: number }) {
+function WorkCards({ cards, id, limit, varied, related }: {
+  cards: readonly Card[]; id: string; limit?: number; varied?: boolean; related?: boolean;
+}) {
   return (
-    <div className="portfolio-grid" id={id} data-mobile-limit={limit} data-more-label="See more projects">
+    <div className="portfolio-grid" id={id} data-varied={varied || undefined} data-mobile-limit={limit} data-more-label="See more projects">
       {cards.map((card) => (
-        <article className="portfolio-card" key={card.href}>
-          <a className="portfolio-cover" href={href(card.href)} tabIndex={-1} aria-hidden="true" data-reveal="wipe">
+        <article className={related ? 'portfolio-card related-project' : 'portfolio-card'} key={card.href}>
+          <a className={related ? 'portfolio-cover related-project-media' : 'portfolio-cover'}
+            href={href(card.href)} tabIndex={-1} aria-hidden="true" data-reveal={related ? undefined : 'wipe'}>
             <WorkPhoto image={card.image} />
           </a>
-          <div className="portfolio-card-copy">
+          <div className={related ? 'portfolio-card-copy related-project-copy' : 'portfolio-card-copy'}>
             {card.category && <p className="kicker">{card.category}</p>}
             <h3><a href={href(card.href)}>{card.title} <Arrow /></a></h3>
             <p>{card.summary}</p>
@@ -90,7 +95,7 @@ function WorkTestimonials() {
   const [selected, setSelected] = useState(0);
   const testimonial = landing.testimonials[selected];
   return (
-    <section className="portfolio-quote" aria-label="Client testimonials">
+    <section className="portfolio-quote quote-panel" aria-label="Client testimonials">
       <figure aria-live="polite">
         <blockquote><p>{testimonial.quote}</p></blockquote>
         <figcaption><strong>{testimonial.name}</strong><p>{testimonial.credit}</p></figcaption>
@@ -126,14 +131,14 @@ function WorkListing({ onlyPortfolio }: { onlyPortfolio: boolean }) {
           </section>
           <section className="section portfolio-list" aria-labelledby="project-stories">
             <h2 id="project-stories">{landing.storiesHeading}</h2>
-            <WorkCards cards={source.stories} id="work-stories" limit={6} />
+            <WorkCards cards={source.stories} id="work-stories" limit={6} varied />
           </section>
           <WorkTestimonials />
         </>
       )}
       <section className="section portfolio-list" aria-labelledby={onlyPortfolio ? undefined : 'case-studies'} aria-label={onlyPortfolio ? 'Case studies' : undefined}>
         {onlyPortfolio ? <h2 className="sr-only">All case studies</h2> : <h2 id="case-studies">Case Studies</h2>}
-        <WorkCards cards={source.portfolio} id="work-case-studies" limit={6} />
+        <WorkCards cards={source.portfolio} id="work-case-studies" limit={6} varied={!onlyPortfolio} />
       </section>
     </div>
   );
@@ -230,7 +235,7 @@ function CaseBlock({ block, id }: { block: Block; id: string }) {
       );
     case 'quote':
       return (
-        <figure className="portfolio-quote case-quote">
+        <figure className="portfolio-quote quote-panel case-quote">
           {block.images[0] && <WorkPhoto image={block.images[0]} />}
           <blockquote><p>{block.text}</p></blockquote>
         </figure>
@@ -238,14 +243,7 @@ function CaseBlock({ block, id }: { block: Block; id: string }) {
     case 'testimonial':
       return (
         <section className="section case-testimonial" aria-labelledby={id}>
-          <h2 id={id}>{block.title}</h2>
-          <figure className="voice">
-            <blockquote><p>{block.quote}</p></blockquote>
-            <figcaption>
-              <WorkPhoto image={block.image} />
-              <div><strong>{block.name}</strong><p>{block.credit}</p></div>
-            </figcaption>
-          </figure>
+          <CustomerVoice {...block} headingId={id} portrait={<WorkPhoto image={block.image} />} />
         </section>
       );
     case 'action':
@@ -261,7 +259,7 @@ function CaseBlock({ block, id }: { block: Block; id: string }) {
         return card ? [card] : [];
       });
       return cards.length > 0 && (
-        <section className="section portfolio-list related-work"><h2>Related work</h2><WorkCards cards={cards} id={id} /></section>
+        <section className="section portfolio-list related-work"><h2>Related work</h2><WorkCards cards={cards} id={id} related /></section>
       );
     }
   }

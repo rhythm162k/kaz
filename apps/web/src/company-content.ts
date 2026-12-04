@@ -5,6 +5,7 @@ type Feature = TextSection & { image?: CompanyImage; badge?: CompanyImage; bulle
 type FeatureBlock = Feature & { kind: 'feature'; layout?: 'split' | 'backdrop' | 'award' | 'recognition'; mediaFirst?: boolean };
 export type CompanyBlock =
   | FeatureBlock
+  | { kind: 'methodologies' }
   | ({ kind: 'cards'; items: Feature[] } & TextSection)
   | ({ kind: 'metrics'; subtitle?: string; items: { value: string; label: string }[] } & TextSection)
   | ({ kind: 'quotes'; items: { quote: string; name: string; role: string }[] } & TextSection)
@@ -913,57 +914,7 @@ export const companyContent = {
           "alt": ""
         }
       },
-      {
-        "kind": "cards",
-        "title": "Software development methodologies",
-        "paragraphs": [
-          "At Kaz Software, we apply a variety of software development life cycle models, from structured to Agile, to ensure smooth delivery and maximum value for our clients."
-        ],
-        "items": [
-          {
-            "title": "Waterfall",
-            "paragraphs": [
-              "The development process moves through sequential phases, with each stage starting only after the previous one is complete. Waterfall is best for projects with strict requirements, fixed budgets, and clearly defined outcomes—such as compliance-driven or government systems.",
-              "For example, we applied the Waterfall model while building an ERP module for a manufacturing client with strict audit requirements."
-            ],
-            "image": {
-              "src": "company/methodology-1.webp",
-              "width": 60,
-              "height": 60,
-              "presentation": "icon",
-              "alt": ""
-            }
-          },
-          {
-            "title": "Scrum",
-            "paragraphs": [
-              "Scrum is one of the most widely used Agile frameworks at Kaz Software. Work is divided into short sprints, supported by constant communication with clients, ensuring flexibility, speed, and transparency. Teams adapt quickly, delivering incremental value every two to four weeks.",
-              "Scrum proved effective when we delivered a healthcare application that required rapid iterations and continuous stakeholder feedback."
-            ],
-            "image": {
-              "src": "company/methodology-2.webp",
-              "width": 60,
-              "height": 60,
-              "presentation": "icon",
-              "alt": ""
-            }
-          },
-          {
-            "title": "Kanban",
-            "paragraphs": [
-              "Kanban enables high mobility and continuous workflow. Tasks are visualized on boards and moved across stages, allowing our teams to adapt to changing priorities and release updates as they are ready. It’s ideal for dynamic projects with evolving requirements.",
-              "We used Kanban to manage the roll-out of an eCommerce platform, ensuring continuous feature delivery without disrupting live operations."
-            ],
-            "image": {
-              "src": "company/methodology-3.webp",
-              "width": 60,
-              "height": 60,
-              "presentation": "icon",
-              "alt": ""
-            }
-          }
-        ]
-      },
+      { kind: 'methodologies' },
       launchWithUs,
       {
         "kind": "feature",

@@ -4,6 +4,7 @@ import { asset } from './assets';
 import { EstimateForm } from './EstimateForm';
 import { companyRoutes } from './company-routes';
 import { solutionDirectory } from './solution-routes';
+import { technologyDirectory } from './technology-routes';
 
 function SiteHeader({ siteRoot, isContactPage }: { siteRoot: string; isContactPage: boolean }) {
   return (
@@ -18,24 +19,9 @@ function SiteHeader({ siteRoot, isContactPage }: { siteRoot: string; isContactPa
       <img src={asset('original/menu-01.webp')} alt="" decoding="async" loading="lazy" />
       <div className="menu-group"><strong><a href={siteRoot + 'services/'}>Services</a></strong><ul>
         {services.map(({ path, label }) => <li key={path}><a href={siteRoot + `services/${path}/`}>{label}</a></li>)}
-      </ul></div> <div className="menu-group"><strong><a href="https://www.kaz.com.bd/technologies">Technologies</a></strong><ul>
-  <li><a href="https://www.kaz.com.bd/technologies/ai-development">AI Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/dot-net-development">.NET Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/java-development">Java Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/php-development">PHP Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/node-js-development">Node.js Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/python">Python</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/flutter-development">Flutter Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/frontend-development">Frontend Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/sql-server-development">SQL Server Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/my-sql-development">MySQL Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/aws-development">AWS Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/azure-development">Azure Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/ios-development">iOS Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/android-development">Android Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/vr-development">VR Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/ecommerce">eCommerce Development</a></li>
-</ul></div> <div className="menu-group"><strong><a href={siteRoot + 'solutions/'}>Solutions</a></strong><ul>
+      </ul></div> <div className="menu-group"><strong><a href={siteRoot + 'technologies/'}>Technologies</a></strong><ul>
+        {technologyDirectory.map(({ path, label }) => <li key={path}><a href={siteRoot + path.slice(1) + '/'}>{label}</a></li>)}
+      </ul></div> <div className="menu-group"><strong><a href={siteRoot + 'solutions/'}>Solutions</a></strong><ul>
         {solutionDirectory.map(({ path, label }) => <li key={path}><a href={siteRoot + path.slice(1) + '/'}>{label}</a></li>)}
       </ul></div>
     </div>
@@ -114,7 +100,7 @@ function SiteFooter({ siteRoot, isContactPage }: { siteRoot: string; isContactPa
   <li><a href={siteRoot + 'industries/'}>Industries</a></li>
   <li><a href={siteRoot + 'our-work/'}>Our Work</a></li>
   <li><a href={`${siteRoot}company/`}>Company</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies">Technologies</a></li>
+  <li><a href={siteRoot + 'technologies/'}>Technologies</a></li>
   <li><a href={siteRoot + 'services/software-quality-assurance/'}>Software Quality Assurance</a></li>
   <li><a href={siteRoot + 'services/digital-design-daas/'}>Digital Design (DaaS)</a></li>
   <li><a href={siteRoot + 'services/staff-augmentation/'}>Staff Augmentation</a></li>

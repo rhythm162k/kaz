@@ -1,6 +1,7 @@
 import { asset } from './assets';
 import { SiteLayout } from './SiteLayout';
 import { Testimonials } from './Testimonials';
+import { technologyDirectory } from './technology-routes';
 
 function Hero() {
   return (
@@ -183,25 +184,10 @@ function Technologies() {
   return (
     <section id="technologies" className="section surface" aria-labelledby="tech-title">
       <div className="wrap">
-        <div className="section-heading"><h2 id="tech-title">Technologies</h2><a className="inline-link" href="https://www.kaz.com.bd/technologies" aria-label="Explore all Kaz technologies">Technologies <span className="link-arrow" aria-hidden="true">↗</span></a></div>
+        <div className="section-heading"><h2 id="tech-title">Technologies</h2><a className="inline-link" href="./technologies/" aria-label="Explore all Kaz technologies">Technologies <span className="link-arrow" aria-hidden="true">↗</span></a></div>
         <ul className="tech-grid" id="technology-list" data-mobile-limit="6" data-more-label="See more technologies">
-  <li><a href="https://www.kaz.com.bd/technologies/ai-development">AI Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/dot-net-development">.NET Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/java-development">Java Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/php-development">PHP Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/node-js-development">Node.js Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/python">Python</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/flutter-development">Flutter Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/frontend-development">Frontend Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/sql-server-development">SQL Server Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/my-sql-development">MySQL Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/aws-development">AWS Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/azure-development">Azure Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/ios-development">iOS Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/android-development">Android Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/vr-development">VR Development</a></li>
-  <li><a href="https://www.kaz.com.bd/technologies/ecommerce">eCommerce Development</a></li>
-</ul>
+          {technologyDirectory.map(({ path, label }) => <li key={path}><a href={`.${path}/`}>{label}</a></li>)}
+        </ul>
       </div>
     </section>
   );

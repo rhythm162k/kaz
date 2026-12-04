@@ -341,13 +341,12 @@
             "text": "We believe in solutions that fit like a glove. Our bespoke approach means we listen, understand, and deliver precisely what your business needs to thrive in a competitive landscape. No cookie-cutter templates here – just personalized strategies that solve your unique problems. Let’s create solutions that make a difference!"
           }
         ],
-        "images": [
-          {
-            "src": "services/services-9-1.webp",
-            "alt": "",
-            "form": "photo"
-          }
-        ],
+        "images": [],
+        "backdrop": {
+          "src": "services/services-9-1.webp",
+          "alt": "",
+          "form": "photo"
+        },
         "links": [
           {
             "label": "Furniture eCommerce Software",

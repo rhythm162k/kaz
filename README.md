@@ -2,7 +2,7 @@
 
 This repository uses npm workspaces with a single root lockfile.
 
-- `apps/web` contains the React homepage, Company pages, Our Work and case studies, the Services, Solutions, and Industries pages, Contact Us, and the demo blog.
+- `apps/web` contains the React homepage, Company pages, Our Work and case studies, the Services, Technologies, Solutions, and Industries pages, Contact Us, and the demo blog.
 - `apps/api` contains the Express server.
 - `.github/workflows/ci.yml` installs dependencies, tests both apps, and builds both apps.
 
@@ -16,7 +16,7 @@ The local crawl reference lives in `site-reference/wix-captures/` and `site-refe
 
 After the [Pages workflow](.github/workflows/pages.yml) is on the default branch, select **GitHub Actions** under **Settings → Pages → Build and deployment → Source**. Then open **Actions → Publish GitHub Pages** and use **Run workflow** on the default branch.
 
-The workflow builds the web workspace and publishes `apps/web/dist/`. The homepage, Company pages, portfolio, Services, Solutions, Industries, Contact Us, and demo blog run on static hosting. The contact and estimate forms open an email draft in demo mode.
+The workflow builds the web workspace and publishes `apps/web/dist/`. The homepage, Company pages, portfolio, Services, Technologies, Solutions, Industries, Contact Us, and demo blog run on static hosting. The contact and estimate forms open an email draft in demo mode.
 
 ## Project guide
 

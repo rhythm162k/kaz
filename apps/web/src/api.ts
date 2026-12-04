@@ -4,9 +4,16 @@ export type BlogSummary = {
   slug: string;
   title: string;
   summary: string;
+  category?: string;
+  author?: string;
+  publishedAt?: string;
+  cover?: { src: string; alt: string };
 };
 
-export type BlogPost = BlogSummary & { paragraphs: string[] };
+export type BlogPost = BlogSummary & {
+  paragraphs: string[];
+  sections?: { title: string; paragraphs: string[] }[];
+};
 export type ContactMessage = { email: string; message: string };
 
 export function createSiteApi(baseUrl?: string, request: typeof fetch = fetch) {
@@ -14,7 +21,7 @@ export function createSiteApi(baseUrl?: string, request: typeof fetch = fetch) {
 
   return {
     async listPosts(signal?: AbortSignal): Promise<BlogSummary[]> {
-      if (!base) return demoPosts.map(({ slug, title, summary }) => ({ slug, title, summary }));
+      if (!base) return demoPosts.map(({ paragraphs: _paragraphs, sections: _sections, ...summary }) => summary);
       const response = await request(`${base}/blog/posts`, { signal });
       if (!response.ok) throw new Error('Could not load the blog.');
       return response.json();

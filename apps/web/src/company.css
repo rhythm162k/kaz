@@ -20,39 +20,23 @@
 .company-breadcrumb a:is(:hover, :focus-visible) { color: var(--white); }
 
 .company-hero {
-  position: relative;
-  isolation: isolate;
-  display: grid;
-  place-items: center;
-  min-height: clamp(285px, 30vw, 440px);
   margin-block: clamp(20px, 3vw, 36px) clamp(28px, 4vw, 52px);
-  padding: clamp(32px, 6vw, 76px) clamp(16px, 5vw, 60px);
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--black);
-  text-align: center;
 }
+.company-hero h1 { max-width: 14ch; font-size: clamp(3rem, 7vw, 7rem); }
+.company-hero .lead { max-width: 46ch; }
 
-.company-hero-media,
 .company-feature[data-layout="backdrop"] .company-feature-media {
   position: absolute;
   inset: 0;
   z-index: -1;
   opacity: .28;
 }
-
-.company-hero-media img,
 .company-feature[data-layout="backdrop"] .company-feature-media img {
   width: 100%;
   height: 100%;
   max-height: none;
   object-fit: cover;
 }
-
-.company-hero-copy { display: grid; justify-items: center; gap: clamp(16px, 2.5vw, 28px); }
-.company-hero h1 { max-width: 14ch; font-size: clamp(3rem, 7vw, 7rem); }
-.company-hero .lead { max-width: 46ch; color: #e6e6e6; }
 
 .company-sections { display: grid; border-top: 1px solid var(--line); }
 .company-sections > :not(.action-panel, [data-layout="split"]) { padding-block: var(--editorial-spacing); }

@@ -3,7 +3,9 @@ import { SiteLayout } from './SiteLayout';
 import { mountPage } from './mount-page';
 import { localIndustryHref } from './industry-routes';
 import { localSolutionHref } from './solution-routes';
+import { localTechnologyHref } from './technology-routes';
 import source from './industry-content.json';
+import overviewVideo from '../homepage/assets/industries/industries-hero.mp4?url';
 import './industries.css';
 
 type Image = { src: string; alt: string };
@@ -35,7 +37,7 @@ const siteRoot = overview ? '../' : '../../';
 const images = import.meta.glob<string>('../homepage/assets/industries/*.webp', { eager: true, import: 'default', query: '?url' });
 
 function localHref(href: string) {
-  const migrated = localIndustryHref(href, siteRoot) ?? localSolutionHref(href, siteRoot);
+  const migrated = localIndustryHref(href, siteRoot) ?? localSolutionHref(href, siteRoot) ?? localTechnologyHref(href, siteRoot);
   if (migrated) return migrated;
   const url = new URL(href);
   if (url.origin !== 'https://www.kaz.com.bd') return href;
@@ -108,10 +110,10 @@ function MetricValue({ value }: { value: string }) {
   return <span className="count" data-count={count ? value : undefined}>{value}</span>;
 }
 
-function IndustryProject({ item }: { item: ProjectCard }) {
-  return <article className="industry-project" data-reveal="rise">
-    <figure><Photo image={item.image} /></figure>
-    <div className="industry-project-copy">
+function IndustryProject({ item, related }: { item: ProjectCard; related?: boolean }) {
+  return <article className={related ? 'industry-project related-project' : 'industry-project'} data-reveal={related ? undefined : 'rise'}>
+    <figure className={related ? 'related-project-media' : undefined}><Photo image={item.image} /></figure>
+    <div className={related ? 'industry-project-copy related-project-copy' : 'industry-project-copy'}>
       {item.category && <p className="kicker">{item.category}</p>}
       {item.value && <p className="industry-project-result"><strong>{item.value}</strong>{item.label}</p>}
       <h3><a href={localHref(item.href)}>{item.title} <Arrow /></a></h3>
@@ -170,7 +172,7 @@ function Panel({ block, id }: { block: Exclude<Section, DirectoryEntry>; id: str
       return <section className="industry-section">
         <SectionCopy title={block.title} rows={[]} />
         <div className={block.related ? 'industry-project-grid industry-related' : 'industry-project-grid'}>
-          {block.items.map((item) => <IndustryProject key={item.title} item={item} />)}
+          {block.items.map((item) => <IndustryProject key={item.title} item={item} related={block.related} />)}
         </div>
       </section>;
     case 'testimonial':
@@ -201,8 +203,8 @@ function Panel({ block, id }: { block: Exclude<Section, DirectoryEntry>; id: str
   }
 }
 
-function DirectoryCard({ item }: { item: DirectoryEntry }) {
-  return <article className="industry-directory-card">
+function DirectoryCard({ item, layout }: { item: DirectoryEntry; layout?: 'feature' | 'wide' }) {
+  return <article className="industry-directory-card" data-layout={item.image ? layout : 'text'}>
     {item.image && <figure data-reveal="wipe"><Photo image={item.image} /></figure>}
     <div className="industry-directory-copy">
       <h3><a href={localHref(item.href)}>{item.title} <Arrow /></a></h3>
@@ -215,12 +217,15 @@ function DirectoryCard({ item }: { item: DirectoryEntry }) {
 function Directory() {
   const entries = page.sections.filter((block) => block.kind === 'directory');
   const featured = entries.filter(({ href }) => /\/(healthcare|ngo)$/.test(href));
+  const layouts: Record<string, 'feature' | 'wide' | undefined> = { 'e-commerce': 'feature', fintech: 'wide' };
   return <>
     <section className="industry-section" id="industry-directory" aria-labelledby="directory-title">
       <div className="industry-copy"><h2 id="directory-title">Explore industries</h2></div>
       <div className="industry-directory-grid industry-featured">{featured.map((item) => <DirectoryCard key={item.href} item={item} />)}</div>
       <div className="industry-directory-grid" id="industry-entries" data-mobile-limit="4" data-more-label="See more industries">
-        {entries.filter((item) => !featured.includes(item)).map((item) => <DirectoryCard key={item.href} item={item} />)}
+        {entries.filter((item) => !featured.includes(item)).map((item) => (
+          <DirectoryCard key={item.href} item={item} layout={layouts[item.href.split('/').pop() ?? '']} />
+        ))}
       </div>
     </section>
     {page.sections.filter((block) => block.kind === 'action').map((block, index) => <Panel key={block.title} block={block} id={`directory-action-${index}`} />)}
@@ -229,6 +234,21 @@ function Directory() {
 
 mountPage(
   <SiteLayout siteRoot={siteRoot}>
+    {overview && (
+      <header className="video-section industry-overview-hero">
+        <figure className="section-video" data-reel aria-hidden="true">
+          <video muted playsInline loop preload="none"
+            poster={images[`../homepage/assets/${page.hero.src}`]} data-src={overviewVideo} />
+        </figure>
+        <div className="wrap section-content industry-hero-copy">
+          <h1>{page.title}</h1>
+          <div className="industry-hero-actions">
+            <a className="button" href="#contact" data-estimate-trigger>Get a FREE estimate <Arrow /></a>
+            <a className="inline-link" href="#industry-directory">Explore industries <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </header>
+    )}
     <div className="wrap industry-page">
       <nav className="industry-breadcrumb" aria-label="Breadcrumb">
         <ol><li><a href={siteRoot}>Home</a></li>
@@ -236,16 +256,15 @@ mountPage(
           <li aria-current="page">{page.title}</li>
         </ol>
       </nav>
-      <header className="industry-hero">
-        <div className="industry-hero-copy">
+      {!overview && <header className="page-photo-hero">
+        <div className="page-photo-hero-copy">
           <h1>{page.title}</h1>
-          <div className="industry-hero-actions">
+          <div className="page-photo-hero-actions">
             <a className="button" href="#contact" data-estimate-trigger>Get a FREE estimate <Arrow /></a>
-            {overview && <a className="inline-link" href="#industry-directory">Explore industries <span aria-hidden="true">↓</span></a>}
           </div>
         </div>
-        <figure className="industry-hero-photo"><Photo image={page.hero} hero /></figure>
-      </header>
+        <figure className="page-photo-hero-media" aria-hidden="true"><Photo image={page.hero} hero /></figure>
+      </header>}
       {overview ? <Directory /> : page.sections.map((block, index) => block.kind !== 'directory' && (
         <Panel block={block} id={`industry-section-${index + 1}`} key={index} />
       ))}
