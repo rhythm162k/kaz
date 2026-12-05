@@ -64,4 +64,5 @@ Thumbs.db
 .vscode/
 .idea/
 
+/graphify-out/memory/
 graphify-out
