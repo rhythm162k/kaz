@@ -1,48 +1,36 @@
 # Architecture
 
-Kaz is a static-first public site with one API. An npm-workspaces monorepo keeps frontend and API changes in one pull request and gives both workspaces one lockfile. Each workspace builds its own artifact.
+The monorepo uses npm workspaces and a single lockfile. The web and API workspaces build independently.
 
-```text
-kaz/
-├── apps/web/            React and TypeScript frontend, built by Vite
-├── apps/api/            Node.js and Express API, built by TypeScript
-├── docs/                Architecture, design, API, and migration guides
-├── .github/workflows/   GitHub Actions checks
-├── site-reference/      Local Wix crawl, ignored by Git
-└── package-lock.json   Shared dependency lockfile
-```
-
-## What runs today
-
-| Area | Where to start | Responsibility |
+| Workspace | Owns | Output |
 | --- | --- | --- |
-| Homepage | [HTML entry](../apps/web/index.html), [React entry](../apps/web/src/main.tsx), [page sections](../apps/web/src/HomePage.tsx) | Local homepage content, navigation, and links to routes still on the live site. |
-| Shared layout | [Site layout](../apps/web/src/SiteLayout.tsx), [interaction code](../apps/web/src/homepage-interactions.ts) | Provides the header, footer, drawer, and estimate form. Initializes navigation, disclosures, media, and scroll effects after each page mounts. |
-| Company | [HTML entries](../apps/web/company/), [React entry](../apps/web/src/company.tsx), [content](../apps/web/src/company-content.ts) | Six static pages that share a route list, layout, and section components. Careers links to the live site for current openings. |
-| Contact Us | [React entry](../apps/web/src/contact.tsx) | Static contact page using the shared form and API adapter. In demo mode, the form opens an email draft. |
-| Services | [React entry](../apps/web/src/services.tsx), [content](../apps/web/src/service-content.json) | Static overview and service detail pages. Web, Mobile, and Desktop engineering have separate URLs, and related project links connect to the local portfolio. |
-| Our Work | [React entry](../apps/web/src/our-work.tsx), [content](../apps/web/src/work-content.json) | Static project listings, case studies, and legacy path entries under `our-work/` and `portfolio/`. The media lives with the web assets. |
-| Demo blog | [HTML entry](../apps/web/blog/index.html), [React entry](../apps/web/src/blog.tsx), [demo posts](../apps/web/src/demo-posts.ts) | Read-only articles on a separate Vite entry. The list and article views use the same adapter in demo and API modes. |
-| Browser data access | [API adapter](../apps/web/src/api.ts), [estimate form](../apps/web/src/EstimateForm.tsx) | Selects demo or HTTP behavior. The estimate form owns pending and feedback states. |
-| Express | [App factory](../apps/api/src/app.ts), [server entry](../apps/api/src/server.ts) | The app factory registers the health route. The server entry binds the listener, so tests can start their own server. |
-| CI | [Workflow](../.github/workflows/ci.yml) | Runs the root install, tests, and builds on pushes and pull requests using Node 24. |
+| `apps/web` | React pages, static content, media, interactions, and the browser API adapter | `apps/web/dist/` |
+| `apps/api` | The Express app and server process | `apps/api/dist/` |
+| `.github/workflows` | CI for both workspaces and manual publication of the static web build | CI results and the GitHub Pages artifact |
 
-The web build goes to `apps/web/dist/` and uses relative asset URLs for static hosting on a repository subpath. The API compiles to `apps/api/dist/`. In development, Vite proxies `/api` to Express on port `3002`.
+## How a page loads
 
-## Planned system
+[Vite](../apps/web/vite.config.ts) combines the shared [HTML template](../apps/web/index.html) with [page metadata](../apps/web/page-metadata.json). The metadata groups URLs under their React entry and supplies the title and optional description. Vite serves these entries in development and emits one `index.html` per URL in production. Relative scripts, styles, and assets support deployment under a repository subpath.
 
-```mermaid
-flowchart LR
-    Browser["Visitor's browser"] --> Web["Static React site"]
-    Web -->|"/api"| API["Express"]
-    API -->|Published articles| DB["Postgres"]
-    API -->|Contact inquiries| Mail["Email delivery"]
-```
+The HTML sets the route data the React entry reads and provides a root for [mountPage](../apps/web/src/mount-page.tsx). React renders the page, including the [shared header and footer](../apps/web/src/SiteLayout.tsx). The [interaction module](../apps/web/src/homepage-interactions.ts) initializes navigation, disclosures, estimate triggers, media playback, and scroll effects after mounting.
 
-- Keep marketing pages, case studies, and FAQs as static content initially. Add a CMS if Kaz needs to edit them independently of a deployment.
-- Start with public read endpoints for published articles. Store blog content in Postgres when production publishing is implemented. Decide how Kaz will publish articles before building any authoring or authentication UI.
-- Have Express validate, rate-limit, and route public form submissions to the agreed destination. Keep delivery credentials and message processing on the server. Decide whether to retain inquiries before adding database storage for them.
-- Keep blog and contact responsibilities in the same Express app. Revisit a shared contracts workspace if both apps need the same runtime schemas or types.
-- The planned production default is one domain with `/api` routed to Express. Containerize the API and run Postgres separately. AWS is a likely target, and service choices and deployment automation are still open.
+## Where to edit pages
 
-See [API contracts](API.md) for the frontend's expected request and response shapes and the [migration guide](MIGRATION.md) for public routes and launch checks.
+| Page family | React entry and content |
+| --- | --- |
+| Homepage | [main.tsx](../apps/web/src/main.tsx) and [HomePage.tsx](../apps/web/src/HomePage.tsx) |
+| Company | [company.tsx](../apps/web/src/company.tsx), [content](../apps/web/src/company-content.ts), and [routes](../apps/web/src/company-routes.ts) |
+| Services | [services.tsx](../apps/web/src/services.tsx), [content](../apps/web/src/service-content.json), and [routes](../apps/web/src/service-routes.ts) |
+| Industries | [industries.tsx](../apps/web/src/industries.tsx), [content](../apps/web/src/industry-content.json), and [routes](../apps/web/src/industry-routes.ts) |
+| Solutions and Technologies | [solutions.tsx](../apps/web/src/solutions.tsx) and [technologies.tsx](../apps/web/src/technologies.tsx) use [ProductPage](../apps/web/src/product-page.tsx) with their own [Solutions content](../apps/web/src/solution-content.json) and [Technologies content](../apps/web/src/technology-content.json) |
+| Our Work and case studies | [our-work.tsx](../apps/web/src/our-work.tsx) and [work content and aliases](../apps/web/src/work-content.json) |
+| Blog | [blog.tsx](../apps/web/src/blog.tsx) and [demo posts](../apps/web/src/demo-posts.ts) |
+| Contact | [contact.tsx](../apps/web/src/contact.tsx) and [EstimateForm](../apps/web/src/EstimateForm.tsx) |
+
+To add a page, update the family’s content and route mapping, then register the URL under the corresponding TSX entry in `page-metadata.json`. Use the clean path as the metadata key, such as `/company/awards`. The build emits `company/awards/index.html`. Check the URL directly, including any working aliases or navigation links.
+
+## Data and deployment boundaries
+
+The [API adapter](../apps/web/src/api.ts) returns local demo posts and an email-draft result when no API base URL is set. With a base URL configured, it makes HTTP requests as described in the [API contracts](API.md). Vite proxies `/api` to port 3002 in development. The [Express app factory](../apps/api/src/app.ts) registers the health route, and the [server entry](../apps/api/src/server.ts) starts the listener.
+
+The production plan is to add read-only blog endpoints and server-side inquiry delivery. PostgreSQL is the intended store if Kaz needs to manage published articles in the app. Docker packaging and AWS deployment are future work. The current GitHub Pages workflow publishes only the frontend.

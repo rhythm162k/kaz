@@ -1,0 +1,531 @@
+{
+  "blog": {
+    "/blog-kaz-software": {
+      "title": "Engineering Insights | Kaz Software"
+    },
+    "/blog/designing-for-field-teams": {
+      "title": "Designing software for teams in the field | Kaz Software"
+    },
+    "/blog": {
+      "title": "Engineering Insights | Kaz Software"
+    },
+    "/blog/making-legacy-integrations-work": {
+      "title": "Connecting to the systems your business already uses | Kaz Software"
+    },
+    "/blog/planning-a-custom-software-project": {
+      "title": "What to decide before a custom software project starts | Kaz Software"
+    }
+  },
+  "company": {
+    "/company/about-us": {
+      "title": "About Kaz Software | Software Company in Dhaka Since 2004",
+      "description": "Kaz Software is a software company in Dhaka, Bangladesh with 20+ years of experience. Learn how our team works and the quality standards we follow."
+    },
+    "/company/awards": {
+      "title": "Awards | Kaz Software",
+      "description": "Global awards and industry recognition highlighting Kaz Software’s innovation, workplace culture, and excellence in delivering high-impact technology solutions."
+    },
+    "/company/career": {
+      "title": "Career | Kaz Software",
+      "description": "Build your career at Kaz Software with mentorship, real-world projects, and global exposure across engineering, design, and business roles."
+    },
+    "/company": {
+      "title": "Company | Kaz Software",
+      "description": "Skilled professionals with strong academic backgrounds and long-term commitment, focused on creating reliable and thoughtful digital experiences."
+    },
+    "/company/people-culture": {
+      "title": "People & Culture | Kaz Software",
+      "description": "People-first culture at Kaz Software. 90% degree holders, collaborative innovation & 20+ years expertise. Build meaningful software with a team that cares."
+    },
+    "/company/why-us": {
+      "title": "Why Us | Kaz Software",
+      "description": "Two decades of engineering excellence, transparent delivery, and adaptable engagement models supporting growth across global markets."
+    }
+  },
+  "contact": {
+    "/contact": {
+      "title": "Contact Us | Kaz Software",
+      "description": "Contact Kaz Software by email, phone, or WhatsApp, or schedule a call."
+    }
+  },
+  "main": {
+    "/": {
+      "title": "Top Software Company in Bangladesh | Kaz Software Since 2004",
+      "description": "Kaz Software delivers custom applications, AI, product engineering, and digital solutions worldwide."
+    }
+  },
+  "industries": {
+    "/industries/e-commerce": {
+      "title": "eCommerce Solutions | Drive Sales & Customer Engagement | Kaz",
+      "description": "Custom eCommerce solutions: Build scalable online stores with payment integration, inventory management & 24/7 support. Expert development by Kaz Software."
+    },
+    "/industries/edtech": {
+      "title": "Build EdTech Platforms | Education Software Solutions | Kaz",
+      "description": "Custom EdTech software development: e-learning platforms, virtual classrooms, LMS, assessment tools. 20+ years experience. Deployed in 12+ countries globally."
+    },
+    "/industries/enterprise": {
+      "title": "Enterprise software in the ai era | Kaz Software",
+      "description": "Scale securely with enterprise software in the ai era from Kaz Software."
+    },
+    "/industries/fintech": {
+      "title": "FinTech Software Company | Trusted by Financial Leaders | Kaz",
+      "description": "Fintech solutions for the future. From banking software to investment management, we’re committed to building innovative solutions that meet the needs of today’s financial landscape."
+    },
+    "/industries/gaming": {
+      "title": "Gaming Industry Solutions | 20+ Years Experience | Kaz",
+      "description": "Innovative gaming software solutions with 20+ years of expertise, delivering immersive VR, AR, and multiplayer experiences that boost player engagement and game performance."
+    },
+    "/industries/government": {
+      "title": "Public Sector Software | Government & Agency Solutions | Kaz",
+      "description": "Kaz delivers secure, scalable e-Government solutions that boost citizen engagement by 35%, automate processes, ensure security, and modernize public services for agencies"
+    },
+    "/industries/healthcare": {
+      "title": "Digital Healthcare Solutions | AI, Cloud & Mobile | Kaz",
+      "description": "Kaz Software delivers secure, scalable healthcare software solutions including EMR/EHR systems, telehealth platforms, patient portals, and hospital management tools – reducing wait times by 60% and empowering 5,000+ professionals worldwide."
+    },
+    "/industries": {
+      "title": "Industries Solutions | Kaz Software",
+      "description": "Industry-focused software solutions across telecom, healthcare, fintech, eCommerce, manufacturing, edtech, and more built to drive efficiency, scalability, and innovation."
+    },
+    "/industries/manufacturing": {
+      "title": "Manufacturing Software | IoT, Automation & Analytics | Kaz",
+      "description": "Kaz delivers innovative manufacturing software solutions, including ERP systems, IoT integration, smart factory platforms, and automation tools to boost efficiency, reduce downtime by up to 35%,"
+    },
+    "/industries/ngo": {
+      "title": "Trusted NGO Software Partner | UNICEF, OXFAM & More | Kaz",
+      "description": "Systems designed to support donor reporting, regulatory alignment, secure data handling, and long-term operational stability."
+    },
+    "/industries/publishing": {
+      "title": "Digital Publishing Solutions | CMS & Workflow Automation",
+      "description": "Two decades of experience delivering platforms that improve editorial workflows, accelerate distribution, and strengthen audience connections."
+    },
+    "/industries/start-up": {
+      "title": "MVP Development for Startups | Agile & Affordable | Kaz",
+      "description": "Discover tailored software development for small business solutions that boost efficiency and elevate your startup's growth."
+    },
+    "/industries/tax-trade": {
+      "title": "Tax & Trade Software Solutions | Compliance & Regulatory | Kaz",
+      "description": "Custom tax & trade software: Regulatory compliance, automated reporting & VAT/sales tax management. 20+ years expertise serving global enterprises."
+    },
+    "/industries/telecom": {
+      "title": "Telecom IT Solutions | Billing, CRM & Network Management | Kaz",
+      "description": "Custom telecom software for mobile operators. Network management, billing systems, CRM, VAS integration. Partner with 2nd largest telco in Bangladesh."
+    }
+  },
+  "solutions": {
+    "/lms-development-company": {
+      "title": "LMS Development Company in Bangladesh | Kaz Software",
+      "description": "Kaz Software builds custom LMS platforms in Bangladesh: SCORM and xAPI courses, compliance tracking, certificates and AI tutors. Book a demo."
+    },
+    "/solutions/ai-call-center": {
+      "title": "AI Call Center | Product",
+      "description": "Kaz Software's AI voice call center answers your helpline in spoken Bangla. Callers ask in their own words and hear an answer taken only from your published documents. Your team sees every call, every transcript and every question the agent couldn't answer."
+    },
+    "/solutions/drone-based-solution": {
+      "title": "Drone-based Solution | Product | Air Doctor- Kaz",
+      "description": "Purpose-built aerial systems that support inspection, monitoring, and analysis through accurate data capture, safer workflows, and measurable operational gains."
+    },
+    "/solutions/field-sales-force-solution": {
+      "title": "Field Sales Force Solution | Product | Kaz Software",
+      "description": "Field sales force solutions enabling real-time data access, performance analytics, and seamless team coordination to improve productivity and customer engagement."
+    },
+    "/solutions/furniture-ecommerce-software": {
+      "title": "Furniture eCommerce | Product | Kaz Software",
+      "description": "Sell high-value collections using visual previews, analytics-driven insights, smooth checkout flows, and platforms designed for complex buying journeys."
+    },
+    "/solutions": {
+      "title": "best business software practices | Solutions by Kaz Software",
+      "description": "Discover best business software practices with Kaz Software and book a consultation today."
+    },
+    "/solutions/mis-platforms": {
+      "title": "Healthcare MIS software platforms for nonprofits | Kaz Software",
+      "description": "Explore healthcare mis software platforms that centralize data, reporting, and workflows for nonprofits. Talk to Kaz Software’s experts today."
+    },
+    "/solutions/omnisight-marketing-analytics/custom-cms": {
+      "title": "Custom CMS | Product | Kaz Software",
+      "description": "Custom content management systems: Bespoke CMS development, role-based access, API integration & ongoing support. Enterprise solutions by Kaz Software."
+    },
+    "/solutions/omnisight-marketing-analytics": {
+      "title": "Marketing Analytics Software Bangladesh | Omnisight",
+      "description": "Explore software development process for startups. Simplify content management and elevate your digital presence with us."
+    },
+    "/solutions/omnisight-marketing-analytics/wordpress": {
+      "title": "WordPress | CMS | Product | Kaz Software",
+      "description": "Expert WordPress development services from Kaz Software: custom themes, plugins, SEO-friendly designs, performance optimization, and ongoing support for scalable, user-friendly business websites."
+    }
+  },
+  "our-work": {
+    "/our-work/bandscore9": {
+      "title": "BandScore9 | Kaz Software",
+      "description": "Discover how Kaz Software built BandScore9  - an AI-driven IELTS speaking platform delivering real-time Band 9 feedback, mock tests, personalized coaching, and peer practice rooms for 20,000+ learners worldwide using Flutter, React, .NET, and AWS."
+    },
+    "/our-work/berger-paints-bangladesh": {
+      "title": "Berger Paints Bangladesh | Kaz Software",
+      "description": "Ambassador platform for Berger Paints: Automated lead tracking, KYC verification & instant wallet payouts. Youth-driven sales engagement by Kaz Software."
+    },
+    "/our-work/berger-paints-corporate-website": {
+      "title": "Berger Paints – Corporate Website & eCom | Kaz Software",
+      "description": "Explore how Kaz Software built Berger Paints' corporate website and eCommerce platform, serving 500,000+ buyers and generating 1.2M+ annual brand impressions."
+    },
+    "/our-work/care-bangladesh": {
+      "title": "Connecting diverse programs across demanding field environments | Kaz Software",
+      "description": "A centralized humanitarian MIS connecting programs, beneficiaries, field operations, donor reporting, and real-time insights across complex field environments."
+    },
+    "/our-work/ccdb": {
+      "title": "CCDB | Kaz Software",
+      "description": "CCDB case study: Monitoring & evaluation platform for NGO project management. .NET web app + Android field data collection. Digital transformation by Kaz Software."
+    },
+    "/our-work/confidoo": {
+      "title": "Confidoo | Kaz Software",
+      "description": "See how Kaz Software built Confidoo – a real-time enterprise task management app inspired by stock market dynamics - integrated with Microsoft Teams using .NET Core, Azure, Angular, and SignalR for enhanced productivity and engagement."
+    },
+    "/our-work/dairy-applications": {
+      "title": "Dairy Applications | Kaz Software",
+      "description": "Discover how Kaz Software built an IoT-powered platform for Dairy Applications using Raspberry Pi, native Android/iOS apps, and offline syncing to automate feeding, reduce costs by up to 7%, and boost milk production on dairy farms."
+    },
+    "/our-work/dtclms": {
+      "title": "An AI-enabled learning management platform | Kaz Software",
+      "description": "Learn how Kaz built DTCLMS, a role-based LMS that delivers SCORM and xAPI courses, tracks compliance training, issues verifiable certificates, and supports learners with an AI tutor."
+    },
+    "/our-work/encue": {
+      "title": "EnCue | Kaz Software",
+      "description": "Discover how Kaz Software developed EnCue for Octava  - a real-time mobile and web platform that enriches classical concert experiences with synchronized insights, customizable content, and scalable cloud delivery for global audiences."
+    },
+    "/our-work/giz": {
+      "title": "GIZ | Kaz Software",
+      "description": "Learn how Kaz built a fund navigator that maps 500+ climate projects and 100+ funding sources, helping agencies access global climate finance."
+    },
+    "/our-work/good-neighbours": {
+      "title": "Good Neighbors | Kaz Software",
+      "description": "Custom MIS development for NGOs and nonprofits. Project tracking, GPS-enabled surveys, budget management. Transform paper workflows into digital systems."
+    },
+    "/our-work/hakma": {
+      "title": "Hakma | Kaz Software",
+      "description": "A scalable learning and publishing platform delivering gamified audio-visual content for young audiences, with parental controls and a robust content management ecosystem."
+    },
+    "/our-work/hatil": {
+      "title": "Connecting showroom experience with digital commerce at scale | Kaz Software",
+      "description": "A unified web and mobile commerce ecosystem connecting product discovery, visualization, orders, inventory, delivery, and physical showrooms."
+    },
+    "/our-work/hts-rcp": {
+      "title": "HTS C and RCP | Kaz Software",
+      "description": "Enterprise HTS classification platform: Automate tariff codes, duty rates & FDA/EPA compliance. 150,000+ classifications processed by Kaz Software."
+    },
+    "/our-work": {
+      "title": "Explore Custom Software Solutions | Kaz Software - Learn About Pricing",
+      "description": "Explore our custom software solutions and see results. Learn about custom software pricing and how we deliver value."
+    },
+    "/our-work/interacti": {
+      "title": "iNTERACTi | Kaz Software",
+      "description": "A gamified presentation and training platform enabling real-time polls, quizzes, and interactive content for meetings, classrooms, and large-scale events."
+    },
+    "/our-work/joylist": {
+      "title": "Custom Software Development Cost by Kaz Software | Expert Solutions for Startups",
+      "description": "Discover how Kaz Software helps startups with custom software development cost-efficiently, delivering scalable solutions."
+    },
+    "/our-work/kreebo": {
+      "title": "Balancing creative AI with safety, speed, and scale | Kaz Software",
+      "description": "An AI-powered storytelling platform helping children turn ideas into illustrated stories through guided conversations, creative tools, and safe interactive experiences."
+    },
+    "/our-work/novo-nordisk": {
+      "title": "Novo Nordisk | Kaz Software",
+      "description": "Kaz Software built a streamlined ta/da expense control system inside their erp"
+    },
+    "/our-work/oxfam-bangladesh-refugee-sanitation": {
+      "title": "OXFAM Bangladesh – Refugee Sanitation Ma | Kaz Software",
+      "description": "OXFAM refugee camp solution: Spatial AI predicting sanitation needs for 15,000+ latrines. Offline mobile app & real-time dashboards by Kaz Software."
+    },
+    "/our-work/oxfam-bangladesh": {
+      "title": "OXFAM Bangladesh | Kaz Software",
+      "description": "OXFAM climate advocacy platform: Map flooding, erosion & displacement across Bangladesh. 50,000+ community voices visualized. Built by Kaz Software."
+    },
+    "/our-work/p1ston": {
+      "title": "Connecting fragmented workflows without replacing existing systems | Kaz Software",
+      "description": "A multi-tenant SaaS platform giving manufacturers and distributors real-time supply chain visibility, automated workflows, and seamless ERP connectivity."
+    },
+    "/our-work/pksf": {
+      "title": "PKSF | Kaz Software",
+      "description": "A digital platform enabling real-time project oversight, fund tracking, and beneficiary monitoring to support large-scale climate resilience programs."
+    },
+    "/our-work/qfc": {
+      "title": "QFC | Kaz Software",
+      "description": "Treaty database for Qatar Financial Centre: 1,500+ digitized tax agreements with responsive Angular.js interface. Financial platform by Kaz Software."
+    },
+    "/our-work/robi-axiata": {
+      "title": "Robi Axiata | Kaz Software",
+      "description": "Learn how Kaz built a telecom eCommerce system with 100% uptime that supports a million users buying devices, plans, and account services."
+    },
+    "/our-work/swiss-contact": {
+      "title": "Swisscontact | Kaz Software",
+      "description": "See how Kaz developed Swisscontact’s B-SkillFUL MIS, managing 40,000 trainees, training providers, and donor reporting."
+    },
+    "/our-work/the-british-red-cross": {
+      "title": "The British Red Cross | Kaz Software",
+      "description": "\nDiscover how Kaz Software developed a mobile-first emergency response platform for the British Red Cross, enabling real-time incident reporting, FSCD validation, GIS mapping, and volunteer coordination in Dhaka's urban disasters."
+    },
+    "/our-work/thompson-reuters": {
+      "title": "Thomson Reuters | Kaz Software",
+      "description": "Learn how Kaz built an AI system that analyzes legal documents, extracts key clauses, and ensures compliance for enterprise law teams worldwide."
+    },
+    "/our-work/unicef-alternative-learning": {
+      "title": "UNICEF Bangladesh – Alternative Learning | Kaz Software",
+      "description": "Kaz built UNICEF's real-time learning platform for 25,000+ Bangladesh youth. Offline data collection, role-based dashboards, scalable to 100,000+"
+    },
+    "/our-work/unicef": {
+      "title": "UNICEF Bangladesh – Joint Response Project | Kaz Software",
+      "description": "Case study: Kaz Software's education management system empowering UNICEF to deliver humanitarian education programs in Cox's Bazar refugee settlements."
+    },
+    "/our-work/us-embassy-learning-portal": {
+      "title": "US Embassy–funded learning portal | Kaz Software",
+      "description": "Learn how Kaz built an LMS and CMS supporting 50K+ learners and 18K+ ebook downloads, creating Bangladesh’s digital learning hub."
+    },
+    "/our-work/virus-sheild-biosciences": {
+      "title": "An AI-enabled learning management platform | Kaz Software",
+      "description": "Learn how Kaz built DTCLMS, a role-based LMS that delivers SCORM and xAPI courses, tracks compliance training, issues verifiable certificates, and supports learners with an AI tutor."
+    },
+    "/our-work/world-bank-supplier-marketplace": {
+      "title": "World Bank–funded supplier marketplace | Kaz Software",
+      "description": "Learn how Kaz built a B2B platform that connects 12,000+ women-led SMEs with institutional buyers, driving $6.8M+ in transactions."
+    },
+    "/our-work/world-vision-bangladesh": {
+      "title": "World Vision Bangladesh | Kaz Software",
+      "description": "Cultural storytelling for World Vision: Visual learning tools overcoming literacy barriers in rural communities. 15,000+ created artworks by Kaz Software."
+    },
+    "/our-work/yourview": {
+      "title": "Yourview | Kaz Software",
+      "description": "YourView social app case study: Real-time location-based conversations, Facebook integration & AWS scalability. Cost-effective startup solution by Kaz."
+    },
+    "/ourwork": {
+      "title": "Explore Custom Software Solutions | Kaz Software - Learn About Pricing",
+      "description": "Explore our custom software solutions and see results. Learn about custom software pricing and how we deliver value."
+    },
+    "/portfolio/ai-farming-inc": {
+      "title": "Turning complex growing conditions into practical everyday farming decisions | Kaz Software",
+      "description": "An AI-powered plant management platform helping urban farmers plan crops, monitor growth, diagnose plant health, manage irrigation, and optimize everyday gardening decisions."
+    },
+    "/portfolio/aidfast": {
+      "title": "Bringing Bangladesh’s fragmented healthcare information into one accessible platform | Kaz Software",
+      "description": "A digital healthcare platform helping people discover doctors, diagnostics, ambulances, pharmacies, blood services, and other essential care providers across Bangladesh more easily."
+    },
+    "/portfolio/bromberg": {
+      "title": "Matching the right medical interpreter when every minute matters | Kaz Software",
+      "description": "An on-demand medical interpretation platform matching healthcare professionals with qualified interpreters for real-time video consultations and collaborative medical document interpretation."
+    },
+    "/portfolio/care-bangladesh": {
+      "title": "Connecting diverse programs across demanding field environments | Kaz Software",
+      "description": "A centralized humanitarian MIS connecting programs, beneficiaries, field operations, donor reporting, and real-time insights across complex field environments."
+    },
+    "/portfolio/dignify": {
+      "title": "Turning creator support into a secure, scalable digital marketplace | Kaz Software",
+      "description": "A mobile-first content marketplace enabling African creators to monetize their work through paid content, diaspora sponsorship, wallet payments, and secure digital access."
+    },
+    "/portfolio/hatil": {
+      "title": "Connecting showroom experience with digital commerce at scale | Kaz Software",
+      "description": "A unified web and mobile commerce ecosystem connecting product discovery, visualization, orders, inventory, delivery, and physical showrooms."
+    },
+    "/portfolio/htc-vive": {
+      "title": "Rethinking game interaction for a world beyond the screen | Kaz Software",
+      "description": "A first-person VR shooter built for HTC VIVE, exploring immersive interaction, usability, hardware integration, and new approaches to virtual reality game design."
+    },
+    "/portfolio": {
+      "title": "Portfolio (List) | Kaz Software",
+      "description": ""
+    },
+    "/portfolio/jti-sales-360": {
+      "title": "Keeping JTI’s field operations moving, even without constant connectivity | Kaz Software",
+      "description": "A centralized retail execution platform helping JTI manage POSM distribution, inventory, surveys, audits, field tasks, customer insights, and daily marketing operations."
+    },
+    "/portfolio/kreebo": {
+      "title": "Balancing creative AI with safety, speed, and scale | Kaz Software",
+      "description": "An AI-powered storytelling platform helping children turn ideas into illustrated stories through guided conversations, creative tools, and safe interactive experiences."
+    },
+    "/portfolio/omnisql": {
+      "title": "Moving enterprise data without disrupting the systems running it | Kaz Software",
+      "description": "A SQL Server data platform for discovering, replicating, masking, retaining, and monitoring enterprise data while keeping infrastructure under the customer’s control."
+    },
+    "/portfolio/p1ston": {
+      "title": "Connecting fragmented workflows without replacing existing systems | Kaz Software",
+      "description": "A multi-tenant SaaS platform giving manufacturers and distributors real-time supply chain visibility, automated workflows, and seamless ERP connectivity."
+    },
+    "/portfolio/togaos": {
+      "title": "Turning fragmented freight and financial workflows into one connected system | Kaz Software",
+      "description": "A multi-tenant logistics platform designed to manage shipments, invoicing, payments, customer credit, operational data, and automated WhatsApp communication in one system."
+    },
+    "/portfolio/unesco": {
+      "title": "Turning everyday language into instructions a robot can execute | Kaz Software",
+      "description": "An AI-powered STEM robotics platform enabling young learners to control a physical robot through natural voice instructions and interactive mobile controls."
+    },
+    "/portfolio/unicef-cyber-security-teacher-training": {
+      "title": "Turning complex cyber risks into lessons teachers could actually practice | Kaz Software",
+      "description": "An interactive cyber security training course helping secondary school teachers recognize digital threats, practice safer decisions, and strengthen everyday online awareness skills."
+    },
+    "/portfolio/unicef-gender-transformative-teacher-training-course": {
+      "title": "Turning gender awareness into meaningful changes inside the classroom | Kaz Software",
+      "description": "An interactive digital training course helping secondary school teachers recognize gender inequality, reflect on classroom practices, and create more inclusive learning environments."
+    },
+    "/portfolio/unicef-les": {
+      "title": "Turning complex learning outcomes into clear, usable education data | Kaz Software",
+      "description": "A centralized digital platform helping teachers assess student performance, monitor learning progress, and generate actionable insights across Bangladesh’s secondary education system."
+    },
+    "/portfolio/unicef-mother-at-work": {
+      "title": "Turning seven maternity standards into measurable factory-level compliance | Kaz Software",
+      "description": "A digital platform helping factories and program partners assess, verify, monitor, and report maternity protection and breastfeeding standards across Bangladesh’s garment sector."
+    },
+    "/portfolio/veny": {
+      "title": "Connecting a fragmented travel journey without adding another fragmented app | Kaz Software",
+      "description": "An AI-powered travel companion combining real-time flight intelligence, airport navigation, contextual assistance, and travel services across the passenger’s entire journey."
+    },
+    "/portfolio/virus-shield-bioscience": {
+      "title": "Turning aerial imagery into precise agricultural action | Kaz Software",
+      "description": "An intelligent agricultural drone platform combining machine learning, real-time video analysis, GIS mapping, and drone automation to detect crop diseases and enable targeted treatment."
+    },
+    "/portfolio/webevv": {
+      "title": "Connecting verified care visits with complex billing and payer workflows | Kaz Software",
+      "description": "A multi-tenant home healthcare platform connecting caregiver scheduling, location-verified visits, care documentation, automated billing, and payer workflows in one operational system."
+    }
+  },
+  "services": {
+    "/services/digital-design-daas": {
+      "title": "Design as a Service (DaaS) & AI Design | Kaz Software",
+      "description": "Design as a Service by Kaz Software delivers expert UI/UX, product, and brand design with fast turnaround, certified designers, and seamless collaboration."
+    },
+    "/services/digital-marketing": {
+      "title": "Digital Marketing Services & Growth Solutions | Kaz Software",
+      "description": "Data-driven digital marketing services by Kaz Software. SEO, social media, content, email automation, and analytics to boost visibility and ROI."
+    },
+    "/services": {
+      "title": "Custom Software Development in Bangladesh | Kaz Software",
+      "description": "Kaz Software builds custom software, cloud, AI and QA solutions in Dhaka, Bangladesh, with IT consulting and global delivery since 2004."
+    },
+    "/services/it-consulting": {
+      "title": "IT Consulting Services & Technology Advisory | Kaz Software",
+      "description": "Expert IT consulting services by Kaz Software. Align technology with business goals through cloud, security, transformation, and strategic advisory."
+    },
+    "/services/it-maintenance-support": {
+      "title": "Software Maintenance & IT Support Services | Kaz Software",
+      "description": "Reliable IT maintenance and support services with L1–L3 coverage. Kaz Software ensures uptime, performance, security, and long-term system stability."
+    },
+    "/services/performance-testing-service": {
+      "title": "Performance Testing Service | Kaz Software",
+      "description": "Optimize application speed and reliability with professional performance testing services. Detect issues early and deliver high-performing digital experiences."
+    },
+    "/services/software-engineering-desktop": {
+      "title": "Custom Desktop App Development Company | Kaz Software",
+      "description": "Custom desktop application development focused on performance, security, and long-term reliability. Kaz Software builds scalable desktop solutions for business."
+    },
+    "/services/software-engineering-mobile": {
+      "title": "Custom Mobile App Development Company | Kaz Software",
+      "description": "Custom mobile app development for iOS and Android. Kaz Software builds secure, scalable, high-performance mobile applications from idea to launch."
+    },
+    "/services/software-engineering-web": {
+      "title": "Web Application Development Services | Kaz Software",
+      "description": "Scalable, secure web application development built with thoughtful engineering. From ideation to launch, Kaz Software delivers high-performance web solutions."
+    },
+    "/services/software-quality-assurance": {
+      "title": "Software Testing & Quality Assurance Services | Kaz Software",
+      "description": "End-to-end software quality assurance and testing services. Kaz Software ensures secure, reliable, and high-performing software through rigorous QA."
+    },
+    "/services/staff-augmentation": {
+      "title": "Dedicated IT Team & Staff Augmentation Services | Kaz Software",
+      "description": "Extend your IT team with experienced developers from Kaz Software. Flexible staffing, expert talent, and smooth integration for short- or long-term projects."
+    }
+  },
+  "technologies": {
+    "/technologies/ai-development": {
+      "title": "custom ai solutions for fortune 500 | Kaz Software",
+      "description": "Partner with Kaz Software for custom ai solutions for fortune 500 leaders that boost efficiency and innovation. Book a consult today."
+    },
+    "/technologies/android-development": {
+      "title": "Android Development Services Company | Kaz Software",
+      "description": "Kaz Software offers expert Android development services: build high-performance, customizable native apps with seamless integrations, optimized UI, and ongoing support to reach over 3 billion devices worldwide."
+    },
+    "/technologies/aws-development": {
+      "title": "AWS Development Services Company | Kaz Software",
+      "description": "AWS development services by Kaz Software: cloud architecture, migration, optimization & support. Scalable, secure solutions with 20+ years expertise. Build on AWS today."
+    },
+    "/technologies/azure-development": {
+      "title": "Azure Development Services Company | Kaz Software",
+      "description": "Cloud solutions built on Microsoft Azure to support secure integration, dynamic scalability, advanced analytics, and high-availability systems for growing businesses."
+    },
+    "/technologies/dot-net-development": {
+      "title": "Hire dot net developers remotely from bangladesh",
+      "description": "Partner with Kaz Software for .NET solutions that scale. 20+ years building secure, high-performance applications across 10+ industries. From consulting to deployment - we deliver."
+    },
+    "/technologies/ecommerce": {
+      "title": "E-commerce Development Services Company | Kaz Software",
+      "description": "Build high-performance eCommerce stores with Kaz Software. Custom development, payment gateways, inventory systems & personalization. 200+ projects delivered."
+    },
+    "/technologies/ecommerce/magneto": {
+      "title": "Magento Development Services Company | Kaz Software",
+      "description": "Kaz Software delivers expert Magento development: scalable, customizable online stores with custom themes, extensions, SEO optimization, system integrations, and ongoing support – powering high-performance eCommerce experiences."
+    },
+    "/technologies/ecommerce/woocommerce": {
+      "title": "WooCommerce Development Services Company | Kaz Software",
+      "description": "Expert WooCommerce development: custom stores, plugin integration, payment gateways & ongoing support. Cost-effective WordPress eCommerce by Kaz Software."
+    },
+    "/technologies/flutter-development": {
+      "title": "Hire flutter developers remotely from bangladesh",
+      "description": "Expert Flutter development for cross-platform mobile apps. Single codebase for iOS & Android. Fast development, beautiful UI, high performance. Dart experts."
+    },
+    "/technologies/frontend-development/angular": {
+      "title": "Angular Development Services Company",
+      "description": "Kaz Software provides expert Angular development: build robust, modular enterprise web applications and PWAs with two-way data binding, dependency injection, performance optimization, and ongoing support for scalable frontends."
+    },
+    "/technologies/frontend-development": {
+      "title": "Hire frontend developers remotely from bangladesh",
+      "description": "Discover how Kaz Software provides innovative software development services for startups, ensuring success and scalability."
+    },
+    "/technologies/frontend-development/react": {
+      "title": "React Development Services Company",
+      "description": "Build high-performance React applications with Kaz Software. Component-based architecture, SEO optimization & rich user interactions. 200+ projects."
+    },
+    "/technologies": {
+      "title": "Technology Stack and Expertise | Kaz Software",
+      "description": "Explore Kaz Software's technology stack: Java, Python, Node.js, React, Angular, AWS, Azure. Expert backend, frontend, mobile & cloud development services."
+    },
+    "/technologies/ios-development": {
+      "title": "iOS Development Services Company | Kaz Software",
+      "description": "iOS development services: Native Swift apps with seamless UX, robust security & Apple ecosystem integration. Professional iOS solutions by Kaz Software."
+    },
+    "/technologies/ios-wearable-device-development": {
+      "title": "iOS Wearable Development Services Company | Kaz Software",
+      "description": "Expert iOS wearable app development for Apple Watch & connected devices. Real-time health monitoring, seamless integration, and optimized performance by Kaz."
+    },
+    "/technologies/java-development": {
+      "title": "Hire Java developers remotely from bangladesh",
+      "description": "Enterprise-grade Java development services delivering secure, scalable applications with long-term stability, cross-platform support, and proven performance at scale."
+    },
+    "/technologies/my-sql-development": {
+      "title": "MySQL Development Services Company",
+      "description": "Design reliable databases with optimized queries, secure storage, smooth migrations, and monitoring built to support demanding workloads and long-term stability."
+    },
+    "/technologies/node-js-development": {
+      "title": "Hire Node.js developers remotely from bangladesh",
+      "description": "Expert Node.js development by Kaz Software: build high-performance, scalable real-time applications, APIs, and microservices with non-blocking architecture, performance optimization, and ongoing support for modern web solutions."
+    },
+    "/technologies/omnisight-marketing-analytics": {
+      "title": "Technology Stack and Expertise | Kaz Software",
+      "description": "Explore Kaz Software's technology stack: Java, Python, Node.js, React, Angular, AWS, Azure. Expert backend, frontend, mobile & cloud development services."
+    },
+    "/technologies/php-development": {
+      "title": "Hire php developers remotely from bangladesh",
+      "description": "Explore Kaz Software, a leading software development company, for PHP solutions ensuring quality, scalability, and innovation."
+    },
+    "/technologies/php-development/laravel": {
+      "title": "Hire laravel developers remotely from bangladesh",
+      "description": "Discover how Kaz Software delivers innovative Laravel-based custom software solutions tailored to meet your unique requirements."
+    },
+    "/technologies/python": {
+      "title": "Hire python developers remotely from bangladesh",
+      "description": "Well-structured applications engineered to run consistently across environments while supporting APIs and connected services."
+    },
+    "/technologies/sql-server-development": {
+      "title": "SQL Server Development Services Company",
+      "description": "From schema design to optimization and long-term support, our approach ensures stable operations, reliable reporting, and efficient data handling."
+    },
+    "/technologies/vr-development": {
+      "title": "VR Development Services Company | Kaz Software",
+      "description": "Transform your business with VR technology. Custom VR app development for training, marketing & simulation. Cross-platform support for all major headsets."
+    }
+  }
+}

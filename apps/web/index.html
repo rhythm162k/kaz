@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Kaz Software delivers custom applications, AI, product engineering, and digital solutions worldwide.">
-  <title>Top Software Company in Bangladesh | Kaz Software Since 2004</title>
-  <link rel="icon" href="homepage/assets/kaz-wordmark.png" type="image/png">
+  {{description}}
+  <title>{{title}}</title>
+  <link rel="icon" href="{{root}}homepage/assets/kaz-wordmark.png" type="image/png">
 </head>
-<body id="top">
+<body id="top"{{pageAttribute}}>
   <div id="root"></div>
-  <script type="module" src="./src/main.tsx"></script>
+  <script type="module" src="{{root}}src/{{entry}}.tsx"></script>
 </body>
 </html>

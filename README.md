@@ -1,27 +1,43 @@
 # Kaz Software redesign
 
-This repository uses npm workspaces with a single root lockfile.
+The public site is a multi-page React and TypeScript app. Vite builds the static pages for GitHub Pages. An Express workspace supplies the API health endpoint and is the starting point for future blog and inquiry endpoints.
 
-- `apps/web` contains the React homepage, Company pages, Our Work and case studies, the Services, Technologies, Solutions, and Industries pages, Contact Us, and the demo blog.
-- `apps/api` contains the Express server.
-- `.github/workflows/ci.yml` installs dependencies, tests both apps, and builds both apps.
+## Run locally
 
-From the repository root, run `npm ci`, then `npm run dev` for the frontend and `npm run dev:api` in a second terminal for Express. Express listens on `127.0.0.1:3002` by default and serves `GET /api/health`. Vite proxies `/api` to that address in development.
+Use Node.js 22.12 or newer. CI uses Node.js 24. Run these commands from the repository root.
 
-Run `npm test` for both workspaces and `npm run build` to type-check and build them. To run the compiled API, use `npm run start --workspace @kaz/api`.
+```sh
+npm ci
+npm run dev
+```
 
-The local crawl reference lives in `site-reference/wix-captures/` and `site-reference/report.json`. Git ignores both paths and the production build uses neither.
+Open the URL printed by Vite. The default frontend runs with three demo blog posts and an email-draft contact flow. To run Express alongside it, open a second terminal.
 
-## Publish the static site to GitHub Pages
+```sh
+npm run dev:api
+curl http://127.0.0.1:3002/api/health
+```
 
-After the [Pages workflow](.github/workflows/pages.yml) is on the default branch, select **GitHub Actions** under **Settings → Pages → Build and deployment → Source**. Then open **Actions → Publish GitHub Pages** and use **Run workflow** on the default branch.
+## Check and preview a build
 
-The workflow builds the web workspace and publishes `apps/web/dist/`. The homepage, Company pages, portfolio, Services, Technologies, Solutions, Industries, Contact Us, and demo blog run on static hosting. The contact and estimate forms open an email draft in demo mode.
+```sh
+npm test
+npm run build
+npm run preview
+```
 
-## Project guide
+The web output is in `apps/web/dist/`. The API compiles to `apps/api/dist/`. Use `npm run start --workspace @kaz/api` to run the compiled API.
 
-- [Architecture](docs/ARCHITECTURE.md) explains the workspaces, data flow, and planned production stack.
-- [Design guide](docs/DESIGN.md) records the visual conventions, mobile behavior, and motion patterns.
-- [API contracts](docs/API.md) covers demo behavior, environment setup, and frontend endpoints.
-- [Migration and launch checks](docs/MIGRATION.md) covers the Wix evidence, public URLs, and cutover checks.
-- [Agent instructions](AGENTS.md) covers how to make and verify changes in this repository.
+## Publish the static preview
+
+Enable GitHub Actions as the Pages source in the repository settings, then run the [Publish GitHub Pages workflow](.github/workflows/pages.yml) from the branch to preview. It builds the frontend and publishes `apps/web/dist/`. Vite generates a real HTML entry for every registered URL, including nested pages.
+
+## Find the right guide
+
+| Task | Guide |
+| --- | --- |
+| Add or edit a page, change routing, or find a shared component | [Architecture](docs/ARCHITECTURE.md) |
+| Match page layouts, typography, motion, or mobile behavior | [Design](docs/DESIGN.md) |
+| Connect the blog or inquiry form to an API | [API contracts](docs/API.md) |
+| Compare the redesign with Wix or prepare a production cutover | [Migration and launch checks](docs/MIGRATION.md) |
+| Make and verify a repository change | [Contributor and agent instructions](AGENTS.md) |
