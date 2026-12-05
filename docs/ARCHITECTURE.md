@@ -6,7 +6,7 @@ The monorepo uses npm workspaces and a single lockfile. The web and API workspac
 | --- | --- | --- |
 | `apps/web` | React pages, static content, media, interactions, and the browser API adapter | `apps/web/dist/` |
 | `apps/api` | The Express app and server process | `apps/api/dist/` |
-| `.github/workflows` | CI for both workspaces and manual publication of the static web build | CI results and the GitHub Pages artifact |
+| `.github/workflows` | CI for both workspaces and static web publication on pushes to `main` or manual runs | CI results and the GitHub Pages artifact |
 
 ## How a page loads
 

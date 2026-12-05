@@ -30,7 +30,7 @@ The web output is in `apps/web/dist/`. The API compiles to `apps/api/dist/`. Use
 
 ## Publish the static preview
 
-Enable GitHub Actions as the Pages source in the repository settings, then run the [Publish GitHub Pages workflow](.github/workflows/pages.yml) from the branch to preview. It builds the frontend and publishes `apps/web/dist/`. Vite generates a real HTML entry for every registered URL, including nested pages.
+Enable GitHub Actions as the Pages source in the repository settings. Every push to `main` starts the [Publish GitHub Pages workflow](.github/workflows/pages.yml). You can also start it from the Actions tab. The workflow builds the frontend and publishes `apps/web/dist/`. Vite generates a real HTML entry for every registered URL, including nested pages.
 
 ## Find the right guide
 
