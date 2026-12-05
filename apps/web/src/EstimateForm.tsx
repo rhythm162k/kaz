@@ -1,9 +1,13 @@
 import { useState, type SubmitEvent } from 'react';
 import { siteApi } from './api';
 
-export function EstimateForm({ idPrefix, submitLabel = 'Submit', demo = false }: { idPrefix: string; submitLabel?: string; demo?: boolean }) {
+const sendsViaApi = Boolean(import.meta.env.VITE_API_BASE_URL?.trim());
+
+export function EstimateForm({ idPrefix, demo = false }: { idPrefix: string; demo?: boolean }) {
   const [pending, setPending] = useState(false);
   const [status, setStatus] = useState('');
+  const draftNoteId = `${idPrefix}-draft-note`;
+  const submitLabel = sendsViaApi ? (demo ? 'Request a demo' : 'Send inquiry') : 'Open email draft';
 
   async function submit(event: SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -43,7 +47,7 @@ export function EstimateForm({ idPrefix, submitLabel = 'Submit', demo = false }:
         <input id={`${idPrefix}-name`} name="name" required autoComplete="name" />
       </>}
       <label htmlFor={`${idPrefix}-email`}>Email</label>
-      <input id={`${idPrefix}-email`} name="email" type="email" required={!demo || Boolean(import.meta.env.VITE_API_BASE_URL?.trim())} autoComplete="email" />
+      <input id={`${idPrefix}-email`} name="email" type="email" required={!demo || sendsViaApi} autoComplete="email" />
       {demo && <>
         <label htmlFor={`${idPrefix}-phone`}>Phone</label>
         <input id={`${idPrefix}-phone`} name="phone" type="tel" autoComplete="tel" />
@@ -52,8 +56,9 @@ export function EstimateForm({ idPrefix, submitLabel = 'Submit', demo = false }:
       </>}
       <label htmlFor={`${idPrefix}-message`}>{demo ? 'Tell us about your programs' : 'Message'}</label>
       <textarea id={`${idPrefix}-message`} name="message" rows={4} />
-      <button className="button" type="submit" disabled={pending}>
-        {pending ? 'Sending…' : submitLabel} <span className="link-arrow" aria-hidden="true">↗</span>
+      {!sendsViaApi && <p className="form-note" id={draftNoteId}>Review and send the draft in your email app.</p>}
+      <button className="button" type="submit" disabled={pending} aria-describedby={sendsViaApi ? undefined : draftNoteId}>
+        {pending && sendsViaApi ? 'Sending…' : submitLabel} <span className="link-arrow" aria-hidden="true">↗</span>
       </button>
       <p className="form-status" role="status">{status}</p>
     </form>

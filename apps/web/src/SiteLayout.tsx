@@ -87,7 +87,7 @@ function SiteFooter({ siteRoot, isContactPage }: { siteRoot: string; isContactPa
             <SocialLinks />
           </div>
           <div className="office"><h3>Bangladesh</h3><p>35/5 Shantinagar, Dhaka 1217</p><a href="tel:+8801795339300">+880 1795 339 300</a><a href="mailto:info@kaz.com.bd">info@kaz.com.bd</a></div>
-          <div className="office"><h3>Switzerland</h3><p>Greyerzstrasse 20CH-3013 Bern</p><a href="tel:+41763217963">+41 (0) 76 321 79 63</a><a href="mailto:info.ch@kaz.com.bd">info.ch@kaz.com.bd</a></div>
+          <div className="office"><h3>Switzerland</h3><p>Greyerzstrasse 20, CH-3013 Bern</p><a href="tel:+41763217963">+41 (0) 76 321 79 63</a><a href="mailto:info.ch@kaz.com.bd">info.ch@kaz.com.bd</a></div>
         </div>
         <div className="footer-extras">
           <div className="badges"><a href="https://www.goodfirms.co/company/kaz-software-limited"><img src={asset('original/footer-05.webp')} alt="top-software-development-companies" decoding="async" loading="lazy" /></a><a href="https://contest2025.bestasiainnovation.hk/2025-winners-and-certificate-of-merits/"><img src={asset('original/footer-06.webp')} alt="Gold-Award-2-hongkong-2025" decoding="async" loading="lazy" /></a></div>
@@ -138,7 +138,7 @@ export function SiteLayout({ children, siteRoot = './', isContactPage = false }:
 
   <dialog id="estimate-dialog" aria-labelledby="estimate-title">
     <div className="dialog-header"><h2 id="estimate-title">Tell us about your project</h2><button type="button" data-close-dialog aria-label="Close estimate form">×</button></div>
-    <p>Share a few details, and one of our advisors will reach out to guide you through the next steps.</p>
+    <p>Share a few details about the software you’d like to build.</p>
     <EstimateForm idPrefix="dialog" />
   </dialog>
   <template id="estimate-confirmation">Thanks, one of our tech experts will reach out to you soon.</template>

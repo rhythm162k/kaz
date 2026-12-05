@@ -204,7 +204,7 @@ function Experience() {
           <div className="section-heading"><h2 id="experience-title">Kaz Software at a glance</h2></div>
       <dl className="metrics">
   <div className="metric"><dt>Years in Operation</dt><dd className="metric-value"><span className="count" data-count="20+">20+</span></dd><dd className="metric-note">Building enduring partnerships</dd></div>
-  <div className="metric"><dt>Countries on Our Map</dt><dd className="metric-value"><span className="count" data-count="35">35</span></dd><dd className="metric-note">Expanding global reach</dd></div>
+  <div className="metric"><dt>Countries on Our Map</dt><dd className="metric-value"><span className="count" data-count="35+">35+</span></dd><dd className="metric-note">Expanding global reach</dd></div>
   <div className="metric"><dt>Savings for Clients</dt><dd className="metric-value"><span className="count" data-count="$100M+">$100M+</span></dd><dd className="metric-note">Delivering fuel for growth</dd></div>
   <div className="metric"><dt>Software Launched</dt><dd className="metric-value"><span className="count" data-count="250+">250+</span></dd><dd className="metric-note">Securing revenue with every launch</dd></div>
   <div className="metric"><dt>Companies</dt><dd className="metric-value"><span className="count" data-count="200+">200+</span></dd><dd className="metric-note">Fortune 500 to Startups</dd></div>
@@ -246,36 +246,52 @@ function Industries() {
       <div className="wrap">
         <div className="section-heading"><h2 id="industries-title">Industries we work in</h2><a className="inline-link" href="./industries/">All industries <span className="link-arrow" aria-hidden="true">↗</span></a></div>
         <div className="tile-grid industry-grid" id="industry-list" data-mobile-limit="4" data-more-label="See more industries"><article className="tile industry">
-      <a className="tile-image" href="./industries/tax-trade/" aria-label="Tax &amp; Trade →"><img src={asset('original/industries-01.webp')} alt="" decoding="async" loading="lazy" /></a>
-      <h3><a href="./industries/tax-trade/">Tax &amp; Trade →</a></h3>
+      <a className="industry-tile-link" href="./industries/tax-trade/">
+        <span className="tile-image"><img src={asset('original/industries-01.webp')} alt="" decoding="async" loading="lazy" /></span>
+        <h3>Tax &amp; Trade <span aria-hidden="true">→</span></h3>
+      </a>
       <p>Smarter systems for tax and trade compliance</p>
     </article><article className="tile industry">
-      <a className="tile-image" href="./industries/ngo/" aria-label="NGO →"><img src={asset('original/industries-02.webp')} alt="" decoding="async" loading="lazy" /></a>
-      <h3><a href="./industries/ngo/">NGO →</a></h3>
+      <a className="industry-tile-link" href="./industries/ngo/">
+        <span className="tile-image"><img src={asset('original/industries-02.webp')} alt="" decoding="async" loading="lazy" /></span>
+        <h3>NGO <span aria-hidden="true">→</span></h3>
+      </a>
       <p>Tech, and M&amp;E tools that amplifies impact</p>
     </article><article className="tile industry">
-      <a className="tile-image" href="./industries/manufacturing/" aria-label="Manufacturing →"><img src={asset('original/industries-03.webp')} alt="" decoding="async" loading="lazy" /></a>
-      <h3><a href="./industries/manufacturing/">Manufacturing →</a></h3>
+      <a className="industry-tile-link" href="./industries/manufacturing/">
+        <span className="tile-image"><img src={asset('original/industries-03.webp')} alt="" decoding="async" loading="lazy" /></span>
+        <h3>Manufacturing <span aria-hidden="true">→</span></h3>
+      </a>
       <p>Solutions to manage manufacturing processes</p>
     </article><article className="tile industry">
-      <a className="tile-image" href="./industries/start-up/" aria-label="Startup →"><img src={asset('original/industries-04.webp')} alt="" decoding="async" loading="lazy" /></a>
-      <h3><a href="./industries/start-up/">Startup →</a></h3>
+      <a className="industry-tile-link" href="./industries/start-up/">
+        <span className="tile-image"><img src={asset('original/industries-04.webp')} alt="" decoding="async" loading="lazy" /></span>
+        <h3>Startup <span aria-hidden="true">→</span></h3>
+      </a>
       <p>Cost effective MVP development</p>
     </article><article className="tile industry">
-      <a className="tile-image" href="./industries/e-commerce/" aria-label="eCommerce →"><img src={asset('original/industries-05.webp')} alt="" decoding="async" loading="lazy" /></a>
-      <h3><a href="./industries/e-commerce/">eCommerce →</a></h3>
+      <a className="industry-tile-link" href="./industries/e-commerce/">
+        <span className="tile-image"><img src={asset('original/industries-05.webp')} alt="" decoding="async" loading="lazy" /></span>
+        <h3>eCommerce <span aria-hidden="true">→</span></h3>
+      </a>
       <p>Automation for online and offline retail operations</p>
     </article><article className="tile industry">
-      <a className="tile-image" href="./industries/government/" aria-label="Government →"><img src={asset('original/industries-06.webp')} alt="" decoding="async" loading="lazy" /></a>
-      <h3><a href="./industries/government/">Government →</a></h3>
+      <a className="industry-tile-link" href="./industries/government/">
+        <span className="tile-image"><img src={asset('original/industries-06.webp')} alt="" decoding="async" loading="lazy" /></span>
+        <h3>Government <span aria-hidden="true">→</span></h3>
+      </a>
       <p>Digital services that simplify citizen access</p>
     </article><article className="tile industry">
-      <a className="tile-image" href="./industries/healthcare/" aria-label="Healthcare →"><img src={asset('original/industries-07.webp')} alt="" decoding="async" loading="lazy" /></a>
-      <h3><a href="./industries/healthcare/">Healthcare →</a></h3>
+      <a className="industry-tile-link" href="./industries/healthcare/">
+        <span className="tile-image"><img src={asset('original/industries-07.webp')} alt="" decoding="async" loading="lazy" /></span>
+        <h3>Healthcare <span aria-hidden="true">→</span></h3>
+      </a>
       <p>Secure solutions built for patient-first care</p>
     </article><article className="tile industry">
-      <a className="tile-image" href="./industries/gaming/" aria-label="Gaming →"><img src={asset('original/industries-08.webp')} alt="" decoding="async" loading="lazy" /></a>
-      <h3><a href="./industries/gaming/">Gaming →</a></h3>
+      <a className="industry-tile-link" href="./industries/gaming/">
+        <span className="tile-image"><img src={asset('original/industries-08.webp')} alt="" decoding="async" loading="lazy" /></span>
+        <h3>Gaming <span aria-hidden="true">→</span></h3>
+      </a>
       <p>High-performance tech for immersive gameplay</p>
     </article></div>
         <div className="section-heading split more-industries"><h2>More industries</h2><p>We don’t just build solutions we work with you to make things happen. Having worked across Enterprise, Telecom, Fintech, Publishing, and EdTech, we use our experience to bring practical, reliable technology that fits your needs and helps your business move forward.</p></div>

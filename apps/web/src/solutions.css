@@ -122,7 +122,6 @@
 }
 .solution-stats { --columns: 3; }
 .solution-demo { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); align-items: start; }
-.solution-demo form + p { font-size: .875rem; }
 
 .solution-questions details { border-top: 1px solid var(--line); }
 .solution-questions details:last-child { border-bottom: 1px solid var(--line); }

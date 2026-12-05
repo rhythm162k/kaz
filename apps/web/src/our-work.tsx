@@ -69,11 +69,13 @@ function WorkBreadcrumb({ current }: { current?: string }) {
   );
 }
 
-function WorkCards({ cards, id, limit, varied, related }: {
-  cards: readonly Card[]; id: string; limit?: number; varied?: boolean; related?: boolean;
+function WorkCards({ cards, id, limit, varied, related, disclosureItem }: {
+  cards: readonly Card[]; id: string; limit?: number; varied?: boolean; related?: boolean; disclosureItem?: string;
 }) {
   return (
-    <div className="portfolio-grid" id={id} data-varied={varied || undefined} data-mobile-limit={limit} data-more-label="See more projects">
+    <div className="portfolio-grid" id={id} data-varied={varied || undefined} data-mobile-limit={limit}
+      data-more-label={disclosureItem ? `See more ${disclosureItem}` : 'See more projects'}
+      data-less-label={disclosureItem ? `Show fewer ${disclosureItem}` : undefined}>
       {cards.map((card) => (
         <article className={related ? 'portfolio-card related-project' : 'portfolio-card'} key={card.href}>
           <a className={related ? 'portfolio-cover related-project-media' : 'portfolio-cover'}
@@ -131,14 +133,14 @@ function WorkListing({ onlyPortfolio }: { onlyPortfolio: boolean }) {
           </section>
           <section className="section portfolio-list" aria-labelledby="project-stories">
             <h2 id="project-stories">{landing.storiesHeading}</h2>
-            <WorkCards cards={source.stories} id="work-stories" limit={6} varied />
+            <WorkCards cards={source.stories} id="work-stories" limit={6} varied disclosureItem="project stories" />
           </section>
           <WorkTestimonials />
         </>
       )}
       <section className="section portfolio-list" aria-labelledby={onlyPortfolio ? undefined : 'case-studies'} aria-label={onlyPortfolio ? 'Case studies' : undefined}>
         {onlyPortfolio ? <h2 className="sr-only">All case studies</h2> : <h2 id="case-studies">Case Studies</h2>}
-        <WorkCards cards={source.portfolio} id="work-case-studies" limit={6} varied={!onlyPortfolio} />
+        <WorkCards cards={source.portfolio} id="work-case-studies" limit={6} varied={!onlyPortfolio} disclosureItem="case studies" />
       </section>
     </div>
   );

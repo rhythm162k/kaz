@@ -1,6 +1,6 @@
 export const services = [
   { path: 'software-engineering-web', label: 'Software Engineering' },
-  { path: 'performance-testing-service', label: 'Software Resource Rental' },
+  { path: 'performance-testing-service', label: 'Performance Testing Services' },
   { path: 'software-quality-assurance', label: 'Software Quality Assurance' },
   { path: 'digital-design-daas', label: 'Digital Design (DaaS)' },
   { path: 'digital-marketing', label: 'Digital Marketing' },

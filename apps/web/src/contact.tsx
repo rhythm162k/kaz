@@ -13,10 +13,7 @@ mountPage(
         <p className="lead">Drop us a message and we’ll get back to you.</p>
       </div>
       <div className="contact-message">
-        <EstimateForm idPrefix="contact" submitLabel="Send" />
-        {!import.meta.env.VITE_API_BASE_URL?.trim() && (
-          <p className="contact-form-note">Send opens a draft in your email app.</p>
-        )}
+        <EstimateForm idPrefix="contact" />
       </div>
       <div className="contact-methods">
         <dl>

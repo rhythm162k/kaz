@@ -36,7 +36,7 @@
       },
       {
         "label": "eCommerce",
-        "href": "https://www.kaz.com.bd/technologies/ecommerce"
+        "href": "https://www.kaz.com.bd/industries/e-commerce"
       },
       {
         "label": "Telecom",
@@ -6831,7 +6831,7 @@
           "kind": "action",
           "title": "Turn your ideas into impactful digital experiences with us.",
           "link": {
-            "label": "Start Now",
+            "label": "Contact us",
             "href": "https://www.kaz.com.bd/contact"
           }
         },

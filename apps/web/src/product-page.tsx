@@ -241,10 +241,7 @@ function renderSection(block: Section, id: string, directory: DirectoryItem[]) {
       return <section className="section service-section" key={id} id="book-a-demo">
         <div className="service-copy solution-copy solution-demo">
           <h2>{block.title}</h2>
-          <div>
-            <EstimateForm idPrefix="mis-demo" demo />
-            {!import.meta.env.VITE_API_BASE_URL?.trim() && <p>Submit opens a draft in your email app.</p>}
-          </div>
+          <EstimateForm idPrefix="mis-demo" demo />
         </div>
       </section>;
   }

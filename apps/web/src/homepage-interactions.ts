@@ -23,7 +23,7 @@ export function initializeHomepage() {
 
     function syncList() {
       button.hidden = !mobileLayout.matches;
-      button.textContent = expanded ? "Show less" : list.dataset.moreLabel ?? "See more";
+      button.textContent = expanded ? list.dataset.lessLabel ?? "Show less" : list.dataset.moreLabel ?? "See more";
       button.setAttribute("aria-expanded", String(expanded));
       for (const item of extraItems) {
         if (item instanceof HTMLElement) item.hidden = mobileLayout.matches && !expanded;

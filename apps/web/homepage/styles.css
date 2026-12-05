@@ -210,6 +210,8 @@ button.inline-link { padding: 0; border: 0; background: none; }
 .tile h3 { margin-top: 4px; }
 .tile h3 a, .detail-grid h3 a { color: #e4e4e4; }
 .tile h3 a:is(:hover, :focus-visible), .detail-grid h3 a:is(:hover, :focus-visible) { color: var(--white); }
+.industry-tile-link { display: grid; gap: 8px; color: #e4e4e4; }
+.industry-tile-link:is(:hover, :focus-visible) { color: var(--white); }
 .tile-grid.industry-grid { --columns: 4; }
 
 @media (min-width: 1001px) {
@@ -396,6 +398,7 @@ button.inline-link { padding: 0; border: 0; background: none; }
 }
 .estimate-form textarea { resize: vertical; }
 .estimate-form .button { margin-top: 4px; }
+.estimate-form .form-note { font-size: .875rem; }
 .form-status:empty { display: none; }
 .footer-surface { border-top: 1px solid var(--line); background: var(--surface); padding: 42px 0 24px; }
 .footer-grid, .footer-extras { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 24px; }
