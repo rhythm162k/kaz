@@ -2761,15 +2761,13 @@
             "text": "We continuously monitor and optimize the application throughout the development lifecycle. Regular feedback and iterative improvements help us identify and address potential issues early, avoiding costly revisions and ensuring the final product meets your needs effectively."
           }
         ],
-        "images": [
-          {
-            "src": "services/software-engineering-desktop-9-1.webp",
-            "alt": "",
-            "form": "photo"
-          }
-        ],
-        "links": [],
-        "layout": "split"
+        "images": [],
+        "introBackdrop": {
+          "src": "services/software-engineering-desktop-9-1.webp",
+          "alt": "",
+          "form": "photo"
+        },
+        "links": []
       },
       {
         "kind": "content",
@@ -3113,23 +3111,23 @@
         ],
         "images": [],
         "links": [],
-        "layout": "roadmap"
-      },
-      {
-        "kind": "statement",
-        "images": [
-          {
-            "src": "services/software-engineering-mobile-4-1.webp",
-            "alt": "Star kaz2.0 1",
-            "form": "logo"
-          },
-          {
-            "src": "services/performance-testing-service-4-1.webp",
-            "alt": "Glassdoor",
-            "form": "logo"
-          }
-        ],
-        "quote": "“Delivered our project faster than expected without compromising quality.”"
+        "layout": "roadmap",
+        "statement": {
+          "kind": "statement",
+          "images": [
+            {
+              "src": "services/software-engineering-mobile-4-1.webp",
+              "alt": "Star kaz2.0 1",
+              "form": "logo"
+            },
+            {
+              "src": "services/performance-testing-service-4-1.webp",
+              "alt": "Glassdoor",
+              "form": "logo"
+            }
+          ],
+          "quote": "“Delivered our project faster than expected without compromising quality.”"
+        }
       },
       {
         "kind": "content",
@@ -3140,7 +3138,7 @@
           },
           {
             "kind": "text",
-            "text": "At Kaz Software, we cover every aspect of web application development with precision and creativity. Here's a snapshot of what our comprehensive services include."
+            "text": "At Kaz Software, we cover every aspect of mobile application development with precision and creativity. Here's a snapshot of what our comprehensive services include."
           },
           {
             "kind": "heading",
@@ -3183,13 +3181,12 @@
             "text": "Integrating third-party solutions like payment gateways, social media, or mapping services requires backend APIs or licensed integrations, which can add to the overall cost."
           }
         ],
-        "images": [
-          {
-            "src": "services/software-engineering-mobile-5-1.webp",
-            "alt": "",
-            "form": "photo"
-          }
-        ],
+        "images": [],
+        "introBackdrop": {
+          "src": "services/software-engineering-mobile-5-1.webp",
+          "alt": "",
+          "form": "photo"
+        },
         "links": []
       },
       {
@@ -3806,23 +3803,23 @@
         ],
         "images": [],
         "links": [],
-        "layout": "roadmap"
-      },
-      {
-        "kind": "statement",
-        "images": [
-          {
-            "src": "services/software-engineering-mobile-4-1.webp",
-            "alt": "Star kaz2.0 1",
-            "form": "logo"
-          },
-          {
-            "src": "services/performance-testing-service-4-1.webp",
-            "alt": "Glassdoor",
-            "form": "logo"
-          }
-        ],
-        "quote": "“Exceptional software quality and attention to detail.”"
+        "layout": "roadmap",
+        "statement": {
+          "kind": "statement",
+          "images": [
+            {
+              "src": "services/software-engineering-mobile-4-1.webp",
+              "alt": "Star kaz2.0 1",
+              "form": "logo"
+            },
+            {
+              "src": "services/performance-testing-service-4-1.webp",
+              "alt": "Glassdoor",
+              "form": "logo"
+            }
+          ],
+          "quote": "“Exceptional software quality and attention to detail.”"
+        }
       },
       {
         "kind": "content",
@@ -3884,13 +3881,12 @@
             "text": "We handle strategic deployment for a successful launch. Ongoing support and iterative enhancements keep your application ahead of the curve."
           }
         ],
-        "images": [
-          {
-            "src": "services/software-engineering-web-6-1.webp",
-            "alt": "",
-            "form": "photo"
-          }
-        ],
+        "images": [],
+        "introBackdrop": {
+          "src": "services/software-engineering-web-6-1.webp",
+          "alt": "",
+          "form": "photo"
+        },
         "links": []
       },
       {

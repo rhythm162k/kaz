@@ -20,6 +20,7 @@ type Content = {
   rows: Row[];
   images: Picture[];
   backdrop?: Picture;
+  introBackdrop?: Picture;
   links: Link[];
   layout?: 'split' | 'roadmap' | 'comparison' | 'process' | 'facts' | 'paired' | 'industry';
   aside?: Row[];
@@ -27,6 +28,7 @@ type Content = {
   topics?: string[];
   highlights?: { value: string; label: string; detail: string }[];
   testimonial?: Testimonial;
+  statement?: Statement;
   benefits?: string[];
 };
 type Work = { kind: 'work'; title: string; items: { title: string; href: string; rows: Row[]; image?: Picture }[] };
@@ -190,7 +192,8 @@ function ServiceContent({ block, id }: { block: Content; id: string }) {
       data-wide-gallery={technologiesOverview ? 'top' : engineeringOverview ? 'center' : undefined}
       data-showcase={attachImages && cardImages.some(({ form }) => form === 'photo') || undefined}>
       {block.backdrop && <div className="service-backdrop" aria-hidden="true"><Photo image={block.backdrop} /></div>}
-      <div className="service-copy">
+      <div className="service-copy" data-intro-backdrop={Boolean(block.introBackdrop) || undefined}>
+        {block.introBackdrop && <div className="service-backdrop" aria-hidden="true"><Photo image={block.introBackdrop} /></div>}
         <Copy rows={tiles ? intro : block.rows} id={id} />
         {block.topics && <ul className="service-topics">{block.topics.map((topic) => <li key={topic}>{topic}</li>)}</ul>}
         {!linkColumns && linkList}
@@ -203,6 +206,7 @@ function ServiceContent({ block, id }: { block: Content; id: string }) {
           {block.mediaColumn === 'aside' && <Gallery images={media} />}
         </div>
       )}
+      {block.statement && <BrandStatement {...block.statement} />}
       {block.testimonial && (isOverview && !block.benefits ? (
         <CustomerVoice {...block.testimonial}
           portrait={block.testimonial.image && <Photo image={block.testimonial.image} />} />
@@ -242,7 +246,7 @@ function ServiceContent({ block, id }: { block: Content; id: string }) {
           ))}
         </dl>
       ) : tiles && (
-        <div className="service-grid" id={`${id}-cards`} data-mobile-limit={groups.length > 2 ? 2 : undefined} data-more-label="See more">
+        <div className="service-grid" id={`${id}-cards`} data-mobile-limit={groups.length > 2 && !block.introBackdrop ? 2 : undefined} data-more-label="See more">
           {groups.map(({ title, rows }, index) => (
             <article className="service-card" key={index} data-reveal={attachImages ? 'rise' : undefined}>
               {attachImages && <figure className={cardImages[index].form === 'logo' ? 'service-card-icon' : undefined}><Photo image={cardImages[index]} /></figure>}

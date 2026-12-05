@@ -36,17 +36,25 @@
   padding-block: clamp(32px, 5vw, 68px);
 }
 .service-section + .service-section { border-top: 1px solid var(--line); }
-.service-section[data-backdrop] {
+:is(.service-section[data-backdrop], .service-copy[data-intro-backdrop]) {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  padding-inline: clamp(20px, 4vw, 56px);
   border-radius: 8px;
   background: var(--black, #000);
 }
+.service-section[data-backdrop] { padding-inline: clamp(20px, 4vw, 56px); }
 .service-backdrop { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
 .service-backdrop img { width: 100%; height: 100%; object-fit: cover; opacity: .22; }
 .service-copy { width: var(--section-copy-width); margin-inline: auto; text-align: start; }
+.service-copy[data-intro-backdrop] {
+  display: grid;
+  align-content: center;
+  width: 100%;
+  min-height: clamp(280px, 33vw, 420px);
+  padding: clamp(24px, 6vw, 80px);
+}
+.service-copy[data-intro-backdrop] .service-prose { max-width: 64ch; }
 .service-copy:has(> .service-prose:empty):not(:has(> .service-links)) { display: none; }
 .service-copy h2 { max-width: 32ch; font-size: var(--editorial-heading); letter-spacing: -.045em; text-wrap: pretty; overflow-wrap: anywhere; }
 .service-copy h2:not(:first-child) { margin-top: 12px; }
@@ -87,6 +95,7 @@
 .service-marks img { width: auto; max-width: min(145px, 40vw); max-height: 72px; }
 
 .service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 22px clamp(18px, 2.7vw, 38px); align-items: start; }
+.service-copy[data-intro-backdrop] ~ .service-grid { grid-template-columns: minmax(0, 1fr); }
 .service-card { display: grid; align-content: start; gap: 10px; min-width: 0; padding-block: 15px; border-top: 1px solid var(--line); }
 .service-card figure { overflow: hidden; border-radius: 5px; }
 .service-card img { aspect-ratio: 1.6; object-fit: cover; }
@@ -150,6 +159,13 @@
 .service-benefits { display: grid; gap: 11px; margin: 0; padding-left: 1.2em; color: var(--gray); font-size: 1.0625rem; }
 .service-benefits li::marker { color: var(--orange-light); }
 @media (min-width: 761px) {
+  .service-section[data-layout='roadmap']:has(> :is(.service-proof, .service-statement)) {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    align-items: center;
+  }
+  .service-section[data-layout='roadmap']:has(> :is(.service-proof, .service-statement)) > .service-copy { width: 100%; }
+  .service-section[data-layout='roadmap']:has(> :is(.service-proof, .service-statement)) > :not(.service-copy, .service-proof, .service-statement) { grid-column: 1 / -1; }
+  .service-copy[data-intro-backdrop] ~ .service-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .service-section:has(.service-benefits) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: start; }
   .service-section:has(.service-benefits) > .service-copy { grid-column: 1; width: 100%; }
   .service-proof:has(.service-benefits) { display: contents; }
@@ -253,3 +269,15 @@
   .service-highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .service-statement figcaption { grid-row: 2; }
 }
+
+.service-section[data-layout='roadmap'] > .service-statement {
+  grid-template-columns: minmax(0, 1fr);
+  margin-block: 0;
+  padding: clamp(20px, 3vw, 36px);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.service-section[data-layout='roadmap'] > .service-statement > * { grid-column: 1; grid-row: auto; }
+.service-section[data-layout='roadmap'] .service-statement blockquote { font-size: clamp(1.25rem, 2.5vw, 2rem); }
+.service-section[data-layout='roadmap'] .service-statement-marks { padding: 0; border: 0; }
+.service-section[data-layout='roadmap'] .service-statement-marks img { max-width: min(112px, 100%); max-height: 42px; }
