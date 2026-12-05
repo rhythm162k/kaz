@@ -9,6 +9,8 @@ type Page = PageMetadata & { route: string; entry: string; htmlPath: string };
 
 const appRoot = normalizePath(fileURLToPath(new URL('./', import.meta.url)));
 const templatePath = appRoot + 'index.html';
+const siteUrl = process.env.VITE_SITE_URL || 'https://rhythm162k.github.io/kaz/';
+const socialImage = new URL('kaz-social-preview.png', siteUrl.endsWith('/') ? siteUrl : siteUrl + '/').href;
 const pages = new Map<string, Page>();
 
 for (const [entry, routes] of Object.entries(metadata)) {
@@ -49,6 +51,8 @@ function renderPage(page: Page) {
   const values: Record<string, string> = {
     title: escapeHtml(page.title),
     description: page.description === undefined ? '' : `<meta name="description" content="${escapeHtml(page.description)}">`,
+    socialDescription: page.description === undefined ? '' : `<meta property="og:description" content="${escapeHtml(page.description)}">`,
+    socialImage: escapeHtml(socialImage),
     pageAttribute: pageAttribute(page),
     root,
     entry: page.entry,

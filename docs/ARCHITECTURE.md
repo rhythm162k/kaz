@@ -14,6 +14,8 @@ The monorepo uses npm workspaces and a single lockfile. The web and API workspac
 
 The HTML sets the route data the React entry reads and provides a root for [mountPage](../apps/web/src/mount-page.tsx). React renders the page, including the [shared header and footer](../apps/web/src/SiteLayout.tsx). The [interaction module](../apps/web/src/homepage-interactions.ts) initializes navigation, disclosures, estimate triggers, media playback, and scroll effects after mounting.
 
+Open Graph previews use each page's metadata and the shared Kaz social image. Set `VITE_SITE_URL` in the build environment to the public site URL, including its subpath, when publishing outside the current GitHub Pages site.
+
 ## Where to edit pages
 
 | Page family | React entry and content |
